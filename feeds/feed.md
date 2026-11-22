@@ -1,5 +1,5 @@
 ## feed : "(abs:JWST OR abs:James Webb) AND (cat:astro-ph.GA OR cat:astro-ph.CO)" N=300
-### Updated Sat Nov 21 13:15:22 2026
+### Updated Sun Nov 22 13:05:17 2026
 
 ### 1) [2611.26620](https://arxiv.org/abs/2611.26620v1): Little Red Dots from Primordial Vacuum Bubbles
 
