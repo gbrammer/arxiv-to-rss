@@ -1,5 +1,5 @@
 ## feed : "(abs:JWST OR abs:James Webb) AND (cat:astro-ph.GA OR cat:astro-ph.CO)" N=300
-### Updated Sat Nov 28 13:55:41 2026
+### Updated Sun Nov 29 13:58:18 2026
 
 ### 1) [2611.34802](https://arxiv.org/abs/2611.34802v1): Tipping the scales in Blue Jay: Dust energy balance overpredicts IR luminosity in galaxies at z~2
 
