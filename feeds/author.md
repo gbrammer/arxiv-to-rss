@@ -1,5 +1,5 @@
 ## author : "(abs:JWST OR abs:James Webb) AND (cat:astro-ph.GA OR cat:astro-ph.CO) AND (au:Brammer)" N=200
-### Updated Sun Nov 29 13:58:20 2026
+### Updated Mon Nov 30 16:37:22 2026
 
 ### 1) [2611.33142](https://arxiv.org/abs/2611.33142v1): VENUS: A Census of Strong Lensing in a 60-Cluster JWST Survey
 
