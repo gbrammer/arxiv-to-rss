@@ -1,5 +1,5 @@
 ## author : "(abs:JWST OR abs:James Webb) AND (cat:astro-ph.GA OR cat:astro-ph.CO) AND (au:Brammer)" N=200
-### Updated Fri Dec  4 05:45:20 2026
+### Updated Sat Dec  5 14:01:27 2026
 
 ### 1) [2612.02587](https://arxiv.org/abs/2612.02587v1): A universal mass fundamental plane and elevated stellar velocity dispersion for quiescent galaxies at 1 &lt; z &lt; 5
 

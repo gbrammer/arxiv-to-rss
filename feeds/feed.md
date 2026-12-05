@@ -1,5 +1,5 @@
 ## feed : "(abs:JWST OR abs:James Webb) AND (cat:astro-ph.GA OR cat:astro-ph.CO)" N=300
-### Updated Fri Dec  4 05:45:02 2026
+### Updated Sat Dec  5 14:01:25 2026
 
 ### 1) [2612.06031](https://arxiv.org/abs/2612.06031v1): The rise of the Hubble sequence: bulge-disk growth and galaxy quenching from z=4 to z=0
 
