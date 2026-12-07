@@ -1,7 +1,62 @@
 ## feed : "(abs:JWST OR abs:James Webb) AND (cat:astro-ph.GA OR cat:astro-ph.CO)" N=300
-### Updated Sun Dec  6 14:12:10 2026
+### Updated Mon Dec  7 16:41:37 2026
 
-### 1) [2612.06031](https://arxiv.org/abs/2612.06031v1): The rise of the Hubble sequence: bulge-disk growth and galaxy quenching from z=4 to z=0
+### 1) [2612.06448](https://arxiv.org/abs/2612.06448v1): Extended shocks and jet-gas interaction in a z≈3.5 radio AGN revealed by JWST/NIRSpec IFU
+
+<p> Pranav Kukreti, Bruno Dall'Agnol de Oliveira, Dominika Wylezalek, Wuji Wang, Andrey Vayner, Carlos De Breuck, David S. N. Rupke, Nicole P. H. Nesvadba, Joël Vernet </p>
+<p>
+Feedback from active galactic nuclei (AGN) is understood to play a key role in galaxy evolution. High-redshift radio galaxies (HzRGs) are ideal laboratories for studying AGN feedback, as they host both luminous quasars and powerful radio jets. We investigate the ionisation mechanisms and jet-gas interaction in the HzRG 4C+03.24 (z ≈ 3.5) using JWST/NIRSpec IFU observations. We detect spatially extended ionised gas with enhanced low-ionisation emission-line ratios ([OI]/Hα, [NII]/Hα, [SII]/Hα) and elevated velocity dispersions (≳ 350 km s<sup>-1</sup>), consistent with fast radiative shocks. This shock-like emission extends to ~10 kpc from the quasar, suggesting that mechanical feedback is acting almost on circumgalactic scales. In several spaxels, the observed line ratios are also consistent with precursor gas in shocked regions. The measured electron densities and Balmer-line luminosities agree with shock-model predictions, supporting an origin in post-shock radiatively cooling gas. We further investigate a jet-gas interaction region located ~15 kpc from the quasar and identify a ~2 kpc, overdense structure (electron density ≈ 4.3 × 10^3 cm^-3) that likely causes the observed jet deflection. Enhanced low-ionisation line ratios immediately downstream of the interaction region suggest that the jet drives shocks into the surrounding medium, while the dense clouds responsible for the deflection are not completely disrupted. We estimate that shock-ionised gas accounts for ≈ 30 % of the ionised gas mass and kinetic energy in the system, showing that shocks can contribute substantially to the ionised gas budget of obscured quasars. Therefore 4C+03.24 provides a rare opportunity to simultaneously study feedback acting through different channels in the high-redshift Universe.
+</p>
+<p> <b> Published: </b> 2026-12-03T19:19:25Z </p>
+<p> <b> Updated: </b> 2026-12-03T19:19:25Z </p>
+<p> <b> Comments: </b> Accepted for publication in Astronomy & Astrophysics. 20 pages, 13 figures. For details of the IFU data cube modelling, see arXiv:2609.22859 </p>
+<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.06448v1"> https://arxiv.org/pdf/2612.06448v1 </a> </p>
+
+### 2) [2612.06410](https://arxiv.org/abs/2612.06410v1): Starburst in Pieces at High Redshift: A Sub-kpc View of Stars, Dust, Ionized, and Molecular Gas in GN20
+
+<p> M. Hamed, L. Colina, P. G. Pérez-González, J. Álvarez-Márquez, L. A. Boogaard, H. Übler, A. Bik, A. Crespo Gómez, G. Venturi, A. Weiß, S. Arribas, A. J. Bunker, L. Costantin, G. Cresci, S. Gillman, J. A. Hodge, G. C. Jones, N. Kumari, I. Lamperti, C. -L. Liao, G. Östlin, M. Perna, P. Rinaldi, L. Ulivi, P. van der Werf </p>
+<p>
+The dusty, infrared-luminous phase hosts the most intense star formation in galaxies and is a key stage in the growth of massive galaxies, but before JWST the stellar emission of dusty star-forming galaxies (DSFGs) could not be resolved together with their cold gas and dust. GN20 at z=4.055 is one of the brightest and most extended unlensed submillimeter galaxies known. We combine HST, JWST/NIRCam, MIRI, and NIRSpec, and (sub)millimeter data at a common 0.28'' (2 kpc) resolution, and use resolved spectral energy distribution modelling to map its stellar mass, star formation, dust, and gas. We also build the first spatially resolved Hα/Paα decrement of a DSFG at z&gt;4 and the resolved Kennicutt-Schmidt relation from CO(2-1). The young stars that dominate the rest-frame ultraviolet light are not co-spatial with the bulk of the stellar mass, the dust, and the gas. The core and the bar, behind an average stellar A_V≃4 mag, hold 31% of the stellar mass and half of the recent star formation in 8% of the area. The disc holds 63% of the mass and 44% of the star formation, while a young arm (A_V≃1.1 mag) emits more than half of the ultraviolet light with only 6% of the mass. Integrated fits underestimate the stellar mass by a factor of two, because the arm and the outer disc outshine the old, obscured core and bar. The nebular attenuation from Hα/Paα is A_V=3.4±0.1 mag, and the stellar-to-nebular color excess ratio is 0.68±0.03. GN20 is caught assembling the compact core of a massive, soon-to-be quiescent galaxy, with its extreme star formation (≈2000 M<sub>&odot;</sub> yr^-1 over 10 Myr) driven from within a disc by a bar. Underestimated stellar masses may also affect other DSFGs, whose starburst classification often rests on integrated masses.
+</p>
+<p> <b> Published: </b> 2026-12-03T19:00:02Z </p>
+<p> <b> Updated: </b> 2026-12-03T19:00:02Z </p>
+<p> <b> Comments: </b> Submitted to A&A. Abstract rewritten for arXiv. 16 pages, 6 figures </p>
+<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.06410v1"> https://arxiv.org/pdf/2612.06410v1 </a> </p>
+
+### 3) [2612.06398](https://arxiv.org/abs/2612.06398v1): VESTRAL: resolved ISM, sub-parsec, star-by-star cosmological simulations of high-redshift galaxy formation
+
+<p> Dylan Nelson, Matthew C. Smith, Annalisa Pillepich, Ravishankar Anirudh, Bipradeep Saha, Eric Rohr, Shalini Kurinchi-Vendhan, Akanksha Kapahtia, Chris Byrohl, Kiara Jacob, Aron Kordt, Simon C. O. Glover, Ralf Klessen </p>
+<p>
+We introduce VESTRAL, a new series of high-resolution cosmological hydrodynamical simulations of high-redshift galaxy formation. This simulation suite includes ~35 galaxies across ~11 zooms, evolved down to z=5.5 with stellar masses from 10^5 M<sub>&odot;</sub> to 10^9 M<sub>&odot;</sub>, and halo masses from 10^8 M<sub>&odot;</sub> to 10^10 M<sub>&odot;</sub>, as well as their many progenitors at earlier times. Our physical model is designed for ultra-high-resolution single-star galaxy formation simulations that explicitly resolves the full phase structure of the ISM as well as feedback from individual supernovae. It incorporates non-equilibrium cooling and chemistry, star formation with explicit IMF sampling, and star-by-star stellar evolution models for mass and metal return, tracking 27 individual species, as well as radiation and feedback energetics. We also model the formation, growth, dynamics, and feedback from intermediate to supermassive black holes. We achieve 3 M<sub>&odot;</sub> baryon mass resolution, resulting in sub-parsec spatial resolution in the star-forming interstellar medium (ISM). Our galaxy sample exhibits a rich phenomenology: highly variable star formation histories, strong feedback-driven outflows and periods of temporary quiescence, porous and clumpy ISM structure, mergers and strong dynamical interactions, rapid early metal enrichment, thin gaseous disk morphologies, and ultra-compact star clusters and nuclear disks. We present a broad overview of the simulation results over the first billion years of cosmic time, focusing on connections with recent high-redshift JWST observations.
+</p>
+<p> <b> Published: </b> 2026-12-03T19:00:01Z </p>
+<p> <b> Updated: </b> 2026-12-03T19:00:01Z </p>
+<p> <b> Comments: </b> Submitted to A&A. First in a series of VESTRAL papers over the next days </p>
+<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.06398v1"> https://arxiv.org/pdf/2612.06398v1 </a> </p>
+
+### 4) [2612.06403](https://arxiv.org/abs/2612.06403v1): Joint FAST and VLA observations of J1351+0039: An isolated RELHIC candidate
+
+<p> Alejandro Benitez-Llambay, Rajeshwari Dutta, Jin-Long Xu, Francesco Turini, Ming Zhu, Chuan-Peng Zhang, Michele Fumagalli </p>
+<p>
+We present VLA D-configuration (VLA-D) 21 cm observations of J1351+0039, a nearby (d = 3.6 Mpc), isolated, optically dark HI cloud discovered with FAST. VLA-D confirms the FAST detection and reveals a compact, marginally resolved, dispersion-dominated HI core peaking at N_HI,peak ≈ 2.08 × 10^19  cm<sup>2</sup> (≈ 5.1σ). The core reaches an azimuthally averaged central column density N_HI = (1.72 ± 0.35) × 10^19  cm<sup>2</sup> and encloses M_HI,VLA = (1.07 ± 0.18) × 10^5 M<sub>&odot;</sub> within the 3.5σ contour (R ≈ 0.5 kpc, ≈ 22&percnt; of the FAST mass, M_HI,FAST = (4.89 ± 0.45) × 10^5 M<sub>&odot;</sub>), indicating that the remaining gas lies in a smooth, low-surface-brightness envelope extending to R ≈ 2 kpc (smeared to R ~ 3&ndash;5 kpc by the FAST beam). Bayesian forward-modeling shows that the FAST and VLA-D profiles are reconciled by differential beam convolution of a single Reionization-Limited HI Cloud (RELHIC), namely, a starless, HI-rich dark matter halo in hydrostatic and thermal equilibrium with the cosmic UV background. Jointly fitting both datasets reduces the mass-concentration degeneracy, constraining the host halo to M_200 = 7.49^+0.95_-1.00 × 10^9 M<sub>&odot;</sub> and c_200 = 5.72^+2.26_-1.84 (V_\max = 30.3 ± 0.3 km s<sup>-1</sup>), with intrinsic central column density N_HI,intr = 3.29^+2.21_-1.31 × 10^19  cm<sup>2</sup>. While c_200 lies ~ 2σ below the median ΛCDM relation, it falls on the extrapolated locus of simulated starless RELHICs, making J1351+0039 the strongest isolated field RELHIC candidate to date. Deep HST or JWST imaging is needed to rule out a faint (M<sub>&sext;</sub> ≲ 10^5 M<sub>&odot;</sub>) stellar counterpart.
+</p>
+<p> <b> Published: </b> 2026-12-03T19:00:01Z </p>
+<p> <b> Updated: </b> 2026-12-03T19:00:01Z </p>
+<p> <b> Comments: </b> Submitted to A&A </p>
+<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.06403v1"> https://arxiv.org/pdf/2612.06403v1 </a> </p>
+
+### 5) [2612.06395](https://arxiv.org/abs/2612.06395v1): ZENITH: Spectroscopic confirmation of a UV-luminous galaxy at z ≈ 13.47 in the COSMOS field
+
+<p> Hollis B. Akins, Caitlin M. Casey, Maximilien Franco, Steven L. Finkelstein, Michael Boylan-Kolchin, Naomi Carl, Christopher J. Conselice, Pratika Dayal, Andreas L. Faisst, Seiji Fujimoto, Michaela Hirschmann, Kohei Inayoshi, Anton M. Koekemoer, Ting-Yi Lu, Claudia Maraston, Crystal L. Martin, Bahram Mobasher, Julian B. Muñoz, R. Michael Rich, Brant E. Robertson, Claudia Scarlata, Stephen Serjeant, Stephanie M. Urbano Stawinski, Fabian Walter, Jorge A. Zavala </p>
+<p>
+We present JWST/NIRSpec PRISM spectroscopy of ZENITH-z13, a luminous galaxy in the COSMOS-Web field observed as part of the ZENITH survey. While ZENITH-z13 was selected as only a tentative z≈ 14 candidate, a sharp continuum break at 1.75 μm confirms the redshift at z<sub>spec</sub>=13.47^+0.11_-0.04. With no strong emission lines detected, the spectrum rules out a dusty emission line contaminant, and spectrophotometric modeling strongly disfavors a Balmer-break interpretation. ZENITH-z13 has a UV absolute magnitude of M_UV=-20.62^+0.19_-0.15, placing it among the most luminous sources at z&gt;13, and is quite blue, with β=-2.13^+0.42_-0.35. The source is spatially resolved in the rest-UV, with a circularized effective radius of ≈ 360 pc, similar to other luminous, z&gt;10 systems with weak emission lines. However, deeper spectroscopy is needed to characterize the gas conditions and provide better constraints on the UV emission line properties, which are currently inconclusive. The confirmation of ZENITH-z13 nonetheless demonstrates the importance of targeting a complete sample of high-redshift candidates, including more tentative (e.g., spatially extended and/or redder) objects, to establish the abundance and diversity of luminous galaxies at these epochs.
+</p>
+<p> <b> Published: </b> 2026-12-03T19:00:00Z </p>
+<p> <b> Updated: </b> 2026-12-03T19:00:00Z </p>
+<p> <b> Comments: </b> 13 pages, 6 figures, submitted to ApJL </p>
+<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.06395v1"> https://arxiv.org/pdf/2612.06395v1 </a> </p>
+
+### 6) [2612.06031](https://arxiv.org/abs/2612.06031v1): The rise of the Hubble sequence: bulge-disk growth and galaxy quenching from z=4 to z=0
 
 <p> Louis Quilley, Christopher J. Conselice, Asa F. L. Bluck, Duncan Austin, Thomas Harvey, Jordan C. J. D'Silva, Shuqi Fu, Kai Madgwick, Megan H. Martinez, Carys J. E. Gilbert </p>
 <p>
@@ -12,7 +67,7 @@ JWST observations have shown that the Hubble sequence is already in place by at 
 <p> <b> Comments: </b> 28 pages, 18 figures, 4 Tables. Submitted to ApJ. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.06031v1"> https://arxiv.org/pdf/2612.06031v1 </a> </p>
 
-### 2) [2612.05933](https://arxiv.org/abs/2612.05933v1): A Blinded, Homogeneous Analysis of the TRGB in HST/ACS Imaging of SN Host Galaxies
+### 7) [2612.05933](https://arxiv.org/abs/2612.05933v1): A Blinded, Homogeneous Analysis of the TRGB in HST/ACS Imaging of SN Host Galaxies
 
 <p> In Sung Jang, Taylor J. Hoyt, Wendy L. Freedman, Barry F. Madore, Suhail Dhawan, Kayla A. Owens, Ariel Goobar, Myung Gyoon Lee, Richard Smith, Tomás Müller-Bravo, Joel Johansson </p>
 <p>
@@ -23,7 +78,7 @@ We present a blinded, homogeneous analysis of the tip of the red giant branch (T
 <p> <b> Comments: </b> 23 figures and 6 tables. Submitted to ApJ. No values were changed since unblinding. Companion paper to Dhawan et al. 2026 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.05933v1"> https://arxiv.org/pdf/2612.05933v1 </a> </p>
 
-### 3) [2612.04534](https://arxiv.org/abs/2612.04534v1): Tracing methanol survival through collapse to planet-forming regions
+### 8) [2612.04534](https://arxiv.org/abs/2612.04534v1): Tracing methanol survival through collapse to planet-forming regions
 
 <p> Julia C. Santos, Katerina Slavicinska, Karin I. Oberg, Ewine F. van Dishoeck, Lukasz Tychoniec, Yao-Lun Yang </p>
 <p>
@@ -34,7 +89,7 @@ The inheritance of organic material from molecular clouds to planet-forming regi
 <p> <b> Comments: </b> Accepted for publication in ApJL. 10 pages, 4 figures, 1 table + appendix </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.04534v1"> https://arxiv.org/pdf/2612.04534v1 </a> </p>
 
-### 4) [2612.04529](https://arxiv.org/abs/2612.04529v1): JWST Predictions for z &gt; 10 Galaxies from the Renaissance Simulations &ndash; II: Emission Lines
+### 9) [2612.04529](https://arxiv.org/abs/2612.04529v1): JWST Predictions for z &gt; 10 Galaxies from the Renaissance Simulations &ndash; II: Emission Lines
 
 <p> Samantha E Hardin, John H Wise, Emily K Troutman </p>
 <p>
@@ -45,7 +100,7 @@ JWST has detected the most distant galaxies ever with 14 spectroscopically confi
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.04529v1"> https://arxiv.org/pdf/2612.04529v1 </a> </p>
 
-### 5) [2612.04504](https://arxiv.org/abs/2612.04504v1): Directly Measured Evidence for the Ionizing Production Efficiency of Galaxies at 0.5 &lt; z &lt; 2.4: Increased Efficiency in Low-Mass, Blue-UV Galaxies
+### 10) [2612.04504](https://arxiv.org/abs/2612.04504v1): Directly Measured Evidence for the Ionizing Production Efficiency of Galaxies at 0.5 &lt; z &lt; 2.4: Increased Efficiency in Low-Mass, Blue-UV Galaxies
 
 <p> Keunho J. Kim, Anahita Alavi, Peter J. Watson, Faezeh Manesh, James Colbert, Gilbert D. Illingworth, Daniel Magee, Vihang Mehta, Takahiro Morishita, Kalina V. Nedkova, Zahra Sattari, Brian Siana, Harry Teplitz, Xin Wang </p>
 <p>
@@ -56,7 +111,7 @@ The ionizing production efficiency (ξ<sub>ion</sub>) of galaxies is a key param
 <p> <b> Comments: </b> 12 pages, 9 figures. Submitted to Astronomy & Astrophysics; comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.04504v1"> https://arxiv.org/pdf/2612.04504v1 </a> </p>
 
-### 6) [2612.03906](https://arxiv.org/abs/2612.03906v1): Weighing Black Holes in Little Red Dots with LISA
+### 11) [2612.03906](https://arxiv.org/abs/2612.03906v1): Weighing Black Holes in Little Red Dots with LISA
 
 <p> Marta Volonteri, Rosalba Perna, Kienan Latzke-Cuadra, Melanie Habouzit, Maxime Trebitsch </p>
 <p>
@@ -67,7 +122,7 @@ The James Webb Space Telescope has uncovered a large population of compact,red, 
 <p> <b> Comments: </b> Submitted to PRD </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.03906v1"> https://arxiv.org/pdf/2612.03906v1 </a> </p>
 
-### 7) [2612.03531](https://arxiv.org/abs/2612.03531v1): Gaia Data Release 4: Classical pulsating stars, a gold mine for exploring the Milky Way in Space and Time
+### 12) [2612.03531](https://arxiv.org/abs/2612.03531v1): Gaia Data Release 4: Classical pulsating stars, a gold mine for exploring the Milky Way in Space and Time
 
 <p> Gaia Collaboration, G. Clementini, A. Garofalo, V. Ripepi, M. Trabucchi, J. De Ridder, N. Mowlavi, T. Lebzelter, P. Re Fiorentin, A. Spagna, A. Helmi, P. J. McMillan, M. Semczuk, M. Cruz Reyes, M. G. Lattanzi, T. Muraveva, M. Bellazzini, R. Molinaro, P. Montegriffo, T. Antoja, M. Romero-Gómez, P. Sartoretti, N. Chornay, D. W. Evans, O. L. Creevey, P. Huijse, L. Eyer, R. I. Anderson, P. Kervella, Ó. Jiménez-Arranz, R. Blomme, L. Chemin, P. García-Lario, M. Marconi, F. Arenou, M. Audard, B. Holl, S. Leccia, X. Luri, L. Monti, L. Palaversa, L. Rimoldini, E. Trentin, A. G. A. Brown, A. Vallenari, J. Sahlmann, J. H. J. de Bruijne, T. Prusti, C. Babusiaux, J. Bakker, A. Barbier, M. Biermann, C. Ducourant, C. Jordi, S. A. Klioner, U. Lammers, L. Lindegren, F. Mignard, S. Randich, R. Smiljanic, P. Tanga, D. Teyssier, N. A. Walton, C. Aerts, C. A. L. Bailer-Jones, U. Bastian, M. Cropper, R. Drimmel, A. Hutton, F. Jansen, D. Katz, C. Nicolas, C. Soubiran, F. Thévenin, F. van Leeuwen, R. Andrae, J. Castañeda, F. De Angeli, C. Fabricius, M. Fouesneau, Y. Frémat, L. Galluccio, A. Guerrier, U. Heiter, E. Masana, R. Messineo, K. Nienartowicz, F. Pailler, P. Panuzzo, W. Roux, G. M. Seabroke, R. Sordo, G. Gracia-Abril, A. Mora, J. Portell, M. Altmann, K. Benson, J. Berthier, P. W. Burgess, D. Busonero, G. Busso, C. Cacciari, H. Cánovas, J. M. Carrasco, B. Carry, A. Cellino, N. Cheek, Y. Damerdji, M. Davidson, P. de Teodoro, L. Delchambre, A. Dell'Oro, E. Fraile Garcia, D. Garabato, N. Garralda Torres, P. Gavras, R. Haigron, N. C. Hambly, D. L. Harrison, D. Hatzidimitriou, J. Hernández, S. T. Hodgkin, S. Jamal, G. Jevardat de Fombelle, S. Jordan, A. Krone-Martins, A. C. Lanzafame, A. Lobel, W. Löffler, A. Lorca, O. Marchal, P. M. Marrese, A. Moitinho, K. Muinonen, M. Nuñez Campos, I. Oreshina-Slezak, P. Osborne, E. Pancino, T. Pauwels, A. Recio-Blanco, M. Riello, A. C. Robin, T. Roegiers, L. M. Sarro, C. Siopis, M. Smith, A. Sozzetti, E. Utrilla, K. Weingrill, H. Zhao, U. Abbas, P. Ábrahám, A. Abreu Aramburu, S. Ahmed, V. S. Akhmetov, B. Alessi, D. Almeida, G. Altavilla, M. A. Álvarez, F. Anders, E. Anglada Varela, S. Baig, D. Baines, S. G. Baker, L. Balaguer-Núñez, Z. Balog, C. Barache, A. Barbieri, M. A. Barstow, S. Bartolomé, D. Bashi, J. -L. Bassilana, N. Baudeau, U. Becciani, W. Beordo, M. Bernet, C. Bertolotto, S. Bertone, L. Bianchi, A. Binnenfeld, J. Bland-Hawthorn, T. Boch, C. Boeche, F. Boix Duran, A. Bombrun, D. Bossini, S. Bouquillon, J. Braine, L. Bramante, E. Breedt, N. Brouillet, B. Bucciarelli, A. G. Butkevich, R. Buzzi, I. Caballero, D. Cabezas, E. Caffau, R. Cancelliere, T. Cantat-Gaudin, C. Cantero Mitjans, D. Capilla Guilarte, R. Carballo, M. I. Carnerero, L. Casamiquela, A. R. Casey, M. Castellani, A. Castro-Ginard, V. Cesare, S. Chamarthi, P. Charlot, C. Chaudet, A. Chiavassa, D. Chosson, M. Chritin, W. J. Cooper, T. Cornez, A. Couanon, S. Cowell, N. Cristi-Cambiaso, M. Crosta, C. Crowley, C. Dafonte, M. Dal Ponte, M. David, P. de Laverny, R. De March, G. De Somma, R. de Souza, A. de Torres, E. F. del Peloso, M. Delbo, A. Delgado, J. -B. Delisle, L. Denglos, T. E. Dharmawardena, F. Di Giacomo, C. Diener, E. Distefano, C. Dolding, I. Dolgakov, K. Dsilva, K. El-Badry, H. Enke, J. J. Escribano, P. Esquej, M. Fabrizio, S. Faes, S. Faigler, M. Fatović, G. Fedorets, A. Fernandez Centeno, J. Fernández-Hernández, P. Fernique, A. Fienga, F. Figueras, L. Filipello, C. Fouron, M. Gai, N. Gaillard, M. Galinier, A. Garcia-Serrano, E. Gerlach, R. Geyer, P. Giacobbe, G. Gilmore, S. Girona, G. Giuffrida, A. Gomboc, A. Gomez, J. González-Núñez, E. Gosset, M. Granvik, V. Gregori Barrera, B. Grieger, R. Guerra, R. Gutiérrez-Sánchez, S. Harnqvist, M. Haywood, S. L. Hidalgo, T. Hilger, D. Hobbs, C. Hottier, H. E. Huckle, J. Hurtado Moreno, M. Illingworth, A. Jorissen, J. Juaristi Campillo, T. Juhasz, Z. Kaczmarek, I. N. Kallimanis, S. Khanna, G. Kordopatis, A. J. Korn, Á. Kósp </p>
 <p>
@@ -78,7 +133,7 @@ Gaia Data Release 4 (DR4) provides multi-epoch photometry and astrometry for mor
 <p> <b> Comments: </b> 41 pages, 41 figures, 13 tables, Performance Verification Paper accompaning Gaia Data Release 4, submitted to Astronomy & Astrophysics, under revision after the referee report, main results unchanged </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.03531v1"> https://arxiv.org/pdf/2612.03531v1 </a> </p>
 
-### 8) [2612.02755](https://arxiv.org/abs/2612.02755v1): The Interstellar Medium in I Zw 18 seen with JWST/MIRI: V. Mapping the Ionization Structure and Source(s)
+### 13) [2612.02755](https://arxiv.org/abs/2612.02755v1): The Interstellar Medium in I Zw 18 seen with JWST/MIRI: V. Mapping the Ionization Structure and Source(s)
 
 <p> Ryan J. Vaught, Matilde Mingozzi, Bethan James, Leslie K. Hunt, Chris Richardson, Angela Adamo, Alessandra Aloisi, Francesca Annibali, Daniela Calzetti, Alec S. Hirschauer, B. T. Draine, Karin M. Sandstrom, Monica Tosi, Svea Hernandez, Macarena G. del Valle-Espinosa </p>
 <p>
@@ -89,7 +144,7 @@ Identifying the source of high-ionization emission from [Ne V], [O IV] and He II
 <p> <b> Comments: </b> Submitted, 11 Figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.02755v1"> https://arxiv.org/pdf/2612.02755v1 </a> </p>
 
-### 9) [2612.04423](https://arxiv.org/abs/2612.04423v1): J-Plus: Time Capsules Buried in Neighboring Gardens - II. The Stellar Populations of Globular Clusters in Nearby Late-Type Galaxies
+### 14) [2612.04423](https://arxiv.org/abs/2612.04423v1): J-Plus: Time Capsules Buried in Neighboring Gardens - II. The Stellar Populations of Globular Clusters in Nearby Late-Type Galaxies
 
 <p> Pedro Floriano, Ana L. Chies-Santos, Charles J. Bonatto, Pedro dos Santos-Lopes, Paula Coelho, Juan P. Caso, Thayse Pacheco, Nicholas Schweder-Souza, Niranjana P., L. A. Gutiérrez-Soto, Marco A Canossa-Gosteinski, Eduardo Machado-Pereira, Rafael S. de Souza, Helena Domínguez Sánchez, C. López-Sanjuan, H. Vázquez Ramió, A. J. Cenarro, A. Marín-Franch, R. E. Angulo, A. Ederoclite, D. Cristóbal-Hornillos, R. A. Dupke, C. Hernández-Monteagudo, M. Moles, L. Sodré, J. Varela </p>
 <p>
@@ -100,7 +155,7 @@ Globular Clusters (GCs) are fossil records of the early stages of galaxy formati
 <p> <b> Comments: </b> 20 pages, 15 figures, 3 tables, ApJ accepted </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.04423v1"> https://arxiv.org/pdf/2612.04423v1 </a> </p>
 
-### 10) [2612.02625](https://arxiv.org/abs/2612.02625v1): A Chandra-selected, dust-reddened broad-line AGN at z=5.919 in COSMOS-Web
+### 15) [2612.02625](https://arxiv.org/abs/2612.02625v1): A Chandra-selected, dust-reddened broad-line AGN at z=5.919 in COSMOS-Web
 
 <p> Nico Cappelluti, Hollis B. Akins, Naomi F. Carl, Caitlin M. Casey, Francesca Civano, Andreas L. Faisst, Seiji Fujimoto, Kohei Inayoshi, Aidan J. Kaminsky, Jeyhan S. Kartaltepe, Erini Lambrides, R. Michael Rich, J. Sterling, Takumi S. Tanaka </p>
 <p>
@@ -111,7 +166,7 @@ X-ray selection finds accreting black holes regardless of obscuration, yet few X
 <p> <b> Comments: </b> 16 pages, 7 figures, 3 tables. Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.02625v1"> https://arxiv.org/pdf/2612.02625v1 </a> </p>
 
-### 11) [2612.02619](https://arxiv.org/abs/2612.02619v1): UV escape fraction of young massive star clusters and implications for the high-redshift universe
+### 16) [2612.02619](https://arxiv.org/abs/2612.02619v1): UV escape fraction of young massive star clusters and implications for the high-redshift universe
 
 <p> Donglin Wu, Claude Cournoyer-Cloutier, Stefan Reissl, Brooke Polak, Sabrina M. Appel, Eric P. Andersson, Ralf S. Klessen, Mordecai-Mark Mac Low </p>
 <p>
@@ -122,7 +177,7 @@ At high redshift, a large fraction of stars are formed in star clusters. Therefo
 <p> <b> Comments: </b> 26 pages, 15 figures, submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.02619v1"> https://arxiv.org/pdf/2612.02619v1 </a> </p>
 
-### 12) [2612.02609](https://arxiv.org/abs/2612.02609v1): Frozen in Size: Rest-frame Near-infrared Size Evolution of Quiescent and Star-forming Galaxies since Redshift z=4 with JWST
+### 17) [2612.02609](https://arxiv.org/abs/2612.02609v1): Frozen in Size: Rest-frame Near-infrared Size Evolution of Quiescent and Star-forming Galaxies since Redshift z=4 with JWST
 
 <p> Gourab Nandi, Yicheng Guo, Farhanul Hasan, Shun Saito, Sandra M. Faber, Mauro Giavalisco, Anton M. Koekemoer, Elizabeth J. McGrath, Aldo Rodríguez-Puebla, Christina C. Williams </p>
 <p>
@@ -133,7 +188,7 @@ We investigate the stellar size-mass relation of galaxies across redshifts 0≤ 
 <p> <b> Comments: </b> 20 pages, 8 figures, 6 tables. Submitted to ApJ; revised in response to the referee's report </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.02609v1"> https://arxiv.org/pdf/2612.02609v1 </a> </p>
 
-### 13) [2612.02601](https://arxiv.org/abs/2612.02601v1): Reconciling mean free path measurements from Ly-continuum profile and Lyα forest at the end of reionization
+### 18) [2612.02601](https://arxiv.org/abs/2612.02601v1): Reconciling mean free path measurements from Ly-continuum profile and Lyα forest at the end of reionization
 
 <p> Prakash Gaikwad, Martin G. Haehnelt, James S. Bolton, Yongda Zhu, George D. Becker, Sindhu Satyavolu, Girish Kulkarni, Shikhar Asthana </p>
 <p>
@@ -144,7 +199,7 @@ Measurements of the mean free path (MFP) of HI ionizing photons based on stacked
 <p> <b> Comments: </b> 10 pages (+7 pages appendices), 5 figures (+6 figures appendices); submitted; Main results are summarized in Fig. 4 and Fig. 5 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.02601v1"> https://arxiv.org/pdf/2612.02601v1 </a> </p>
 
-### 14) [2612.02587](https://arxiv.org/abs/2612.02587v1): A universal mass fundamental plane and elevated stellar velocity dispersion for quiescent galaxies at 1 &lt; z &lt; 5
+### 19) [2612.02587](https://arxiv.org/abs/2612.02587v1): A universal mass fundamental plane and elevated stellar velocity dispersion for quiescent galaxies at 1 &lt; z &lt; 5
 
 <p> K. Ito, F. Valentino, P. Zhu, A. Pensabene, W. M. Baker, M. Tanaka, J. Antwi-Danso, G. Brammer, D. Ceverino, A. L. Faisst, A. Gallazzi, S. Gillman, M. L. Hamadouche, M. Hirschmann, C. K. Jespersen, T. Kakimoto, M. Kubo, M. Onodera, R. Shimakawa, K. E. Whitaker </p>
 <p>
@@ -155,7 +210,7 @@ We present an analysis of the dynamical properties of 96 quiescent galaxies at 1
 <p> <b> Comments: </b> 14 pages, 11 figures, and an appendix, submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.02587v1"> https://arxiv.org/pdf/2612.02587v1 </a> </p>
 
-### 15) [2612.02588](https://arxiv.org/abs/2612.02588v1): Supermassive Black Hole Accretion Rates and Mass Growth During Galaxy Mergers
+### 20) [2612.02588](https://arxiv.org/abs/2612.02588v1): Supermassive Black Hole Accretion Rates and Mass Growth During Galaxy Mergers
 
 <p> Julia M. Comerford, Maggie C. Huber </p>
 <p>
@@ -166,7 +221,7 @@ Galaxy mergers induce tidal torques that concentrate gas in the centers of mergi
 <p> <b> Comments: </b> Accepted for publication in ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.02588v1"> https://arxiv.org/pdf/2612.02588v1 </a> </p>
 
-### 16) [2612.02584](https://arxiv.org/abs/2612.02584v1): AGN broad and narrow emission lines in spectro-photometric CIGALE software
+### 21) [2612.02584](https://arxiv.org/abs/2612.02584v1): AGN broad and narrow emission lines in spectro-photometric CIGALE software
 
 <p> Emiliano Merlin, Borja Pérez-Díaz, Amelia Vietri, Lorenzo Napolitano, Andrea Grazian, Hao Zhang, Médéric Boquien, Véronique Buat, Denis Burgarella, Patrice Theulé, Flaminia Fortuni </p>
 <p>
@@ -177,7 +232,7 @@ Active galactic nuclei, now observed at high redshift with JWST, are key drivers
 <p> <b> Comments: </b> 25 pages, 13 figures. Submitted to Open Journal of Astrophysics </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.02584v1"> https://arxiv.org/pdf/2612.02584v1 </a> </p>
 
-### 17) [2612.02562](https://arxiv.org/abs/2612.02562v1): VENUS: An Intrinsically Ultra-faint, Strongly Lensed Galaxy Candidate at z~15
+### 22) [2612.02562](https://arxiv.org/abs/2612.02562v1): VENUS: An Intrinsically Ultra-faint, Strongly Lensed Galaxy Candidate at z~15
 
 <p> Vasily Kokorev, Seiji Fujimoto, Minami Nakane, John Chisholm, Steven L. Finkelstein, Joseph F. V. Allingham, Masamune Oguri, Michael Boylan-Kolchin, Connor A. Painter, Lukas J. Furtak, Eros Vanzella, Jose M. Diego, Miriam Golubchik, Adi Zitrin, Richard Pan, Abdurro'uf, Angela Adamo, Hollis B. Akins, Hakim Atek, Maruša Bradač, Larry D. Bradley, Gabriel Brammer, Dan Coe, Christopher J. Conselice, Pratika Dayal, Miroslava Dessauges-Zavadsky, Daniel J. Eisenstein, Andreas L. Faisst, Qinyue Fei, Nimish P. Hathi, Tiger Yu-Yang Hsiao, Kohei Inayoshi, Christian Kragh Jespersen, Jon Judež, Claudia D. P. Lagos, Paulo A. A. Lopes, Ray A. Lucas, Vladan Markov, Nicholas S. Martis, Jorryt Matthee, Matteo Messa, Julian B. Muñoz, Rohan P. Naidu, Masami Ouchi, Casey Papovich, Massimo Ricotti, Pierluigi Rinaldi, Daniel Schaerer, Anthony J. Taylor, Francesco Valentino, Hayley Williams, Chris Willott, Rogier A. Windhorst, Anita Zanella </p>
 <p>
@@ -188,7 +243,7 @@ The abundance of bright galaxies appears to decline rapidly toward z~15. Yet lit
 <p> <b> Comments: </b> 22 pages, 12 figures, 2 tables. Submitted to ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.02562v1"> https://arxiv.org/pdf/2612.02562v1 </a> </p>
 
-### 18) [2612.04417](https://arxiv.org/abs/2612.04417v1): Little Red Dots are merger-compacted galaxies with enveloped black holes
+### 23) [2612.04417](https://arxiv.org/abs/2612.04417v1): Little Red Dots are merger-compacted galaxies with enveloped black holes
 
 <p> Juan Urrutia, Malcolm Fairbairn, Ville Vaskonen, John Ellis </p>
 <p>
@@ -199,7 +254,7 @@ The Little Red Dots (LRDs) discovered by JWST are about ten times smaller than g
 <p> <b> Comments: </b> 19 pages, 12 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.04417v1"> https://arxiv.org/pdf/2612.04417v1 </a> </p>
 
-### 19) [2612.00734](https://arxiv.org/abs/2612.00734v1): Modeling JWST NIRCam Imaging Completeness for SKYSURF-IR
+### 24) [2612.00734](https://arxiv.org/abs/2612.00734v1): Modeling JWST NIRCam Imaging Completeness for SKYSURF-IR
 
 <p> Kamran Oskouie, Seth H. Cohen, Timothy Carleton, Rogier A. Windhorst, Rolf A. Jansen, S. P. Willner, Rafael Ortiz, Brenda Frye, Zachary Goisman, Massimo Ricotti, Christopher N. A. Willmer </p>
 <p>
@@ -210,7 +265,7 @@ The fraction of sources in a field that can be reliably detected at a given flux
 <p> <b> Comments: </b> 17 pages, 12 figures, 3 tables. Submitted to PASP </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.00734v1"> https://arxiv.org/pdf/2612.00734v1 </a> </p>
 
-### 20) [2612.00237](https://arxiv.org/abs/2612.00237v1): Ultra Deep MIRI/MRS observations of GHZ2 at z=12.34: Insights into its starburst-dominated nature with limited AGN contribution
+### 25) [2612.00237](https://arxiv.org/abs/2612.00237v1): Ultra Deep MIRI/MRS observations of GHZ2 at z=12.34: Insights into its starburst-dominated nature with limited AGN contribution
 
 <p> Ikki Mitsuhashi, Jorge A. Zavala, Javier Alvarez-Marquez, Yuichi Harikane, Tom J. L. C. Bakx, Marco Castellano, Antonello Calabro, Mark Dickinson, Steven L. Finkelstein, Maximilien Franco, Nimish P. Hathi, Michaela Hirschmann, Ryota Ikeda, Intae Jung, Anton M. Koekemoer, Ruqiu Lin, Pablo G. Perez-Gonzalez, Paola Santini, Katherine A. Suess, Elena Terlevich, Roberto Terlevich, L. Y. Aaron Yung </p>
 <p>
@@ -221,7 +276,7 @@ We present JWST/MIRI Medium Resolution Spectrometer (MRS) observations of the UV
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.00237v1"> https://arxiv.org/pdf/2612.00237v1 </a> </p>
 
-### 21) [2612.00174](https://arxiv.org/abs/2612.00174v1): COSMOSPAH: Sequencing Molecular Dust - The Relation between PAHs and the 2175A Bump at z = 1 and Implications for Higher Redshifts
+### 26) [2612.00174](https://arxiv.org/abs/2612.00174v1): COSMOSPAH: Sequencing Molecular Dust - The Relation between PAHs and the 2175A Bump at z = 1 and Implications for Higher Redshifts
 
 <p> Andreas L. Faisst, Wuji Wang, Denis Burgarella, Andrew Battisti, Darko Donevski, Kyle Finner, Steven Gillman, Carlotta Gruppioni, Jeyhan S. Kartaltepe, Marcus N. King, Thomas Lai, Lun-Jun Liu, Arianna Long, Georgios Magdis, Ambra Nanni, Huimin Qu, Alex Rodriguez, Giulia Rodighiero </p>
 <p>
@@ -232,7 +287,7 @@ We study the physical connection between the 2175A ultraviolet (UV) bump and pol
 <p> <b> Comments: </b> 16 pages, 11 figures, 3 tables, submitted to the Open Journal of Astrophysics </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.00174v1"> https://arxiv.org/pdf/2612.00174v1 </a> </p>
 
-### 22) [2612.00145](https://arxiv.org/abs/2612.00145v1): A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744
+### 27) [2612.00145](https://arxiv.org/abs/2612.00145v1): A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744
 
 <p> David Harvey, Ismail Nejjar, Ethan Tregidga, Felix Vecchi, Matthieu Schaller, Joop Schaye, Olga Fink </p>
 <p>
@@ -243,7 +298,7 @@ Galaxy clusters are uniquely suited to test the self-interacting nature of dark 
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.00145v1"> https://arxiv.org/pdf/2612.00145v1 </a> </p>
 
-### 23) [2612.00144](https://arxiv.org/abs/2612.00144v1): The Grand-Design Barred-Spiral Galaxy GWS-CC50 Hosting a Broad-Line AGN at z=2.9088: Implications for Giant Spiral Formation at Cosmic Noon
+### 28) [2612.00144](https://arxiv.org/abs/2612.00144v1): The Grand-Design Barred-Spiral Galaxy GWS-CC50 Hosting a Broad-Line AGN at z=2.9088: Implications for Giant Spiral Formation at Cosmic Noon
 
 <p> Isaac Cheng, Charles C. Steidel, Yuanze Ding, Rui Marques-Chaves, Zhuyun Zhuang, Daniel Schaerer, Naveen A. Reddy </p>
 <p>
@@ -254,7 +309,7 @@ We present a detailed multi-wavelength analysis of GWS-CC50, a massive star-form
 <p> <b> Comments: </b> Submitted to ApJ. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.00144v1"> https://arxiv.org/pdf/2612.00144v1 </a> </p>
 
-### 24) [2612.00137](https://arxiv.org/abs/2612.00137v1): Galaxy Evolution Across Cluster, Filament, and Field Environments in COSMOS-Web: Star Formation, Mass Assembly, and the Role of Filaments in Quenching
+### 29) [2612.00137](https://arxiv.org/abs/2612.00137v1): Galaxy Evolution Across Cluster, Filament, and Field Environments in COSMOS-Web: Star Formation, Mass Assembly, and the Role of Filaments in Quenching
 
 <p> Hossein Hatamnia, Bahram Mobasher, Andrew B. Newman, Sina Taamoli, Greta Toni, Mark J. Achenbach, Hollis B. Akins, Malte Brinch, Caitlin M. Casey, Nima Chartab, Yingjie Cheng, Nicole E. Drakos, Andreas L. Faisst, Finn Giddings, Santosh Harish, Lauren Henson, Jeyhan S. Kartaltepe, Ronaldo Laishram, Crystal L. Martin, Henry Joy McCracken, Lauro Moscardini, Louise Paquereau, Rasha M. Samir, David B. Sanders, Nick Scoville, Marko Shuntov, Sune Toft, John R. Weaver, Can Xu </p>
 <p>
@@ -265,7 +320,7 @@ We trace galaxy evolution across the cosmic web by applying a Multi-scale Morpho
 <p> <b> Comments: </b> 20 pages, 8 figures. Submitted to ApJ. Catalog available at https://github.com/hhatam/CosmicWeb </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.00137v1"> https://arxiv.org/pdf/2612.00137v1 </a> </p>
 
-### 25) [2611.41581](https://arxiv.org/abs/2611.41581v1): Inflationary Origins of Not-Quite-Primordial Black Holes
+### 30) [2611.41581](https://arxiv.org/abs/2611.41581v1): Inflationary Origins of Not-Quite-Primordial Black Holes
 
 <p> Soubhik Kumar, Gabriella Toryk </p>
 <p>
@@ -276,7 +331,7 @@ Primordial Black Holes (PBHs) provide compelling motivation to study an enhanced
 <p> <b> Comments: </b> 14 pages, 5 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.41581v1"> https://arxiv.org/pdf/2611.41581v1 </a> </p>
 
-### 26) [2611.41542](https://arxiv.org/abs/2611.41542v1): JWST Resolves Dust Emission from Individual Ejecta Clumps in Cassiopeia A: Dominant Grain Compositions Point to a Shell Merger in the Progenitor
+### 31) [2611.41542](https://arxiv.org/abs/2611.41542v1): JWST Resolves Dust Emission from Individual Ejecta Clumps in Cassiopeia A: Dominant Grain Compositions Point to a Shell Merger in the Progenitor
 
 <p> Tea Temim, Richard G. Arendt, Dan Milisavljevic, Danielle Dickinson, J. Martin Laming, Ilse De Looze, Christopher Fryer, Mikako Matsuura, Salvatore Orlando, Patrick Slane, Nathan Smith, Jeonghee Rho, William P. Blair, Ori D. Fox, Claes Fransson, Hans-Thomas Janka, Florian Kirchschlager, Paul P. Plucinsky, Felix D. Priestley, John C. Raymond, Armin Rest, Jacco Vink, Noah Zimmer </p>
 <p>
@@ -287,7 +342,7 @@ We present a study of dust emission in the supernova remnant (SNR) Cassiopeia A 
 <p> <b> Comments: </b> Published in ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.41542v1"> https://arxiv.org/pdf/2611.41542v1 </a> </p>
 
-### 27) [2611.41482](https://arxiv.org/abs/2611.41482v1): From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time
+### 32) [2611.41482](https://arxiv.org/abs/2611.41482v1): From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time
 
 <p> Yu Wang, Remo Ruffini, Giorgio Sonnino </p>
 <p>
@@ -298,7 +353,7 @@ Little Red Dots (LRDs), compact galaxies seen by the James Webb Space Telescope 
 <p> <b> Comments: </b> 40 pages, 6 figures, 4 tables. Accepted for publication in Astronomy Reports </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.41482v1"> https://arxiv.org/pdf/2611.41482v1 </a> </p>
 
-### 28) [2611.41433](https://arxiv.org/abs/2611.41433v1): A ν mechanism for speeding up star formation: from the first galaxies to the Local Group
+### 33) [2611.41433](https://arxiv.org/abs/2611.41433v1): A ν mechanism for speeding up star formation: from the first galaxies to the Local Group
 
 <p> Wen Yin, Daisuke Taniguchi, Tatsuki Sato, Yuma Narita, Kyosuke S. Sato, Itsuki Ogami, Junichi Baba </p>
 <p>
@@ -309,7 +364,7 @@ The James Webb Space Telescope finds more UV-bright galaxies at z≳12 than expe
 <p> <b> Comments: </b> 17 pages, 8 figures, including Supplemental Material </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.41433v1"> https://arxiv.org/pdf/2611.41433v1 </a> </p>
 
-### 29) [2611.40009](https://arxiv.org/abs/2611.40009v1): Modeling Globular Cluster Systems of the Giant Galaxies: Evolution from Redshift 1
+### 34) [2611.40009](https://arxiv.org/abs/2611.40009v1): Modeling Globular Cluster Systems of the Giant Galaxies: Evolution from Redshift 1
 
 <p> Isaac Smith, Oleg Y. Gnedin, Yingtian Chen </p>
 <p>
@@ -320,7 +375,7 @@ Globular cluster (GC) systems provide unique probes of the evolution of their ho
 <p> <b> Comments: </b> 21 pages, 16 figures, submitted to OJAp </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.40009v1"> https://arxiv.org/pdf/2611.40009v1 </a> </p>
 
-### 30) [2611.39430](https://arxiv.org/abs/2611.39430v1): Observing the First Supermassive Black Holes with JWST
+### 35) [2611.39430](https://arxiv.org/abs/2611.39430v1): Observing the First Supermassive Black Holes with JWST
 
 <p> Hyun Song, Junehyoung Jeon, Anthony Taylor, Volker Bromm </p>
 <p>
@@ -331,7 +386,7 @@ Observing the first generation of supermassive black holes (SMBHs) is essential 
 <p> <b> Comments: </b> 12 pages, 2 figures, Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.39430v1"> https://arxiv.org/pdf/2611.39430v1 </a> </p>
 
-### 31) [2611.38667](https://arxiv.org/abs/2611.38667v1): SKYSURF-IR: The Effect of Source Crowding on Faint Galaxy Completeness in JADES
+### 36) [2611.38667](https://arxiv.org/abs/2611.38667v1): SKYSURF-IR: The Effect of Source Crowding on Faint Galaxy Completeness in JADES
 
 <p> Kendall Johnston, Logan R. Conrad, Darby Kramer, Timothy Carleton, Kamran Oskouie, Rachel Honor, Rafael Ortiz, Seth H. Cohen, Rogier A. Windhorst </p>
 <p>
@@ -342,7 +397,7 @@ SKYSURF-IR is an archival project that uses the James Webb Space Telescope (JWST
 <p> <b> Comments: </b> 9 pages, 4 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.38667v1"> https://arxiv.org/pdf/2611.38667v1 </a> </p>
 
-### 32) [2611.38452](https://arxiv.org/abs/2611.38452v1): JWST Edge-on Disk Ice (JEDIce): An Analysis of PAH Signatures in Edge-on Class II T Tauri Disks
+### 37) [2611.38452](https://arxiv.org/abs/2611.38452v1): JWST Edge-on Disk Ice (JEDIce): An Analysis of PAH Signatures in Edge-on Class II T Tauri Disks
 
 <p> Charles Mentzer, Daniel Harsono, Jennifer B. Bergner, Emmanuel Dartois, Jennifer A. Noble, Zhi-Yun Li, Korash Assani, Maria Drozdovskaya, Mayank Narang, Yao-Lun Yang, Melissa McClure, Lukas Welzel, Will E. Thompson, Julia C. Santos </p>
 <p>
@@ -353,7 +408,7 @@ Polycyclic aromatic hydrocarbons (PAHs) are ubiquitous carbonaceous species in t
 <p> <b> Comments: </b> 23 pages, 12 main figures, 5 appendix figures, 1 table, accepted in ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.38452v1"> https://arxiv.org/pdf/2611.38452v1 </a> </p>
 
-### 33) [2611.38280](https://arxiv.org/abs/2611.38280v1): PAH suppression in galaxy cluster environment at z ~ 0.3
+### 38) [2611.38280](https://arxiv.org/abs/2611.38280v1): PAH suppression in galaxy cluster environment at z ~ 0.3
 
 <p> Pietro Benotto, Benedetta Vulcani, Giulia Rodighiero, Peter J. Watson </p>
 <p>
@@ -364,7 +419,7 @@ Polycyclic aromatic hydrocarbon (PAH) emission bands dominate the mid-infrared s
 <p> <b> Comments: </b> Accepted for publication in A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.38280v1"> https://arxiv.org/pdf/2611.38280v1 </a> </p>
 
-### 34) [2611.38181](https://arxiv.org/abs/2611.38181v1): Discovery of Externally Irradiated "Molecular Proplyds" in the Low-FUV Upper Scorpius star-forming region
+### 39) [2611.38181](https://arxiv.org/abs/2611.38181v1): Discovery of Externally Irradiated "Molecular Proplyds" in the Low-FUV Upper Scorpius star-forming region
 
 <p> Naman S. Bajaj, Andrew D. Sellek, Rossella Anania, Ilaria Pascucci, Jinyoung Serena Kim, Gregory J. Herczeg, Richard Alexander, Gabriele Cugno, Sierra L. Grant, Sophie C. Clark </p>
 <p>
@@ -375,7 +430,7 @@ External photoevaporation driven by UV radiation from massive stars is expected 
 <p> <b> Comments: </b> Accepted for publication in the Astrophysical Journal Letters (ApJ L) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.38181v1"> https://arxiv.org/pdf/2611.38181v1 </a> </p>
 
-### 35) [2611.38171](https://arxiv.org/abs/2611.38171v1): Characterizing Clumpy Galaxies in Structures at Cosmic Noon in the Abell 2744 Field
+### 40) [2611.38171](https://arxiv.org/abs/2611.38171v1): Characterizing Clumpy Galaxies in Structures at Cosmic Noon in the Abell 2744 Field
 
 <p> Emmet Golden-Marx, Benedetta Vulcani, Marco Gullieuszik, Giorgia Di Rosa, Peter J. Watson, Finn Giddings, Lu Shen, Carmelo Arcidiacono, Lorenzo Bazzanini, Pietro Bergamini, Elisa Bortolas, Laura Bisigello, Ben Forrest, Giorgia Girardi, Andrea Grazian, Weida Hu, Brian C. Lemaux, Marco Lombardi, Elisa Portaluri, Piero Rosati, Derek Sikorski, Matteo Simioni </p>
 <p>
@@ -386,7 +441,7 @@ Deep survey fields observed with JWST, particularly those hosting rich strong le
 <p> <b> Comments: </b> 18 pages, 12 figures. Submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.38171v1"> https://arxiv.org/pdf/2611.38171v1 </a> </p>
 
-### 36) [2611.38147](https://arxiv.org/abs/2611.38147v1): Extreme, but not impossible: Self-consistent stellar population models alleviate the implausibly efficient formation of a massive quiescent galaxy at z=4.9
+### 41) [2611.38147](https://arxiv.org/abs/2611.38147v1): Extreme, but not impossible: Self-consistent stellar population models alleviate the implausibly efficient formation of a massive quiescent galaxy at z=4.9
 
 <p> Minjung Park, David J. Setton, Anna de Graaff, Joel Leja, Leindert A. Boogaard, Sandro Tacchella, Benjamin D. Johnson, Charlie Conroy, Rachel Bezanson, Andy D. Goulding, Jenny Greene, Michaela Hirschmann, Michael V. Maseda, Ian McConachie, Rohan Naidu, Francesco Valentino, Fabian Walter, Bingjie Wang, Katherine E. Whitaker, Yunchong Zhang </p>
 <p>
@@ -397,7 +452,7 @@ Recent JWST spectroscopy has identified "maximally old" massive quiescent galaxi
 <p> <b> Comments: </b> Accepted for Publication in MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.38147v1"> https://arxiv.org/pdf/2611.38147v1 </a> </p>
 
-### 37) [2611.37914](https://arxiv.org/abs/2611.37914v1): DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas
+### 42) [2611.37914](https://arxiv.org/abs/2611.37914v1): DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas
 
 <p> Fan Zou, Elena Gallo, Tommaso Treu, Adriano Fontana, Guido Roberts-Borsani, Raunaq Singh Rai, Massimo Stiavelli, Giorgia Di Rosa, Daniel Gilman, Marco Lombardi, Piero Rosati, Paras Sharma, Ana Acebron, Lorenzo Bazzanini, Pietro Bergamini, Marusa Bradac, Antonello Calabro, Riccardo Caleno, Marco Castellano, Sunmyon Chon, Richard Ellis, Giovanni Gandolfi, Karl Glazebrook, Claudio Grillo, Matthew Malkan, Massimo Meneghetti, Matteo Messa, Takahiro Morishita, Themiya Nanayakkara, Evan Nunez-Cravin, Borja Perez-Diaz, Paola Santini, Raffaella Schneider, Michele Trenti, Eros Vanzella, Benedetta Vulcani, Tommaso Zana </p>
 <p>
@@ -408,7 +463,7 @@ We investigate A2744-QSO1, a triply lensed little red dot at z=7.04, with new ul
 <p> <b> Comments: </b> 26 pages, 10 figures, 3 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.37914v1"> https://arxiv.org/pdf/2611.37914v1 </a> </p>
 
-### 38) [2611.37832](https://arxiv.org/abs/2611.37832v1): Radio constraints on obscuring columns in local LRD analogues
+### 43) [2611.37832](https://arxiv.org/abs/2611.37832v1): Radio constraints on obscuring columns in local LRD analogues
 
 <p> Tao An, Ailing Wang, Ruqiu Lin </p>
 <p>
@@ -419,7 +474,7 @@ The "little red dots'' (LRDs) discovered by the James Webb Space Telescope (JWST
 <p> <b> Comments: </b> Under review at A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.37832v1"> https://arxiv.org/pdf/2611.37832v1 </a> </p>
 
-### 39) [2611.37790](https://arxiv.org/abs/2611.37790v1): Excess Broadband Lyman-Series Opacity in Deep JWST/NIRCam Imaging: Constraints on Galaxy-associated HI Absorption
+### 44) [2611.37790](https://arxiv.org/abs/2611.37790v1): Excess Broadband Lyman-Series Opacity in Deep JWST/NIRCam Imaging: Constraints on Galaxy-associated HI Absorption
 
 <p> Yongda Zhu, Eiichi Egami, Marcia J. Rieke, Laura C. Keating, Christopher Cain, Xiaohui Fan, George D. Becker, Andrew J. Bunker, Fengwu Sun, Anson D'Aloisio, Esteban Moreno, James S. Bolton, Valentina D'Odorico, Daniel J. Eisenstein, Yoshinobu Fudamoto, Martin G. Haehnelt, Kevin Hainline, Seyedazim Hashemi, Zhiyuan Ji, Girish Kulkarni, Xiaojing Lin, Zheng Ma, Maria Pudoka, George H. Rieke, Pierluigi Rinaldi, Brant Robertson, Christopher N. A. Willmer, Yunjing Wu, Junyu Zhang </p>
 <p>
@@ -430,7 +485,7 @@ The rapid saturation of the Lyα forest limits our view of the end of cosmic rei
 <p> <b> Comments: </b> Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.37790v1"> https://arxiv.org/pdf/2611.37790v1 </a> </p>
 
-### 40) [2611.37786](https://arxiv.org/abs/2611.37786v1): JWST/MIRI analysis of star formation and supermassive black hole growth from cosmic dawn to cosmic noon
+### 45) [2611.37786](https://arxiv.org/abs/2611.37786v1): JWST/MIRI analysis of star formation and supermassive black hole growth from cosmic dawn to cosmic noon
 
 <p> Jordan C. J. D'Silva, Christopher J. Conselice, Duncan Austin, Qiong Li, Louis Quilley, Vadim Rusakov, Carys J. E. Gilbert, Megan H. Martinez, Julien Marabotto </p>
 <p>
@@ -441,7 +496,7 @@ We investigate the union of star formation and supermassive black hole (SMBH) gr
 <p> <b> Comments: </b> 20 pages, 13 figures. Submitted for publication in MNRAS. Comments welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.37786v1"> https://arxiv.org/pdf/2611.37786v1 </a> </p>
 
-### 41) [2611.36279](https://arxiv.org/abs/2611.36279v1): A nearly complete census of ultra bright QSOs at z~4 in the southern hemisphere: the AGN Luminosity Function
+### 46) [2611.36279](https://arxiv.org/abs/2611.36279v1): A nearly complete census of ultra bright QSOs at z~4 in the southern hemisphere: the AGN Luminosity Function
 
 <p> Konstantina Boutsia, Andrea Grazian, Emanuele Giallongo, Stefano Cristiani, Fabio Fontanot, Giorgio Calderone, Valentina D'Odorico, Francesco Guarneri, Matteo Porru, Andrea Trost </p>
 <p>
@@ -452,7 +507,7 @@ We present a significantly extended and nearly complete determination of the Act
 <p> <b> Comments: </b> 5 pages, 7 figures, 7 tables. Accepted for publication in ApJ. Tables 6 and 7 will appear in their complete form in the published version </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.36279v1"> https://arxiv.org/pdf/2611.36279v1 </a> </p>
 
-### 42) [2611.35791](https://arxiv.org/abs/2611.35791v1): Illuminating Hubble-Dark Galaxies at Cosmic Noon and Beyond with JWST/MINERVA UDS-DR0
+### 47) [2611.35791](https://arxiv.org/abs/2611.35791v1): Illuminating Hubble-Dark Galaxies at Cosmic Noon and Beyond with JWST/MINERVA UDS-DR0
 
 <p> Advay Almal, Pralay Biswas, Yogesh Wadadekar </p>
 <p>
@@ -463,7 +518,7 @@ At z &gt; 3, rest-optical starlight redshifts beyond the HST's wavelength covera
 <p> <b> Comments: </b> Submitted to The Astrophysical Journal </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.35791v1"> https://arxiv.org/pdf/2611.35791v1 </a> </p>
 
-### 43) [2611.34802](https://arxiv.org/abs/2611.34802v1): Tipping the scales in Blue Jay: Dust energy balance overpredicts IR luminosity in galaxies at z~2
+### 48) [2611.34802](https://arxiv.org/abs/2611.34802v1): Tipping the scales in Blue Jay: Dust energy balance overpredicts IR luminosity in galaxies at z~2
 
 <p> Benjamin P. Collins, Sirio Belli, Letizia Bugiani, Amir H. Khoram, Minjung Park, Vanessa M. Brown, Joel Leja, Caterina Liboni, Gabriel Maheson, Matteo Sapori, Charlotte Simmonds, Anita Zanella </p>
 <p>
@@ -474,7 +529,7 @@ The spectral energy distribution (SED) of a galaxy encodes vital information abo
 <p> <b> Comments: </b> 18 pages, 15 figures, submitted to Astronomy & Astrophysics </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.34802v1"> https://arxiv.org/pdf/2611.34802v1 </a> </p>
 
-### 44) [2611.34789](https://arxiv.org/abs/2611.34789v2): The THESAN-ZOOM project: interpreting candidate Population III-enriched absorption line systems during reionization
+### 49) [2611.34789](https://arxiv.org/abs/2611.34789v2): The THESAN-ZOOM project: interpreting candidate Population III-enriched absorption line systems during reionization
 
 <p> Giulia Pruto, Laura Keating, Rahul Kannan, Ewald Puchwein, Aaron Smith, Enrico Garaldi, Mark Vogelsberger, William McClymont, Xuejian Shen, Sandro Tacchella </p>
 <p>
@@ -485,7 +540,7 @@ With JWST, metal absorption lines are now being detected at increasingly high re
 <p> <b> Comments: </b> 23 pages, 15 figures, submitted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.34789v2"> https://arxiv.org/pdf/2611.34789v2 </a> </p>
 
-### 45) [2611.34743](https://arxiv.org/abs/2611.34743v1): Black holes in little red and blue dots drive no superwinds in the first 1.5 billion years
+### 50) [2611.34743](https://arxiv.org/abs/2611.34743v1): Black holes in little red and blue dots drive no superwinds in the first 1.5 billion years
 
 <p> Mainak Singha, Yurina Nakazato, Wei Leong Tee </p>
 <p>
@@ -496,7 +551,7 @@ Galaxy-formation models rely on accreting black holes to expel gas from their ho
 <p> <b> Comments: </b> 16 pages, 5 figures, 1 table, 2 Extended Data figures, 1 Extended Data table. Submitted to a peer-reviewed journal. Data and code available at https://doi.org/10.5281/zenodo.24533555 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.34743v1"> https://arxiv.org/pdf/2611.34743v1 </a> </p>
 
-### 46) [2611.34127](https://arxiv.org/abs/2611.34127v1): An oxygen-rich supernova remnant in NGC 253 with narrow [N II] emission lines
+### 51) [2611.34127](https://arxiv.org/abs/2611.34127v1): An oxygen-rich supernova remnant in NGC 253 with narrow [N II] emission lines
 
 <p> Timo Kravtsov, Enrico Congiu, Joseph P. Anderson, Hanindyo Kuncarayakti, Seppo Mattila, Amirnezam Amiri, Ashley T. Barnes, Daniel A. Dale, Sanskriti Das, Oleg V. Egorov, Kathryn Grasha, Eric Habjan, Smita Mathur, Hsi-An Pan, Thomas G. Williams </p>
 <p>
@@ -507,7 +562,7 @@ Context. Supernova remnants (SNRs) are the final evolutionary stage of supernova
 <p> <b> Comments: </b> 6 pages, 4 figures, accepted for publication in A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.34127v1"> https://arxiv.org/pdf/2611.34127v1 </a> </p>
 
-### 47) [2611.33798](https://arxiv.org/abs/2611.33798v1): Less massive black holes in faint hosts: SED fitting of Little Red Dots within the Black Hole Star scenario
+### 52) [2611.33798](https://arxiv.org/abs/2611.33798v1): Less massive black holes in faint hosts: SED fitting of Little Red Dots within the Black Hole Star scenario
 
 <p> Haitong Liu, Lulu Fan, Yunkun Han, Yibin Luo </p>
 <p>
@@ -518,7 +573,7 @@ The James Webb Space Telescope (JWST) has revealed a population of compact sourc
 <p> <b> Comments: </b> 21 pages, 7 figures. Accepted for publication in The Astrophysical Journal </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.33798v1"> https://arxiv.org/pdf/2611.33798v1 </a> </p>
 
-### 48) [2611.33624](https://arxiv.org/abs/2611.33624v1): JWST Reveals Contrast Overdensities around Two ALMA-CRISTAL Galaxies at z~5.2
+### 53) [2611.33624](https://arxiv.org/abs/2611.33624v1): JWST Reveals Contrast Overdensities around Two ALMA-CRISTAL Galaxies at z~5.2
 
 <p> Shaoze Geng, Siwei Zou, Manuel Aravena, Nikolaus Z. Prusinski, Yi W. Ren, Andreas L. Faisst, Lilian L. Lee, Lun-Jun Liu, Juan Molina, Michael Romano, Bahareh S. Salmasi </p>
 <p>
@@ -529,7 +584,7 @@ The distribution of stellar mass between massive galaxies and their companions t
 <p> <b> Comments: </b> Submitted, comments are welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.33624v1"> https://arxiv.org/pdf/2611.33624v1 </a> </p>
 
-### 49) [2611.33142](https://arxiv.org/abs/2611.33142v1): VENUS: A Census of Strong Lensing in a 60-Cluster JWST Survey
+### 54) [2611.33142](https://arxiv.org/abs/2611.33142v1): VENUS: A Census of Strong Lensing in a 60-Cluster JWST Survey
 
 <p> Joseph F. V. Allingham, Lukas J. Furtak, Miriam Golubchik, Ashish K. Meena, Adi Zitrin, John Chisholm, Seiji Fujimoto, Vasily Kokorev, Abdurro'uf, Franz E. Bauer, Maruša Bradač, Gabriel Brammer, Dan Coe, José M. Diego, Henry C. Ferguson, Steven L. Finkelstein, Tiger Yu-Yang Hsiao, Yolanda Jiménez-Teja, José M. Palencia, Gregor Rihtaršič, Chris Willott, Rogier A. Windhorst, Hollis B. Akins, Ricardo O. Amorín, Larry D. Bradley, Chloe M. Cheng, Christopher J. Conselice, David A. Coulter, Pratika Dayal, Guillaume Desprez, Miroslava Dessauges-Zavadsky, Andreas L. Faisst, Qinyue Fei, Brenda Frye, Yuichi Harikane, Jeyhan S. Kartaltepe, Tomokazu Kiyota, Conor Larison, Paulo A. A. Lopes, Ray A. Lucas, Georgios E. Magdis, Nicholas S. Martis, Masami Ouchi, Richard Pan, Casey Papovich, Massimo Pascale, Justin D. R. Pierel, Tom Resseguier, Johan Richard, Massimo Ricotti, Luke Robbins, William Sheu, Fengwu Sun, Felix Vecchi, Brian Welch, Hiroto Yanagisawa </p>
 <p>
@@ -540,7 +595,7 @@ We present strong-lensing models for the 57 galaxy clusters observed in Cycle 4 
 <p> <b> Comments: </b> 51 pages, 16 figures, 2 tables. Submitted to ApJS. Lens models and catalogues will be released at https://jwst-venus.github.io </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.33142v1"> https://arxiv.org/pdf/2611.33142v1 </a> </p>
 
-### 50) [2611.32856](https://arxiv.org/abs/2611.32856v1): MINDS: The mid-infrared spectrum of the disk, jets, and winds of DG Tau
+### 55) [2611.32856](https://arxiv.org/abs/2611.32856v1): MINDS: The mid-infrared spectrum of the disk, jets, and winds of DG Tau
 
 <p> Manuel Güdel, Péter Ábrahám, Till Kaeufer, Ágnes Kóspál, József Varga, Nicole Pawellek, Kamber Schwarz, Valentin Christiaens, Danny Gasman, Matthias Samland, Ewine F. van Dishoeck, Thomas Henning, Aditya M. Arabhavi, Alessio Caratti o Garatti, Pacôme Estève, Adrian Glauser, Göran Olofsson, Benoît Tabone, Göran Östlin </p>
 <p>
@@ -551,7 +606,7 @@ DG Tau is one of the best-studied young stellar objects in transition from a Cla
 <p> <b> Comments: </b> 30 pages, 28 figures, 2 tables. Accepted (22 October 2026) for publication in Astronomy and Astrophysics </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.32856v1"> https://arxiv.org/pdf/2611.32856v1 </a> </p>
 
-### 51) [2611.32552](https://arxiv.org/abs/2611.32552v1): Resolving the Hubble Tension at 0.1σ with Early Dark Energy: Key Role of the Highest-redshift Galaxies from JWST Observations
+### 56) [2611.32552](https://arxiv.org/abs/2611.32552v1): Resolving the Hubble Tension at 0.1σ with Early Dark Energy: Key Role of the Highest-redshift Galaxies from JWST Observations
 
 <p> Guo-Hong Du, Tian-Nuo Li, Jing-Fei Zhang, Xin Zhang </p>
 <p>
@@ -562,7 +617,7 @@ We show that the Hubble tension can be resolved at the 0.1σ level within the ea
 <p> <b> Comments: </b> 9 pages, 4 figures, 1 table </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.32552v1"> https://arxiv.org/pdf/2611.32552v1 </a> </p>
 
-### 52) [2611.31633](https://arxiv.org/abs/2611.31633v1): H_3^+ forbidden rotational lines in a planetary nebula: JWST/MIRI detection in the Ring Nebula and ionization by the central star
+### 57) [2611.31633](https://arxiv.org/abs/2611.31633v1): H_3^+ forbidden rotational lines in a planetary nebula: JWST/MIRI detection in the Ring Nebula and ionization by the central star
 
 <p> David A. Neufeld, Paule Sonnentrucker, Joel D. Green </p>
 <p>
@@ -573,7 +628,7 @@ We report the detection of the forbidden pure rotational spectrum of H_3^+ in th
 <p> <b> Comments: </b> Accepted for publication in ApJ Letters. 13 pages, 5 figures, 1 table. Primary category: astro-ph.GA (cross-list: astro-ph.SR, physics.chem-ph). License: arXiv perpetual, non-exclusive license (the default; compatible with the AAS copyright agreement) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.31633v1"> https://arxiv.org/pdf/2611.31633v1 </a> </p>
 
-### 53) [2611.31385](https://arxiv.org/abs/2611.31385v1): Euclid: Discovery of a quasar at z = 8.13 hosting a 360-million-solar-mass black hole
+### 58) [2611.31385](https://arxiv.org/abs/2611.31385v1): Euclid: Discovery of a quasar at z = 8.13 hosting a 360-million-solar-mass black hole
 
 <p> J. Wolf, S. Belladitta, D. Yang, F. Guarneri, E. Bañados, J. F. Hennawi, J. -T. Schindler, R. E. Hviding, K. Jahnke, D. J. Mortlock, X. Fan, D. Stern, A. -C. Eilers, F. Wang, J. Yang, S. E. I. Bosman, C. J. Conselice, F. B. Davies, R. Decarli, A. C. N. Hughes, I. G. Momcheva, M. Onoue, L. N. Martinez-Ramirez, R. A. A. Bowler, M. Castellano, P. Dayal, Y. Matsuoka, Y. Fu, H. J. A. Rottgering, M. Salvato, J. Calhau, K. I. Caputi, G. Castignani, Y. Copin, A. de Graaff, J. M. Diego, P. R. M. Eisenhardt, A. Fontana, C. M. Gutierrez, Y. Harikane, H. Hoekstra, R. Maiolino, M. Schirmer, D. Scott, T. Sekine, F. Shankar, S. Serjeant, L. Spinoglio, G. Vietri, F. Walter, G. Zamorani, S. Andreon, C. Baccigalupi, M. Baldi, P. Battaglia, R. Bender, A. Biviano, M. Bolzonella, E. Branchini, M. Brescia, J. Brinchmann, S. Camera, G. Cañas-Herrera, V. Capobianco, C. Carbone, J. Carretero, F. J. Castander, S. Cavuoti, K. C. Chambers, A. Cimatti, C. Colodro-Conde, G. Congedo, L. Conversi, F. Courbin, H. M. Courtois, M. Cropper, J. -G. Cuby, H. Degaudenzi, G. De Lucia, H. Dole, F. Dubath, X. Dupac, S. Escoffier, M. Fabricius, M. Farina, R. Farinelli, S. Ferriol, P. Fosalba, S. Fotopoulou, N. Fourmanoit, M. Fumana, L. Gabarra, S. Galeotta, K. George, B. Gillis, C. Giocoli, J. Gracia-Carpio, A. Grazian, F. Grupp, S. V. H. Haugan, S. Hemmati, W. Holmes, I. M. Hook, F. Hormuth, A. Hornstrup, M. Huertas-Company, M. Jhabvala, B. Joachimi, S. Kermiche, A. Kiessling, B. Kubik, K. Kuijken, M. Kümmel, M. Kunz, H. Kurki-Suonio, R. Laureijs, A. M. C. Le Brun, V. Le Brun, S. Ligori, P. B. Lilje, I. Lloro, M. Magliocchetti, G. Mainetti, D. Maino, E. Maiorano, O. Mansutti, O. Marggraf, M. Martinelli, N. Martinet, F. Marulli, R. J. Massey, D. C. Masters, N. Mauri, C. J. R. McPartland, E. Medinaceli, S. Mei, M. Meneghetti, E. Merlin, G. Meylan, P. Monaco, A. Mora, M. Moresco, C. Moretti, L. Moscardini, R. Nakajima, C. Neissner, R. C. Nichol, S. -M. Niemi, C. Padilla, S. Paltani, F. Pasian, W. J. Percival, V. Pettorino, S. Pires, G. Polenta, M. Poncet, L. A. Popa, F. Raison, R. Rebolo, A. Renzi, J. Rhodes, G. Riccio, I. Risso, H. -W. Rix, F. Rizzo, E. Romelli, M. Roncarelli, R. Saglia, Z. Sakr, D. Sapone, M. Sauvage, J. A. Schewtschenko, P. Schneider, T. Schrabback, A. Secroun, E. Sihvola, P. Simon, C. Sirignano, G. Sirri, L. Stanco, P. Tallada-Crespí, A. N. Taylor, I. Tereno, N. Tessore, S. Toft, R. Toledo-Moreo, F. Torradeflot, I. Tutusaus, E. A. Valentijn, L. Valenziano, J. Valiviita, T. Vassallo, D. Vibert, Y. Wang, J. Weller, F. M. Zerbi, E. Zucca, J. García-Bellido </p>
 <p>
@@ -584,7 +639,7 @@ Quasars powered by rapid accretion onto supermassive black holes (SMBHs) have be
 <p> <b> Comments: </b> Published in Astronomy & Astrophysics, Volume 715, Article A356 on November 24, 2026 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.31385v1"> https://arxiv.org/pdf/2611.31385v1 </a> </p>
 
-### 54) [2611.31355](https://arxiv.org/abs/2611.31355v1): JWST/NIRSpec observations of AMORE6 suggest active Pop~III star formation in a self-polluted galaxy
+### 59) [2611.31355](https://arxiv.org/abs/2611.31355v1): JWST/NIRSpec observations of AMORE6 suggest active Pop~III star formation in a self-polluted galaxy
 
 <p> Mirko Curti, Elka Rusta, Stefania Salvadori, Stefano Carniani, Francesco D'Eugenio, Bianca Moreschini, Roberto Maiolino, Alessandro Marconi, Giacomo Venturi, Francesco Belfiore, Elisa Cataldi, Viola Gelli, Yuki Isobe, Xihan Ji, Mingyu Li, Robert G. Pascalau, James A. A. Trussler, Hannah Übler </p>
 <p>
@@ -595,7 +650,7 @@ AMORE6 is a strongly lensed (μ≃78), intrinsically faint galaxy at z=5.725, pr
 <p> <b> Comments: </b> Comments are welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.31355v1"> https://arxiv.org/pdf/2611.31355v1 </a> </p>
 
-### 55) [2611.31148](https://arxiv.org/abs/2611.31148v1): On the effect of a redshift- and metallicity-dependent top-heavy IMF on high-redshift UV luminosity functions
+### 60) [2611.31148](https://arxiv.org/abs/2611.31148v1): On the effect of a redshift- and metallicity-dependent top-heavy IMF on high-redshift UV luminosity functions
 
 <p> Keita Fukushima, Shuya Kitagawa, Akio K. Inoue, Tomoaki Ishiyama, Sunmyon Chon, Kazuyuki Omukai </p>
 <p>
@@ -606,7 +661,7 @@ JWST observations have revealed a higher-than-expected abundance of bright galax
 <p> <b> Comments: </b> 31 pages, 25 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.31148v1"> https://arxiv.org/pdf/2611.31148v1 </a> </p>
 
-### 56) [2611.29615](https://arxiv.org/abs/2611.29615v1): Velocity-Window Dependence of the Broad Hα Width-Luminosity Relation in Little Red Dots
+### 61) [2611.29615](https://arxiv.org/abs/2611.29615v1): Velocity-Window Dependence of the Broad Hα Width-Luminosity Relation in Little Red Dots
 
 <p> Haoyu Wang </p>
 <p>
@@ -617,7 +672,7 @@ Broad Balmer emission lines probe black hole masses and nuclear kinematics in hi
 <p> <b> Comments: </b> 14 pages, 5 figures, 4 tables. Reproduction package and derived catalogs archived at https://github.com/NianSi-AI/lrd-balmer-velocity-windows and https://doi.org/10.5281/zenodo.24426322 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.29615v1"> https://arxiv.org/pdf/2611.29615v1 </a> </p>
 
-### 57) [2611.28381](https://arxiv.org/abs/2611.28381v1): The JWST Resolved Stellar Populations Early Release Science Program. X. Cross-Observatory Proper Motion Measurements with HST and JWST
+### 62) [2611.28381](https://arxiv.org/abs/2611.28381v1): The JWST Resolved Stellar Populations Early Release Science Program. X. Cross-Observatory Proper Motion Measurements with HST and JWST
 
 <p> Jack T. Warfield, Nitya Kallivayalil, Sangmo Tony Sohn, Christopher T. Garling, Andrew B. Pace, Roeland P. van der Marel, Daniel R. Weisz, Mark A. Fardal, Niusha Ahvazi, Jay Anderson, Kaia R. Atzberger, Paul Bennet, Martha L. Boyer, Roger E. Cohen, Andrew A. Cole, Matteo Correnti, Andrew E. Dolphin, Marla C. Geha, Mario Gennaro, Kevin A. McKinnon, Kristen B. W. McQuinn, Max J. B. Newman, Ekta Patel, Karin M. Sandstrom, Alessandro Savino, Evan D. Skillman, Eduardo Vitral, Laura L. Watkins, Benjamin F. Williams </p>
 <p>
@@ -628,7 +683,7 @@ We present the first absolute systemic proper motion (PM) of a galaxy measured b
 <p> <b> Comments: </b> Submitted to ApJ. 31 pages, 12 figures, 4 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.28381v1"> https://arxiv.org/pdf/2611.28381v1 </a> </p>
 
-### 58) [2611.28212](https://arxiv.org/abs/2611.28212v1): Resolved internal dynamics of a globular cluster candidate in a cosmological simulation at cosmic dawn
+### 63) [2611.28212](https://arxiv.org/abs/2611.28212v1): Resolved internal dynamics of a globular cluster candidate in a cosmological simulation at cosmic dawn
 
 <p> Raffaele Pascale, Francesco Calura, Enrico Vesperini, Alessandro della Croce, Joakim Rosdahl, Alessandro Lupi </p>
 <p>
@@ -639,7 +694,7 @@ Globular clusters (GCs) are among the oldest and densest stellar systems in the 
 <p> <b> Comments: </b> Accepted in principle for publication in Nature Astronomy (6/11/2026), 4 Figures, 5 Extended Data Figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.28212v1"> https://arxiv.org/pdf/2611.28212v1 </a> </p>
 
-### 59) [2611.27979](https://arxiv.org/abs/2611.27979v3): Nearly pristine gas and hard ionizing radiation one billion years after the Big Bang
+### 64) [2611.27979](https://arxiv.org/abs/2611.27979v3): Nearly pristine gas and hard ionizing radiation one billion years after the Big Bang
 
 <p> Takahiro Morishita, Massimo Stiavelli, Tommaso Treu, Adriano Fontana, Guido Roberts-Borsani, Raunaq Singh Rai, Giorgia Di Rosa, Marco Lombardi, Piero Rosati, Borja Perez-Diaz, Eros Vanzella, Karl Glazebrook, Themiya Nanayakkara, Ana Acebron, Lorenzo Bazzanini, Pietro Bergamini, Davide Bevacqua, Marusa Bradac, Antonello Calabro, Riccardo Caleno, Marco Castellano, Sunmyon Chon, Richard S Ellis, Elena Gallo, Giovanni Gandolfi, Luca Graziani, Claudio Grillo, Joe Hopkins, Tucker Jones, Zhaoran Liu, Mario Llerena, Matthew Malkan, Massimo Meneghetti, Matteo Messa, Lorenzo Napolitano, Evan Haze Nunez-Cravin, Lorenzo Parente, Massimo Pascale, Laura Pentericci, Giulia Rodighiero, Matteo Saggini, Paola Santini, Raffaella Schneider, Michele Trenti, Benedetta Vulcani, Tommaso Zana, Fan Zou </p>
 <p>
@@ -650,7 +705,7 @@ The first stars formed out of light elements (H, He, and Li leftover from Big Ba
 <p> <b> Comments: </b> Submitted; author list and author contribution updated; typos corrected; spectra updated to the full depth </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.27979v3"> https://arxiv.org/pdf/2611.27979v3 </a> </p>
 
-### 60) [2611.27530](https://arxiv.org/abs/2611.27530v1): Blowing star formation away in AGN Hosts (BAH) - VI. Warm Molecular Outflows Driven by the Low-Luminosity AGN in NGC 3884
+### 65) [2611.27530](https://arxiv.org/abs/2611.27530v1): Blowing star formation away in AGN Hosts (BAH) - VI. Warm Molecular Outflows Driven by the Low-Luminosity AGN in NGC 3884
 
 <p> José Henrique Costa-Souza, Rogemar A. Riffel, Nadia L. Zakamska, Marina Bianchin, Maitê S. Z. de Mellos, Rogério Riffel, Gabriel L. Souza-Oliveira, Thaisa Storchi-Bergmann </p>
 <p>
@@ -661,7 +716,7 @@ We use the James Webb Space Telescope (JWST) Mid-Infrared Instrument (MIRI) Medi
 <p> <b> Comments: </b> Accepted for publication by AAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.27530v1"> https://arxiv.org/pdf/2611.27530v1 </a> </p>
 
-### 61) [2611.26710](https://arxiv.org/abs/2611.26710v1): Little Red Dots at Cosmic Noon: Spectroscopic Identification and Broad-Line Properties
+### 66) [2611.26710](https://arxiv.org/abs/2611.26710v1): Little Red Dots at Cosmic Noon: Spectroscopic Identification and Broad-Line Properties
 
 <p> Daniel J. Lyon, Yilun Ma, Ivo Labbe, Alberto Torralba, Jenny E. Greene, Jorryt Matthee, Karl Glazebrook, Andy D. Goulding, David J. Setton, Themiya Nanayakkara, Marianna Annunziatella, Aayush Desai, Eiichi Egami, Xiaohui Fan, Vasily Kokorev, Jiaxuan Li, Xiaojing Lin, Danilo Marchesini, Luke Robbins, Anna Sajina, Marcin Sawicki </p>
 <p>
@@ -672,7 +727,7 @@ We present Keck/NIRES, VLT/X-shooter, and Magellan/FIRE spectroscopic follow-up 
 <p> <b> Comments: </b> 27 pages, 12 figures, 6 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.26710v1"> https://arxiv.org/pdf/2611.26710v1 </a> </p>
 
-### 62) [2611.26685](https://arxiv.org/abs/2611.26685v1): Little Red Dots at Cosmic Noon: Spectroscopy Reveals Declining Abundance but a Non-Evolving Luminosity Function Shape
+### 67) [2611.26685](https://arxiv.org/abs/2611.26685v1): Little Red Dots at Cosmic Noon: Spectroscopy Reveals Declining Abundance but a Non-Evolving Luminosity Function Shape
 
 <p> Yilun Ma, Daniel J. Lyon, Jenny E. Greene, Alberto Torralba, Jorryt Matthee, Ivo Labbe, Andy D. Goulding, David J. Setton, Marianna Annunziatella, Aayush Desai, Eiichi Egami, Xiaohui Fan, Karl Glazebrook, Vasily Kokorev, Jiaxuan Li, Xiaojing Lin, Danilo Marchesini, Themiya Nanayakkara, Luke Robbins, Anna Sajina, Marcin Sawicki </p>
 <p>
@@ -683,7 +738,7 @@ Little red dots (LRDs) are an extremely abundant population of red, compact, bro
 <p> <b> Comments: </b> 22 pages, 11 figures, 4 tables. Submitted to ApJ. All comments are welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.26685v1"> https://arxiv.org/pdf/2611.26685v1 </a> </p>
 
-### 63) [2611.26683](https://arxiv.org/abs/2611.26683v1): Water-ice formation in Ophiuchus follows the local irradiation
+### 68) [2611.26683](https://arxiv.org/abs/2611.26683v1): Water-ice formation in Ophiuchus follows the local irradiation
 
 <p> Stefan Meingast, Zhetai Cao </p>
 <p>
@@ -694,7 +749,7 @@ Water ice only appears on interstellar dust grains beyond a certain depth into a
 <p> <b> Comments: </b> Accepted for publication in A&A (Letter); 7 pages, 6 figures, 2 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.26683v1"> https://arxiv.org/pdf/2611.26683v1 </a> </p>
 
-### 64) [2611.26620](https://arxiv.org/abs/2611.26620v1): Little Red Dots from Primordial Vacuum Bubbles
+### 69) [2611.26620](https://arxiv.org/abs/2611.26620v1): Little Red Dots from Primordial Vacuum Bubbles
 
 <p> Miguel Barroso Varela, Katherine Freese, Matthew Kleban, Cameron Norton, Evangelos I. Sfakianakis </p>
 <p>
@@ -705,7 +760,7 @@ Quantum tunneling transverse to the inflaton trajectory can produce 10^6&ndash;1
 <p> <b> Comments: </b> 6+9 pages, 2 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.26620v1"> https://arxiv.org/pdf/2611.26620v1 </a> </p>
 
-### 65) [2611.26483](https://arxiv.org/abs/2611.26483v1): The Galaxy Activity, Torus, and Outflow Survey: N. Little Red Dots are not dust deficient: constraints from Seyfert 1 JWST spectra
+### 70) [2611.26483](https://arxiv.org/abs/2611.26483v1): The Galaxy Activity, Torus, and Outflow Survey: N. Little Red Dots are not dust deficient: constraints from Seyfert 1 JWST spectra
 
 <p> C. Ramos Almeida, R. Maiolino, I. García-Bernete, A. Alonso-Herrero, L. Zhang, M. Pereira-Santaella, A. Asensio Ramos, S. Hönig, N. Levenson, P. Pérez-González, O. González-Martín, D. Rosario, R. Davies, X. Ji, E. Lopez-Rodriguez, A. Audibert, F. Combes, E. Bellocchi, P. Boorman, A. Bunker, L. Colina, T. Diaz-Santos, F. Donnan, S. García-Burillo, B. García-Lorenzo, L. Hermosa Muñoz, E. Hicks, M. Imanishi, A. Labiano, C. Ricci, D. Rigopoulou, M. Stalevski </p>
 <p>
@@ -716,7 +771,7 @@ Little Red Dots (LRDs) are compact, red sources discovered by JWST. Most show br
 <p> <b> Comments: </b> 11 pages, 6 figures and appendix. Submitted to A&A. Stacks and models available in Zenodo: https://doi.org/10.5281/zenodo.24369628 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.26483v1"> https://arxiv.org/pdf/2611.26483v1 </a> </p>
 
-### 66) [2611.24698](https://arxiv.org/abs/2611.24698v1): Deep Multiwavelength Constraints on the Host Galaxies and Black-Hole Growth of Dwarf AGNs
+### 71) [2611.24698](https://arxiv.org/abs/2611.24698v1): Deep Multiwavelength Constraints on the Host Galaxies and Black-Hole Growth of Dwarf AGNs
 
 <p> Wei Leong Tee, W. N. Brandt, Zhibo Yu, Fan Zou, Bojun Zhang </p>
 <p>
@@ -727,7 +782,7 @@ We present a multiwavelength population study of 56 X-ray-detected dwarf galaxie
 <p> <b> Comments: </b> 22+4 pages, 12+1 figures, 1+1 tables, accepted for publication in ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.24698v1"> https://arxiv.org/pdf/2611.24698v1 </a> </p>
 
-### 67) [2611.24630](https://arxiv.org/abs/2611.24630v1): The Gas-Phase Metallicity and Nitrogen abundances in typical galaxies at z~5
+### 72) [2611.24630](https://arxiv.org/abs/2611.24630v1): The Gas-Phase Metallicity and Nitrogen abundances in typical galaxies at z~5
 
 <p> Claudia Di Cesare, Gauri Kotiwale, Jorryt Matthee, Alice Shapley, Alba Covelo-Paz, Kasper E. Heintz, Pascal A. Oesch, Edoardo Iani, Anna Frebel, Daichi Kashino, Ivan G. Kramarenko, Sara Mascia, Rohan P. Naidu, Irene Shivaei, Alberto Torralba, Rongmon Bordoloi, Emma Giovinazzo, Jasleen Matharu </p>
 <p>
@@ -738,7 +793,7 @@ The relation between stellar mass and gas-phase metallicity (MZR) is a key trace
 <p> <b> Comments: </b> Main text 16 pages, 8 figures. Main results in Fig. 5 and Fig. 6. Submitted to A&A. Comments are welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.24630v1"> https://arxiv.org/pdf/2611.24630v1 </a> </p>
 
-### 68) [2611.24584](https://arxiv.org/abs/2611.24584v1): JCMT POL-2 observations of NGC 253: evidence for large-scale reordering of magnetic fields in giant molecular cloud complexes
+### 73) [2611.24584](https://arxiv.org/abs/2611.24584v1): JCMT POL-2 observations of NGC 253: evidence for large-scale reordering of magnetic fields in giant molecular cloud complexes
 
 <p> Kate Pattle, Walter K. Gear </p>
 <p>
@@ -749,7 +804,7 @@ In this paper we present observations of the magnetic field of the starburst gal
 <p> <b> Comments: </b> 14 pages, 12 figures, 1 table. Accepted for publication in MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.24584v1"> https://arxiv.org/pdf/2611.24584v1 </a> </p>
 
-### 69) [2611.24217](https://arxiv.org/abs/2611.24217v2): A Tight Broad-line Width-Luminosity Relation in Little Red Dots and Its Consequence for Virial Black Hole Masses
+### 74) [2611.24217](https://arxiv.org/abs/2611.24217v2): A Tight Broad-line Width-Luminosity Relation in Little Red Dots and Its Consequence for Virial Black Hole Masses
 
 <p> Haoyu Wang </p>
 <p>
@@ -760,7 +815,7 @@ JWST has uncovered compact high-redshift sources with red, ~ 5000 K optical cont
 <p> <b> Comments: </b> 19 pages, 4 figures, 4 tables. Data and reproduction code: https://github.com/NianSi-AI/lrd-width-luminosity </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.24217v2"> https://arxiv.org/pdf/2611.24217v2 </a> </p>
 
-### 70) [2611.24110](https://arxiv.org/abs/2611.24110v2): Multi-epoch imaging observations of the Galactic Center with NIRCam and MIRI
+### 75) [2611.24110](https://arxiv.org/abs/2611.24110v2): Multi-epoch imaging observations of the Galactic Center with NIRCam and MIRI
 
 <p> Rainer Schödel, Adam Ginsburg, Steve Longmore, Francisco Nogueras-Lara, John Bally, Samantha Adams, María Álvarez-Santiago, Pau Amaro Seoane, Konstantina Anastasopoulou, Mayura Balakrishnan, Ashley T. Barnes, Giuseppe Bono, Lucía Bravo Ferres, Aaron Bryant, Nazar Budaiev, Santi Cassisi, Anna Ciurlo, Angela S. Cotera, Tuan Do, Marco Donati, Frank Eisenhauer, Rubén Fedriani, Naomi F. Schmökel, Anja Feldmeier-Krause, Karl Fiteni, Nicole M. Ford, A. Teresa Gallego Calvente, Macarena García Marín, Pablo García, Angela Gardini, Andrea M. Ghez, Savannah R. Gramze, Lena Großekathöfer, Alessia Gualandris, Mario G. Guarcello, Daryl Haggard, Matthew J. Hankins, Jonathan D. Henshaw, Matthew W. Hosek, Yue Hu, Namitha Issac, Ralf S. Klessen, J. M. Diederik Kruijssen, Alex Lazarian, Xingchen Li, Mattia Libralato, Dani R. Lipman, Xing Lu, Shifra Mandel, Roeland P. van der Marel, Sera Markoff, Álvaro Martínez-Arranz, Alessandra Mastrobuono-Battisti, Maria Melamed, Joseph M. Michail, Kaya Mori, Mark R. Morris, Lena Murchikova, Francisco Najarro, David Nataf, Nadine Neumayer, Shogo Nishiyama, Masayoshi Nobukawa, Xing Pan, Maya A. Petkova, Gabriele Ponti, Pau Ramos, Carlos G. Román-Zúñiga, Nils Ryde, Nadeen B. Sabha, Claudio Salvo-Guajardo, Álvaro Sánchez-Monge, Mathias Schultheis, Stephen Serjeant, Lijing Shao, Janet P. Simpson, Mattia C. Sormani, Shunya Takekawa, Brian Thorsbro, Pablo Torne, Robin Tress, Álvaro Valenzuela Navarro, Daniel L. Walker, Fengwei Xu, Siyao Xu, Michal Zajaček, Qizhou Zhang, Manuela Zoccali </p>
 <p>
@@ -771,7 +826,7 @@ The center of the Milky Way is the densest and most extreme environment in our G
 <p> <b> Comments: </b> Submitted as White Paper to STScI </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.24110v2"> https://arxiv.org/pdf/2611.24110v2 </a> </p>
 
-### 71) [2611.23391](https://arxiv.org/abs/2611.23391v1): Are AGN Required? Updated Photoionization Models for Rest-UV Line Diagnostics in Reionization-era Galaxies
+### 76) [2611.23391](https://arxiv.org/abs/2611.23391v1): Are AGN Required? Updated Photoionization Models for Rest-UV Line Diagnostics in Reionization-era Galaxies
 
 <p> Jiayang Yang, Casey Papovich, Weida Hu, Taylor A. Hutchison, Rebecca L. Larson, Pablo Arrabal Haro, Anthony J. Taylor, Ray Garner, Kaila Ronayne, Nikko J. Cleri, Steven L. Finkelstein, Bren E. Backhaus, Micaela B. Bagley, Justin W. Cole, Jeyhan S. Kartaltepe </p>
 <p>
@@ -782,7 +837,7 @@ Rest-frame ultraviolet (UV) emission lines in galaxies provide important probes 
 <p> <b> Comments: </b> 31 pages, 16 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.23391v1"> https://arxiv.org/pdf/2611.23391v1 </a> </p>
 
-### 72) [2611.23385](https://arxiv.org/abs/2611.23385v1): Leading Axion Sensitivity with Interstellar Medium Optical Line Emission
+### 77) [2611.23385](https://arxiv.org/abs/2611.23385v1): Leading Axion Sensitivity with Interstellar Medium Optical Line Emission
 
 <p> Rebecca K. Leane, Gowri Sundaresan </p>
 <p>
@@ -793,7 +848,7 @@ We introduce interstellar optical line emission as a new probe of axion dark mat
 <p> <b> Comments: </b> 5+9 pages, 5+3 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.23385v1"> https://arxiv.org/pdf/2611.23385v1 </a> </p>
 
-### 73) [2611.23367](https://arxiv.org/abs/2611.23367v1): JWST Observations of Starbursts: Polycyclic Aromatic Hydrocarbons in the NGC 253 Superwind
+### 78) [2611.23367](https://arxiv.org/abs/2611.23367v1): JWST Observations of Starbursts: Polycyclic Aromatic Hydrocarbons in the NGC 253 Superwind
 
 <p> Serena A. Cronin, Alberto D. Bolatto, Rebecca C. Levy, Karl D. Gordon, Elizabeth Tarantino, Martha L. Boyer, Lindsey Hands, Hannah B. Koziol, Adam K. Leroy, Patricia A. Arens, Leindert A. Boogaard, Daniel A. Dale, Fergus R. Donnan, Grant P. Donnelly, Kimberly L. Emig, Deanne B. Fisher, Rodrigo Herrera-Camus, Ralf S. Klessen, Thomas S. -Y. Lai, Laura Lenkić, Ashley E. Lieber, Laura A. Lopez, Sebastian Lopez, David S. Meier, Elisabeth A. C. Mills, Juergen Ott, Debosmita Pathak, Sophie L. Robbins, Helena M. Richie, Karin M. Sandstrom, Kaitlyn E. Sheriff, J. D. T. Smith, Yu-Hsuan Teng, Sylvain Veilleux, Vicente Villanueva, Fabian Walter, Paul P. van der Werf </p>
 <p>
@@ -804,7 +859,7 @@ We present the first spatially resolved study of polycyclic aromatic hydrocarbon
 <p> <b> Comments: </b> 18 pages, 5 main figures, 4 appendix figures, submitted to ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.23367v1"> https://arxiv.org/pdf/2611.23367v1 </a> </p>
 
-### 74) [2611.23150](https://arxiv.org/abs/2611.23150v1): oMEGACat-JWST I.: Project description and photometric data release
+### 79) [2611.23150](https://arxiv.org/abs/2611.23150v1): oMEGACat-JWST I.: Project description and photometric data release
 
 <p> Maximilian Häberle, Callie Clontz, Massimo Griggio, Mattia Libralato, Isabella Carlton, Stefano Souza, Nadine Neumayer, Anil Seth, Peter J. Smith, Jay Anderson, Mayte Alfaro-Cuello, Holger Baumgardt, Luigi R. Bedin, Andrea Bellini, Steven Chen, James E. Davies, Anna de Graaff, Jeremy Hare, Oleg Kargaltsev, Kameron Goold, Michele Scalco, Zixian Wang, Matthew Whitaker </p>
 <p>
@@ -815,7 +870,7 @@ Omega Centauri (NGC 5139, ω Cen) is the most massive globular cluster in the Mi
 <p> <b> Comments: </b> 16 pages, 11 Figures; Submitted to Astronomy and Astrophysics </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.23150v1"> https://arxiv.org/pdf/2611.23150v1 </a> </p>
 
-### 75) [2611.22487](https://arxiv.org/abs/2611.22487v1): Dual and Binary AGN at Cosmic Dawn: The need for a JWST Program to resolve the merger channel of Early Black Hole Growth
+### 80) [2611.22487](https://arxiv.org/abs/2611.22487v1): Dual and Binary AGN at Cosmic Dawn: The need for a JWST Program to resolve the merger channel of Early Black Hole Growth
 
 <p> Filippo Mannucci, Matteo Ceci, Norman A. Grogin, Anton M. Koekemoer, Muhammad A. Latif, Alessandro Marconi, Enikő Regős, Raffaella Schneider, Martina Scialpi, Giulia Tozzi, Alessandro Trinca, Giacomo Venturi, Maria Vittoria Zanchettin, Huanian Zhang </p>
 <p>
@@ -826,7 +881,7 @@ The discovery with JWST of accreting black holes (BHs) at z=4-9 in numbers far e
 <p> <b> Comments: </b> MCT Concept White Paper, Genesis initiative, comments are welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.22487v1"> https://arxiv.org/pdf/2611.22487v1 </a> </p>
 
-### 76) [2611.22007](https://arxiv.org/abs/2611.22007v1): The interplay between ionized and warm molecular gas in the turbulent intragroup medium of Stephan's Quintet
+### 81) [2611.22007](https://arxiv.org/abs/2611.22007v1): The interplay between ionized and warm molecular gas in the turbulent intragroup medium of Stephan's Quintet
 
 <p> Philip Appleton, Pierre Guillard, Ute Lisenfeld, C. Kevin Xu, Francois Boulanger, Jonathan Braine, Aditya Togi, Sarah Gallagher, Pathayappura Aromal, Bjorn Emonts, Loreto Barcos Munoz, Pierre-Alain Duc, Benjamin Godard, George Helou, Patrick Ogle, Ewan O'Sullivan, William Reach, Tanio Diaz Santos </p>
 <p>
@@ -837,7 +892,7 @@ Using JWST MIRI spectroscopy, we explore the multi-phase intergalactic gas in th
 <p> <b> Comments: </b> 21 pages, 7 figures: Accepted for publication in the Astrophysical Journal, November 2026 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.22007v1"> https://arxiv.org/pdf/2611.22007v1 </a> </p>
 
-### 77) [2611.21761](https://arxiv.org/abs/2611.21761v1): Diverse Stellar Components Resolved by JWST in the Massive Galaxy SPT0311-58
+### 82) [2611.21761](https://arxiv.org/abs/2611.21761v1): Diverse Stellar Components Resolved by JWST in the Massive Galaxy SPT0311-58
 
 <p> Briana Wirag, Jack E. Birkin, Justin S. Spilker, Dazhi Zhou, Manuel Aravena, Melanie Archipley, James R. Burgoyne, Jared Cathey, Scott C. Chapman, Anthony H. Gonzalez, Ryley Hill, Nicholas LeVar, Kedar A. Phadke, Vismaya Pillai, Ana C. Posses, Nikolaus Sulzenauer, Joaquin D. Vieira, David Vizgan, Axel Weiß, Nan Zhang </p>
 <p>
@@ -848,7 +903,7 @@ SPT0311-58 is comprised of two clumpy dusty star-forming galaxies inhabiting a z
 <p> <b> Comments: </b> 21 pages, 8 figures, 2 tables, Accepted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.21761v1"> https://arxiv.org/pdf/2611.21761v1 </a> </p>
 
-### 78) [2611.21738](https://arxiv.org/abs/2611.21738v1): Shocks and Trails in the Circumgalactic Medium Driven by Runaway Supermassive Black Holes
+### 83) [2611.21738](https://arxiv.org/abs/2611.21738v1): Shocks and Trails in the Circumgalactic Medium Driven by Runaway Supermassive Black Holes
 
 <p> Kung-Yi Su, Claude-André Faucher-Giguère </p>
 <p>
@@ -859,7 +914,7 @@ Runaway supermassive black holes (SMBHs) have long been predicted. RBH-1, discov
 <p> <b> Comments: </b> 15 pages, 8 figures, 1 table </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.21738v1"> https://arxiv.org/pdf/2611.21738v1 </a> </p>
 
-### 79) [2611.21433](https://arxiv.org/abs/2611.21433v1): Kinetic Monte Carlo modeling of ammonium formate NH_4^+HCOO^- and ammonium cyanate NH_4^+OCN^- in interstellar ices
+### 84) [2611.21433](https://arxiv.org/abs/2611.21433v1): Kinetic Monte Carlo modeling of ammonium formate NH_4^+HCOO^- and ammonium cyanate NH_4^+OCN^- in interstellar ices
 
 <p> Joseph Salaris, Robin Toonen, Rens Waters, Herma Cuppen </p>
 <p>
@@ -870,7 +925,7 @@ JWST observations have revealed evidence for NH_4^+ in the ices of the Chamaeleo
 <p> <b> Comments: </b> 16 pages, 11 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.21433v1"> https://arxiv.org/pdf/2611.21433v1 </a> </p>
 
-### 80) [2611.20358](https://arxiv.org/abs/2611.20358v1): Tracing the Luminosity Evolution of Globular Cluster Systems with JWST: MACS J1149.5+2223 at z=0.544
+### 85) [2611.20358](https://arxiv.org/abs/2611.20358v1): Tracing the Luminosity Evolution of Globular Cluster Systems with JWST: MACS J1149.5+2223 at z=0.544
 
 <p> Jessica M. Berkheimer, Rogier A. Windhorst, William E. Harris, Timothy Carleton, Rafael Ortiz, S. P. Willner </p>
 <p>
@@ -881,7 +936,7 @@ We present a study of the compact-source population associated with the massive 
 <p> <b> Comments: </b> Submitted to The Astronomical Journal </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.20358v1"> https://arxiv.org/pdf/2611.20358v1 </a> </p>
 
-### 81) [2611.20236](https://arxiv.org/abs/2611.20236v1): Unveiling the Multi-Phase Outflow in NGC 4151 with JWST Observations - I. Integrated Properties of the Outflow
+### 86) [2611.20236](https://arxiv.org/abs/2611.20236v1): Unveiling the Multi-Phase Outflow in NGC 4151 with JWST Observations - I. Integrated Properties of the Outflow
 
 <p> Léa M. Feuillet, Steve Kraemer, Anna Trindade Falcão, Travis C. Fischer, Mitchell Revalski, Lee Armus, Riccardo Middei, James N. Reeves, Valentina Braito </p>
 <p>
@@ -892,7 +947,7 @@ The biconical outflow of the nearby Seyfert 1.5 AGN NGC 4151 has been studied ac
 <p> <b> Comments: </b> 18 pages, 9 figures, 6 tables. Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.20236v1"> https://arxiv.org/pdf/2611.20236v1 </a> </p>
 
-### 82) [2611.19631](https://arxiv.org/abs/2611.19631v2): Orion I: Discovery of an Isolated dE,N Galaxy at 60 Megaparsecs
+### 87) [2611.19631](https://arxiv.org/abs/2611.19631v2): Orion I: Discovery of an Isolated dE,N Galaxy at 60 Megaparsecs
 
 <p> W. E. Harris, T. Carleton, R. Ortiz, L. Furtak, J. Berkheimer, R. Honor, B. Frye, B. Holwerda, C. Willmer, R. Windhorst </p>
 <p>
@@ -903,7 +958,7 @@ Inspection of deep JWST images centered on the lensing cluster of galaxies MACS 
 <p> <b> Comments: </b> Submitted and reviewed for AJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.19631v2"> https://arxiv.org/pdf/2611.19631v2 </a> </p>
 
-### 83) [2611.18850](https://arxiv.org/abs/2611.18850v1): Interpreting JWST UV luminosity functions and angular correlation functions via a "universal language" for high-redshift galaxies
+### 88) [2611.18850](https://arxiv.org/abs/2611.18850v1): Interpreting JWST UV luminosity functions and angular correlation functions via a "universal language" for high-redshift galaxies
 
 <p> Ivan Nikolić, Andrei Mesinger, Steven G. Murray </p>
 <p>
@@ -914,7 +969,7 @@ The James Webb Space Telescope (JWST) found more bright z≳10 galaxies than exp
 <p> <b> Comments: </b> 23 pages, 21 figures. Submitted to A&A. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.18850v1"> https://arxiv.org/pdf/2611.18850v1 </a> </p>
 
-### 84) [2611.17582](https://arxiv.org/abs/2611.17582v1): Hydrodynamic and photoionization analysis of a Cosmic Dawn dwarf galaxy based on a JWST-inferred star formation history
+### 89) [2611.17582](https://arxiv.org/abs/2611.17582v1): Hydrodynamic and photoionization analysis of a Cosmic Dawn dwarf galaxy based on a JWST-inferred star formation history
 
 <p> B. Melekh, S. Chudyk, I. Koshmak </p>
 <p>
@@ -925,7 +980,7 @@ We investigate the evolution of the emergent spectrum of the Cosmic Dawn dwarf g
 <p> <b> Comments: </b> 13 pages, 7 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.17582v1"> https://arxiv.org/pdf/2611.17582v1 </a> </p>
 
-### 85) [2611.17337](https://arxiv.org/abs/2611.17337v1): The full Gaia colour-magnitude diagram with white dwarfs reveals a declining Milky Way star formation history
+### 90) [2611.17337](https://arxiv.org/abs/2611.17337v1): The full Gaia colour-magnitude diagram with white dwarfs reveals a declining Milky Way star formation history
 
 <p> K. Sysoliatina, Akash Vani </p>
 <p>
@@ -936,7 +991,7 @@ White dwarfs (WDs) provide a fossil record of the Milky Way star formation histo
 <p> <b> Comments: </b> Submitted to MNRAS, 20 pages main text + 4 pages appendix, 13 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.17337v1"> https://arxiv.org/pdf/2611.17337v1 </a> </p>
 
-### 86) [2611.17208](https://arxiv.org/abs/2611.17208v1): The ultraviolet continuum slopes of galaxies at z ≳ 12 selected from 0.6   deg<sup>2</sup> of JWST imaging
+### 91) [2611.17208](https://arxiv.org/abs/2611.17208v1): The ultraviolet continuum slopes of galaxies at z ≳ 12 selected from 0.6   deg<sup>2</sup> of JWST imaging
 
 <p> C. Bondestam, D. J. McLeod, F. Cullen, R. J. McLure, J. S. Dunlop, S. Antonogiannaki, H. -H. Leung, R. Begley, A. C. Carnall, C. T. Donnan, R. S. Ellis, A. Fontana, N. A. Grogin, I. J. B. Holst, G. D. Illingworth, A. M. Koekemoer, F. -Y. Liu, T. M. Stanton, S. D. Stevenson, E. Taylor </p>
 <p>
@@ -947,7 +1002,7 @@ We present an analysis of the ultraviolet (UV) continuum slopes (β) of 55 galax
 <p> <b> Comments: </b> 16 pages, 8 figures, to be submitted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.17208v1"> https://arxiv.org/pdf/2611.17208v1 </a> </p>
 
-### 87) [2611.16825](https://arxiv.org/abs/2611.16825v1): Euclid Data Release 1 (DR1). Multi-band photometry validation on COSMOS extragalactic sources
+### 92) [2611.16825](https://arxiv.org/abs/2611.16825v1): Euclid Data Release 1 (DR1). Multi-band photometry validation on COSMOS extragalactic sources
 
 <p> Euclid Collaboration, T. Gasparetto, E. Merlin, M. Castellano, E. Romelli, M. D. Lepinzan, M. Kümmel, J. Gracia-Carpio, T. Dumerchat, H. Kong, P. Dimauro, H. Dole, F. Caro, E. Soubrie, M. Salvato, P. Santini, D. Paris, N. Aghanim, B. Altieri, S. Andreon, N. Auricchio, H. Aussel, C. Baccigalupi, M. Baldi, A. Balestra, S. Bardelli, P. Battaglia, A. Biviano, M. Bolzonella, E. Branchini, M. Brescia, J. Brinchmann, S. Camera, G. Cañas-Herrera, V. Capobianco, C. Carbone, V. F. Cardone, J. Carretero, F. J. Castander, G. Castignani, S. Cavuoti, A. Cimatti, C. Colodro-Conde, G. Congedo, C. J. Conselice, L. Conversi, Y. Copin, A. Costille, H. M. Courtois, M. Cropper, A. Da Silva, R. da Silva, H. Degaudenzi, G. De Lucia, F. Dubath, X. Dupac, S. Dusini, S. Escoffier, M. Fabricius, M. Farina, S. Farrens, F. Faustini, S. Ferriol, S. Fotopoulou, N. Fourmanoit, M. Frailis, E. Franceschi, M. Fumana, L. Gabarra, S. Galeotta, K. George, W. Gillard, C. Giocoli, A. Grazian, F. Grupp, L. Guzzo, W. G. Hartley, S. V. H. Haugan, S. Hemmati, H. Hoekstra, W. Holmes, F. Hormuth, A. Hornstrup, M. Huertas-Company, K. Jahnke, M. Jhabvala, S. Kermiche, A. Kiessling, B. Kubik, M. Kunz, H. Kurki-Suonio, A. M. C. Le Brun, P. Liebing, S. Ligori, P. B. Lilje, V. Lindholm, I. Lloro, M. Magliocchetti, G. Mainetti, O. Mansutti, S. Marcin, O. Marggraf, M. Martinelli, N. Martinet, F. Marulli, R. J. Massey, N. Mauri, S. Mei, M. Meneghetti, P. Monaco, A. Mora, M. Moresco, C. Moretti, L. Moscardini, R. Nakajima, C. Neissner, S. -M. Niemi, C. Padilla, S. Paltani, F. Pasian, W. J. Percival, V. Pettorino, A. Pezzotta, S. Pires, G. Polenta, M. Poncet, L. A. Popa, L. Pozzetti, F. Raison, A. Refregier, A. Renzi, J. Rhodes, G. Riccio, I. Risso, F. Rizzo, C. Rosset, B. Rusholme, R. Saglia, Z. Sakr, D. Sapone, B. Sartoris, M. Schirmer, P. Schneider, T. Schrabback, M. Scodeggio, A. Secroun, E. Sihvola, P. Simon, C. Sirignano, G. Sirri, L. Stanco, P. Tallada-Crespí, D. Tavagnacco, A. N. Taylor, H. I. Teplitz, I. Tereno, N. Tessore, S. Toft, R. Toledo-Moreo, F. Torradeflot, I. Tutusaus, J. Valiviita, T. Vassallo, G. Verdoes Kleijn, A. Veropalumbo, Y. Wang, J. Weller, A. Zacchei, G. Zamorani, F. M. Zerbi, E. Zucca, V. Allevato, I. T. Andika, M. Ballardini, P. Bergamini, S. Borgani, E. Bozzo, C. Burigana, R. Cabanac, M. Calabrese, A. Cappi, T. Castro, D. Di Ferdinando, J. A. Escartin Vigo, J. García-Bellido, V. Gautard, C. M. Gutierrez, A. Hall, Y. Kang, A. Loureiro, J. Macias-Perez, C. Mancini, R. Maoli, R. B. Metcalf, M. Pöntinen, V. Scottez, M. Sereno, K. Tanidis, M. Tenti, A. Troja, M. Tucci, M. Viel, M. Wiesmann, Abdurro'uf, J. A. Acevedo Barroso, Y. Akrami, G. Angora, S. Anselmi, M. Archidiacono, G. Aricò, F. Atrio-Barandela, M. Aubert, M. Baes, N. Bartolo, L. Bazzanini, J. R. Bermejo-Climent, D. Bertacca, M. Bethermin, F. Beutler, A. Blanchard, M. Bonici, F. Bouchè, M. L. Brown, S. Bruton, A. Calabro, B. Camacho Quevedo, C. S. Carvalho, F. Cogato, T. E. Collett, S. Conseil, A. R. Cooray, P. Corcho-Caballero, M. Correnti, B. Csizi, O. Cucciati, T. de Boer, G. Desprez, A. Díaz-Sánchez, S. Di Domizio, J. M. Diego, V. Duret, A. Enia, A. Farina, A. Finoguenov, A. Franco, A. Fumagalli, Y. Fu, K. Ganga, R. Gavazzi, E. Gaztanaga, Z. Ghaffari, F. Giacomini, F. Gianotti, G. Gozaliasl, A. Gruppuso, M. Guidi, C. Hernández-Monteagudo, J. Hjorth, M. Jauzac, J. J. E. Kajava, J. Kim, C. C. Kirkpatrick, A. Kovács, I. Kova{č}i{ć}, K. Koyama, S. Kruk, M. C. Lam, M. Lattanzi, S. Lee, G. F. Lesci, J. Lesgourgues, T. I. Liaudat, L. Linke, S. J. Liu, F. Mannucci, C. J. A. P. Martins, L. Maurin, M. Migliaccio, M. Miluzio, G. Morgante, S. Nadathur, K. Naidoo, A. Navarro-Alsina, A. Nersesian, S. Nesseris, F. Oppizzi, F. Pace, M. J. Page, D. Paoletti, G. Papini, F. Passalacqua, K. Paterson, C. Pattison, A. Pisani, L. Pizzuti, J. J. Popp, D. Potter, M. Poulain, G. W. Pratt, S. Quai, M. Radovich, F. Ricci, G. Rodighiero, W. Roster, M. Sahlén, D. B. Sanders, A. Schneider, D. Sciotti, E. Sellentin, S. Serjeant, L. C. Smith, J. G. Sorce, I. Szapudi, M. Talia, G. Testera, R. Teyssier, S. Tosi, C. Uhlemann, C. Valieri, A. Venhola, D. Vergani, P. Vielzeuf, E. Vilenius, S. Vinciguerra, M. von Wietersheim-Kramsta, N. A. Walton, A. H. Wright, D. Scott </p>
 <p>
@@ -958,7 +1013,7 @@ The Euclid Data Release 1 (DR1) contains catalogues of sources covering 1900 deg
 <p> <b> Comments: </b> Paper intended for the A\&A Special Issue "Euclid First Data Release'' </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.16825v1"> https://arxiv.org/pdf/2611.16825v1 </a> </p>
 
-### 88) [2611.16546](https://arxiv.org/abs/2611.16546v2): Euclid Data Release 1 (DR1): Calibration strategy and observations
+### 93) [2611.16546](https://arxiv.org/abs/2611.16546v2): Euclid Data Release 1 (DR1): Calibration strategy and observations
 
 <p> Euclid Collaboration, M. Schirmer, K. Paterson, A. Alavi, B. Altieri, P. N. Appleton, N. Auricchio, H. Aussel, R. Azzollini, P. Battaglia, R. Barbier, L. Betancourt, D. R. Boxhoorn, J. Brinchmann, G. Buenadicha, G. P. Candini, J. M. Carrasco, P. Casenove, S. Conseil, Y. Copin, J. -C. Cuillandre, J. E. Davies, S. Davini, S. E. Deustua, J. Dinis, C. Dolding, X. Dupac, S. Dusini, J. Martín-Fleitas, M. Frailis, E. Franceschi, P. -A. Frugier, M. Fumana, L. Gabarra, W. Gillard, P. Gómez-Alvarez, C. Grenet, J. Gracia-Carpio, A. Gregorio, F. Grupp, L. Guzzo, W. G. Hartley, S. Hemmati, O. Herent, J. Hoar, H. Hoekstra, W. Holmes, K. Jahnke, J. J. E. Kajava, F. Keller, R. Kohley, B. Kubik, M. Kümmel, K. Kuijken, C. Laigle, R. Laureijs, V. Le Brun, G. Libet, P. Liebing, T. Maciaszek, R. J. Massey, D. C. Masters, H. J. McCracken, E. Medinaceli, J. Mendes, L. Miller, A. Mora, P. W. Morris, S. Mottet, R. Nakajima, D. Neumann, H. N. Nguyen-Kim, J. W. Nightingale, K. Okumura, S. Paltani, W. J. Percival, G. Polenta, M. Portaluppi, G. D. Racca, M. Radovich, I. Risso, E. Romelli, M. Ruffenach, S. Awan, R. Scaramella, C. Scarlata, M. Schmidt, M. Scodeggio, A. Secroun, G. Seidel, A. D. Short, C. Sirignano, J. Skottfelt, L. C. Smith, F. Soldano, S. Szmolka, M. Talia, A. N. Taylor, I. Tereno, E. A. Valentijn, R. Vavrek, L. M. Gaspar Venancio, G. Verdoes Kleijn, A. Zacchei, S. Andreon, C. Baccigalupi, M. Baldi, A. Balestra, S. Bardelli, A. N. Belikov, R. Bender, A. Biviano, A. Bonchi, E. Branchini, M. Brescia, S. Camera, G. Cañas-Herrera, V. Capobianco, C. Carbone, J. Carretero, F. J. Castander, M. Castellano, G. Castignani, S. Cavuoti, A. Cimatti, C. Colodro-Conde, G. Congedo, C. J. Conselice, L. Conversi, F. Courbin, H. M. Courtois, M. Cropper, A. Da Silva, R. da Silva, H. Degaudenzi, G. De Lucia, H. Dole, F. Dubath, C. A. J. Duncan, S. Escoffier, M. Farina, R. Farinelli, S. Farrens, F. Faustini, S. Ferriol, N. Fourmanoit, S. Galeotta, K. George, B. Gillis, C. Giocoli, B. R. Granett, A. Grazian, S. V. H. Haugan, I. M. Hook, F. Hormuth, A. Hornstrup, M. Huertas-Company, M. Jhabvala, S. Kermiche, A. Kiessling, M. Kunz, H. Kurki-Suonio, A. M. C. Le Brun, D. Le Mignant, S. Ligori, P. B. Lilje, V. Lindholm, I. Lloro, M. Magliocchetti, G. Mainetti, O. Mansutti, S. Marcin, O. Marggraf, K. Markovic, M. Martinelli, N. Martinet, F. Marulli, N. Mauri, S. Mei, M. Melchior, M. Meneghetti, E. Merlin, G. Meylan, P. Monaco, M. Moresco, C. Moretti, L. Moscardini, C. Neissner, R. C. Nichol, S. -M. Niemi, C. Padilla, F. Pasian, V. Pettorino, A. Pezzotta, S. Pires, M. Poncet, L. A. Popa, F. Raison, A. Refregier, A. Renzi, J. Rhodes, G. Riccio, F. Rizzo, M. Roncarelli, C. Rosset, B. Rusholme, R. Saglia, Z. Sakr, A. G. Sánchez, D. Sapone, B. Sartoris, P. Schneider, T. Schrabback, E. Sefusatti, M. Seiffert, E. Sihvola, P. Simon, G. Sirri, L. Stanco, P. Tallada-Crespí, H. I. Teplitz, N. Tessore, S. Toft, R. Toledo-Moreo, F. Torradeflot, A. Tsyganov, I. Tutusaus, L. Valenziano, J. Valiviita, T. Vassallo, A. Veropalumbo, Y. Wang, J. Weller, O. R. Williams, G. Zamorani, F. M. Zerbi, E. Zucca, I. T. Andika, M. Ballardini, P. Bergamini, S. Borgani, E. Bozzo, C. Burigana, R. Cabanac, M. Calabrese, A. Cappi, F. Caro, T. Castro, D. Di Ferdinando, J. A. Escartin Vigo, G. Fabbian, J. García-Bellido, T. Gasparetto, V. Gautard, C. M. Gutierrez, A. Hall, Y. Kang, A. Loureiro, J. Macias-Perez, R. Maoli, R. B. Metcalf, M. Pöntinen, E. Sarpa, V. Scottez, M. Sereno, K. Tanidis, M. Tenti, M. Tucci, M. Viel, M. Wiesmann, J. A. Acevedo Barroso, Y. Akrami, G. Angora, S. Anselmi, M. Archidiacono, G. Aricò, F. Atrio-Barandela, M. Aubert, E. Aubourg, M. Baes, L. Bazzanini, J. R. Bermejo-Climent, D. Bertacca, M. Bethermin, F. Beutler, A. Blanchard, F. Bouchè, M. L. Brown, S. Bruton, A. Calabro, B. Camacho Quevedo, P. Carrilho, C. S. Carvalho, Y. Charles, F. Cogato, T. E. Collett, A. R. Cooray, P. Corcho-Caballero, M. Correnti, B. Csizi, O. Cucciati, T. de Boer, F. De Paolis, G. Desprez, A. Díaz-Sánchez, S. Di Domizio, J. M. Diego, V. Duret, Y. Fang, A. Farina, A. M. N. Ferguson, A. Finoguenov, F. Fontanot, A. Franco, A. Fumagalli, Y. Fu, K. Ganga, R. Gavazzi, E. Gaztanaga, Z. Ghaffari, F. Giacomini, F. Gianotti, G. Gozaliasl, A. Gruppuso, M. Guidi, N. A. Hatch, C. Hernández-Monteagudo, T. Heuberger, H. Hildebrandt, J. Hjorth, M. Jauzac, V. Kansal, D. Karagiannis, J. Kim, C. C. Kirkpatrick, A. Kovács, I. Kova{č}i{ć}, K. Koyama, S. Kruk, M. C. Lam, M. Lattanzi, F. Leclercq, S. Lee, J. Le Graet, L. Legrand, M. Lembo, M. D. Lepinzan, G. Leroy, J. Lesgourgues, T. I. Liaudat, L. Linke, S. J. Liu, G. Maggio, A. Manjón-García, F. Mannucci, F. R. Marleau, C. J. A. P. Martins, M. Miluzio, G. Morgante, S. Nadathur, K. Naidoo, P. Natoli, A. Navarro-Alsina, A. Nersesian, S. Nesseris, L. Nicastro, F. Oppizzi, F. Pace, D. Paoletti, F. Passalacqua, L. Patrizii, C. Pattison, A. Pisani, L. Pizzuti, D. Potter, M. Poulain, G. W. Pratt, S. Quai, G. Rodighiero, W. Roster, M. Sahlén, D. B. Sanders, A. Schneider, D. Sciotti, E. Sellentin, S. Serjeant, F. Shankar, A. Shulevski, R. E. Smith, E. Soubrie, I. Szapudi, G. Testera, R. Teyssier, S. Tosi, A. Troja, C. Uhlemann, M. Urbano, C. Valieri, A. Venhola, D. Vergani, E. Vilenius, S. Vinciguerra, M. von Wietersheim-Kramsta, N. A. Walton, L. Wang, A. H. Wright, H. W. Yeung, L. Zalesky, D. Scott </p>
 <p>
@@ -969,7 +1024,7 @@ This paper reviews how Euclid's top-level calibration requirements were translat
 <p> <b> Comments: </b> 43 pages, 18 figures; companion paper of Euclid DR1; revised version with updated reference list and one new figure (interference on NISP detector) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.16546v2"> https://arxiv.org/pdf/2611.16546v2 </a> </p>
 
-### 89) [2611.16150](https://arxiv.org/abs/2611.16150v1): Globular Clusters in the Time of JWST. II. Looks like the second, moves like the first: the syrphid-like intermediate population of NGC 2808
+### 94) [2611.16150](https://arxiv.org/abs/2611.16150v1): Globular Clusters in the Time of JWST. II. Looks like the second, moves like the first: the syrphid-like intermediate population of NGC 2808
 
 <p> G. Cordoni, A. P. Milone, E. Dondoglio, A. F. Marino, F. D'Antona, A. L. Varri, V. Altomonte, P. Bianchini, E. Bortolan, L. Casagrande, Y. Cavecchi, G. S. Da Costa, F. Dell'Agli, H. Jerjen, E. P. Lagioia, M. V. Legnardi, C. Li, A. Mastrobuono-Battisti, F. Muratore, A. Renzini, M. Tailo, P. Ventura, T. Ziliotto </p>
 <p>
@@ -980,7 +1035,7 @@ The present-day kinematics of multiple populations in globular clusters can reta
 <p> <b> Comments: </b> 16 pages, 12 figures, submitted to MNRAS, comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.16150v1"> https://arxiv.org/pdf/2611.16150v1 </a> </p>
 
-### 90) [2611.16109](https://arxiv.org/abs/2611.16109v4): Euclid: Data Release 1 (DR1) &ndash; Bayesian 3D shape inference of star-forming galaxy populations
+### 95) [2611.16109](https://arxiv.org/abs/2611.16109v4): Euclid: Data Release 1 (DR1) &ndash; Bayesian 3D shape inference of star-forming galaxy populations
 
 <p> M. Dunn, M. Huertas-Company, J. H. Knapen, V. Pandya, H. Zhang, L. Quilley, A. van der Wel, E. Duran-Camacho, D. Scott, G. Helou, K. Bunte, B. Altieri, S. Andreon, N. Auricchio, C. Baccigalupi, M. Baldi, S. Bardelli, P. Battaglia, A. Biviano, E. Branchini, M. Brescia, S. Camera, V. Capobianco, C. Carbone, J. Carretero, M. Castellano, G. Castignani, S. Cavuoti, K. C. Chambers, A. Cimatti, C. Colodro-Conde, G. Congedo, C. J. Conselice, L. Conversi, Y. Copin, F. Courbin, H. M. Courtois, M. Cropper, H. Degaudenzi, G. De Lucia, C. Dolding, H. Dole, F. Dubath, X. Dupac, S. Dusini, A. Ealet, S. Escoffier, M. Farina, R. Farinelli, S. Ferriol, P. Fosalba, S. Fotopoulou, M. Frailis, E. Franceschi, M. Fumana, S. Galeotta, K. George, B. Gillis, C. Giocoli, J. Gracia-Carpio, A. Grazian, F. Grupp, S. Gwyn, S. V. H. Haugan, W. Holmes, F. Hormuth, A. Hornstrup, K. Jahnke, M. Jhabvala, B. Joachimi, S. Kermiche, A. Kiessling, B. Kubik, M. Kümmel, H. Kurki-Suonio, A. M. C. Le Brun, S. Ligori, P. B. Lilje, V. Lindholm, I. Lloro, M. Magliocchetti, G. Mainetti, O. Mansutti, O. Marggraf, M. Martinelli, N. Martinet, F. Marulli, R. J. Massey, E. Medinaceli, S. Mei, M. Melchior, M. Meneghetti, E. Merlin, G. Meylan, A. Mora, M. Moresco, C. Moretti, L. Moscardini, R. Nakajima, C. Neissner, S. -M. Niemi, J. W. Nightingale, C. Padilla, S. Paltani, F. Pasian, K. Pedersen, W. J. Percival, V. Pettorino, A. Pezzotta, G. Polenta, M. Poncet, L. A. Popa, L. Pozzetti, F. Raison, A. Renzi, J. Rhodes, G. Riccio, E. Romelli, M. Roncarelli, B. Rusholme, R. Saglia, Z. Sakr, D. Sapone, B. Sartoris, P. Schneider, T. Schrabback, M. Scodeggio, A. Secroun, E. Sihvola, P. Simon, C. Sirignano, G. Sirri, L. Stanco, P. Tallada-Crespí, A. N. Taylor, H. I. Teplitz, I. Tereno, N. Tessore, S. Toft, R. Toledo-Moreo, F. Torradeflot, I. Tutusaus, J. Valiviita, T. Vassallo, A. Veropalumbo, Y. Wang, J. Weller, A. Zacchei, G. Zamorani, F. M. Zerbi, I. A. Zinchenko, E. Zucca, M. Sereno </p>
 <p>
@@ -991,7 +1046,7 @@ Understanding the intrinsic 3D shapes of galaxies provides crucial insights into
 <p> <b> Comments: </b> Accepted by A&A, 29 pages, 35 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.16109v4"> https://arxiv.org/pdf/2611.16109v4 </a> </p>
 
-### 91) [2611.15931](https://arxiv.org/abs/2611.15931v1): Anatomy of LyC Escape in MEGATRON: Connecting Feedback Physics to Demographics, Leakage Timescales, and Explorations of ISM Density as a Tracer of Escape Fraction
+### 96) [2611.15931](https://arxiv.org/abs/2611.15931v1): Anatomy of LyC Escape in MEGATRON: Connecting Feedback Physics to Demographics, Leakage Timescales, and Explorations of ISM Density as a Tracer of Escape Fraction
 
 <p> Nicholas Choustikov, Harley Katz, Taysun Kimm, Matthew J. Hayes, Aaron Smith, Crystal L. Martin, Shyam H. Menon, Larrance Xing, Joki Rosdahl, John Chisholm, Aayush Saxena, Martin P. Rey, Adrianne Slyz, Julien Devriendt, Alex J. Cameron, Anatole Storck, Corentin Cadiou </p>
 <p>
@@ -1002,7 +1057,7 @@ Constraining the Lyman Continuum (LyC) escape fraction (f<sub>esc</sub>) of high
 <p> <b> Comments: </b> 24 pages, 15 figures, 3 appendices (3 figures). Comments are very welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.15931v1"> https://arxiv.org/pdf/2611.15931v1 </a> </p>
 
-### 92) [2611.15910](https://arxiv.org/abs/2611.15910v1): Sailing with the winds of HL Tau: the JWST view
+### 97) [2611.15910](https://arxiv.org/abs/2611.15910v1): Sailing with the winds of HL Tau: the JWST view
 
 <p> T. Nony, F. Bacciotti, C. Dougados, M. G. Navarro, B. Nisini, P. Kavanagh, A. Banzatti, V. Delabrosse, L. Podio, S. Cabrit, A. Caratti o Garatti, D. Coffey, T. P. Ray, F. Massi, D. Fedele, E. Whelan, A. Garufi, S. Antoniucci </p>
 <p>
@@ -1013,7 +1068,7 @@ Studying protostellar ejections is crucial to understanding the formation of you
 <p> <b> Comments: </b> 20 pages, 16 figures, accepted by A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.15910v1"> https://arxiv.org/pdf/2611.15910v1 </a> </p>
 
-### 93) [2611.15188](https://arxiv.org/abs/2611.15188v1): Non-Gaussian matter fluctuations from primordial magnetic fields and galaxy luminosity function
+### 98) [2611.15188](https://arxiv.org/abs/2611.15188v1): Non-Gaussian matter fluctuations from primordial magnetic fields and galaxy luminosity function
 
 <p> Teppei Minoda, Yi Mao, Shohei Saga, Hayato Shimabukuro </p>
 <p>
@@ -1024,7 +1079,7 @@ Primordial magnetic fields (PMFs) represent a promising candidate for the origin
 <p> <b> Comments: </b> 14 pages, 8 figures, 1 table. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.15188v1"> https://arxiv.org/pdf/2611.15188v1 </a> </p>
 
-### 94) [2611.14332](https://arxiv.org/abs/2611.14332v1): Tracing the Epoch of Reionization through extreme emission line galaxies around Cosmic Noon
+### 99) [2611.14332](https://arxiv.org/abs/2611.14332v1): Tracing the Epoch of Reionization through extreme emission line galaxies around Cosmic Noon
 
 <p> M. Delgado Mancheño, J. Gallego, S. Pascual, M. Tang, R. Pello, N. Laporte, A. Camps-Fariña, M. Chamorro-Cazorla </p>
 <p>
@@ -1035,7 +1090,7 @@ Star-forming galaxies at z&gt;6 are thought to be the main drivers of cosmic rei
 <p> <b> Comments: </b> Accepted for publication in A&A (06 Nov 2026) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.14332v1"> https://arxiv.org/pdf/2611.14332v1 </a> </p>
 
-### 95) [2611.13835](https://arxiv.org/abs/2611.13835v1): Tracing early galaxies back in time: implications for the dearth of galaxies beyond z~15
+### 100) [2611.13835](https://arxiv.org/abs/2611.13835v1): Tracing early galaxies back in time: implications for the dearth of galaxies beyond z~15
 
 <p> L. Ciesla, C. Carvajal-Bohorquez, D. Elbaz, G. Aufort, O. Ilbert, S. Finkelstein, A. M. Koekemoer, P. Oesch, M. Boquien, C. Gruppioni, N. Laporte </p>
 <p>
@@ -1046,7 +1101,7 @@ Although the James Webb Space Telescope has pushed the observational frontier to
 <p> <b> Comments: </b> Submitted to A&A. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.13835v1"> https://arxiv.org/pdf/2611.13835v1 </a> </p>
 
-### 96) [2611.13116](https://arxiv.org/abs/2611.13116v1): Revealing Hidden Excitation in the Core of NGC 4696: New Infrared Diagnostic Diagrams with JWST
+### 101) [2611.13116](https://arxiv.org/abs/2611.13116v1): Revealing Hidden Excitation in the Core of NGC 4696: New Infrared Diagnostic Diagrams with JWST
 
 <p> Olivia R Pereira, Julie Hlavacek-Larrondo, Michael Reefe, Gary J Ferland, Hyunseop Choi, Mathieu Marquis, Jorge Barrera-Ballesteros, Benjamin Vigneron, Ming Sun, Rebecca E A Canning, Gregory Taylor, Loic Albert, Francesco D'Eugenio, Megan Donahue, Andrew C Fabian, John S Gallagher, Marie-Lou Gendron-Marsolais, Pierre Guillard, Minghao Guo, Nina Hatch, Ralf Kotulla, Yuan Li, Roberto Maiolino, Allison Man, Michael A McDonald, Brian R McNamara, Valeria Olivares, Marine Prunier, Christopher S Reynolds, Carter Rhea, Annabelle Richard-Laferriere, Helen R Russell, Philippe Salome, Prathamesh Tamhane, Auriane Thilloy, Grant R Tremblay, G Mark Voit, Stephen A Walker </p>
 <p>
@@ -1057,7 +1112,7 @@ The warm molecular and ionized gas in filamentary nebulae of cool-core BCGs prov
 <p> <b> Comments: </b> Submitted to ApJ and revised in response to referee comments (32 pages, 10 figures) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.13116v1"> https://arxiv.org/pdf/2611.13116v1 </a> </p>
 
-### 97) [2611.12861](https://arxiv.org/abs/2611.12861v1): Little Red Dots from Primordial Black Holes: Non-Gaussianity and Accretion Evade μ-Distortion Constraints
+### 102) [2611.12861](https://arxiv.org/abs/2611.12861v1): Little Red Dots from Primordial Black Holes: Non-Gaussianity and Accretion Evade μ-Distortion Constraints
 
 <p> Shyam Balaji, Bryce Cyr, Sarah R. Geller, David I. Kaiser, Dario L. Lorenzoni, Evan McDonough, Wenzer Qin </p>
 <p>
@@ -1068,7 +1123,7 @@ Recent JWST observations of "Little Red Dots" (LRDs) at z ≳ 4 suggest the exis
 <p> <b> Comments: </b> 16 pages + appendices, 11 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.12861v1"> https://arxiv.org/pdf/2611.12861v1 </a> </p>
 
-### 98) [2611.12284](https://arxiv.org/abs/2611.12284v2): A Comprehensive Analysis of the Hα Luminosity Functions at z~ 1.3 and z~ 2.0 in the CANUCS Lensing Fields with JWST NIRISS
+### 103) [2611.12284](https://arxiv.org/abs/2611.12284v2): A Comprehensive Analysis of the Hα Luminosity Functions at z~ 1.3 and z~ 2.0 in the CANUCS Lensing Fields with JWST NIRISS
 
 <p> Qianqiao Zhou, Yuxuan Pang, Xin Wang, Karl Glazebrook, Shengzhe Wang, Hang Zhou, Pengfei Ren, Shamuhawu Hailanhazi, Peter J. Watson, Nicha Leethochawalit, Matthew A. Malkan, Themiya Nanayakkara, Xue-Bing Wu, Hu Zhan </p>
 <p>
@@ -1079,7 +1134,7 @@ We present Hα luminosity function (LF) measurements at redshifts z~1.3 and z~2.
 <p> <b> Comments: </b> 17 pages, 7 figures, submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.12284v2"> https://arxiv.org/pdf/2611.12284v2 </a> </p>
 
-### 99) [2611.12282](https://arxiv.org/abs/2611.12282v1): A Self-Interacting Dark-Matter Route to Supermassive Kerr Black Holes via Super-Eddington Bondi Accretion: Mass-Spin Evolution
+### 104) [2611.12282](https://arxiv.org/abs/2611.12282v1): A Self-Interacting Dark-Matter Route to Supermassive Kerr Black Holes via Super-Eddington Bondi Accretion: Mass-Spin Evolution
 
 <p> Chian-Shu Chen, Feng-Li Lin </p>
 <p>
@@ -1090,7 +1145,7 @@ Recent JWST observations motivate mechanisms for rapid black-hole growth in the 
 <p> <b> Comments: </b> 53 pages, 7 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.12282v1"> https://arxiv.org/pdf/2611.12282v1 </a> </p>
 
-### 100) [2611.11078](https://arxiv.org/abs/2611.11078v1): Studying the Fullerene Nest: JWST Observations of the Planetary Nebula Tc 1. III. Tracing Fullerene-Linked Dust Variation
+### 105) [2611.11078](https://arxiv.org/abs/2611.11078v1): Studying the Fullerene Nest: JWST Observations of the Planetary Nebula Tc 1. III. Tracing Fullerene-Linked Dust Variation
 
 <p> Simon Van Schuylenbergh, Jan Cami, Els Peeters, Morgan M. Giese, Charmi Bhatt, Dries Van De Putte, Cedric Baerts, Michael J. Barlow, Jeronimo Bernard-Salas, Alessandra Candian, P. Bryan Changala, Nick L. J. Cox, Harriet L. Dinerstein, Vincent J. Esposito, D. A. García-Hernández, Marco A. Gómez-Muñoz, Kay Justtanont, Kathleen E. Kraemer, Eric Lagadec, Arturo Manchado, Ana Monreal Ibero, Raghvendra Sahai, Ameek Sidhu, G. C. Sloan, N. C. Sterling, A. G. G. M. Tielens, Jeremy R. Walsh, Roger Wesson, Joshua Cole Whitman, Albert Zijlstra </p>
 <p>
@@ -1101,7 +1156,7 @@ We have observed the fullerene-rich planetary nebula Tc 1 with the MIRI/MRS on J
 <p> <b> Comments: </b> Accepted for publication in ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.11078v1"> https://arxiv.org/pdf/2611.11078v1 </a> </p>
 
-### 101) [2611.10876](https://arxiv.org/abs/2611.10876v1): Studying the Fullerene Nest: JWST Observations of the Planetary Nebula Tc 1. II. A Spectroscopic and Spatial Study of C_60 and C_70 Emission
+### 106) [2611.10876](https://arxiv.org/abs/2611.10876v1): Studying the Fullerene Nest: JWST Observations of the Planetary Nebula Tc 1. II. A Spectroscopic and Spatial Study of C_60 and C_70 Emission
 
 <p> M. M. Giese, J. Cami, S. Van Schuylenbergh, E. Peeters, C. Bhatt, D. Van De Putte, C. Baerts, M. J. Barlow, J. Bernard-Salas, A. Candian, P. B. Changala, N. L. J. Cox, H. L. Dinerstein, V. J. Esposito, D. A. García-Hernández, M. A. Gómez-Muñoz, K. Justtanont, K. E. Kraemer, E. Lagadec, A. Manchado, A. Monreal Ibero, R. Sahai, A. Sidhu, G. C. Sloan, N. C. Sterling, A. G. G. M. Tielens, J. R. Walsh, R. Wesson, J. C. Whitman, A. Zijlstra, L. Finazzi, J. Martens, G. Berden, J. Oomens </p>
 <p>
@@ -1112,7 +1167,7 @@ We present a detailed analysis of the fullerene emission bands in JWST MIRI/MRS 
 <p> <b> Comments: </b> Accepted in ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.10876v1"> https://arxiv.org/pdf/2611.10876v1 </a> </p>
 
-### 102) [2611.10458](https://arxiv.org/abs/2611.10458v1): B-fields In STar-forming Region Observations (BISTRO): Population-Level Universality and Environmental Structuring of 450/850 μm Polarization Signatures
+### 107) [2611.10458](https://arxiv.org/abs/2611.10458v1): B-fields In STar-forming Region Observations (BISTRO): Population-Level Universality and Environmental Structuring of 450/850 μm Polarization Signatures
 
 <p> Ray S. Furuya, David Berry, Pierre Bastien, Tetsuo Hasegawa, Masafumi Matsumura, Thiem Hoang, Lapo Fanciullo, Kazunari Iwasaki, Simon Coudé, Takashi Onaka, Pham Ngoc Diep, Sarah Sadavoy, Hua-bai Li, Koji Kawabata, Doris Arzoumanian, Yasuo Doi, Jia-Wei Wang, Tao-Chung Ching, Janik Karoly, Jihye Hwang, Glenn J. White, A-Ran Lyo, Kohji Tomisaka, Le Ngoc Tram, Frédérick Poidevin, Valentin J. M. Le Gouellec, Hiroko Shinnaga, Masato I. N. Kobayashi, Junhao Liu, Mehrnoosh Tahani, Nguyen Bich Ngoc, Jennifer Hatchell, Archana Soam, Hsi-Wei Yen, Chakali Eswaraiah, Vera Könyves, Jintai Wu, Jeong-Eun Lee, Yusuke Tsukamoto, Ekta Sharma, Tie Liu, Qilao Gu, Hiroyuki Nakanishi, Tsuyoshi Inoue, Fumitaka Nakamura, Rachel Friesen, Jean-François Robitaille, Yoshiaki Misugi, Raiga Kashiwagi, Per Friberg, Sarah Graves, Mark Rawlings, Harriet Parsons, David Eden, Huei-Ru Vivien Chen, Najimudeen Bijas, Motohide Tamura, Tyler L. Bourke, Nagayoshi Ohashi, Woojin Kwon, Jongsoo Kim, Shih-Ping Lai, Keping Qiu, Di Li, Shu-ichiro Inutsuka, Kate Pattle, Derek Ward-Thompson, BISTRO Collaboration </p>
 <p>
@@ -1123,7 +1178,7 @@ We observed 69 molecular cloud regions at 450 and 850 μm with the POL-2 polarim
 <p> <b> Comments: </b> 161 pages, 88 figures, 21 tables. Submitted to PASJ. Paper S2 of a series of three (Papers T, S1, and S2); Papers T and S1 are arXiv:2610.29273 and arXiv:2610.29285. The submitted versions of all three papers are available at https://github.com/450um1G/PASJ2026 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.10458v1"> https://arxiv.org/pdf/2611.10458v1 </a> </p>
 
-### 103) [2611.10227](https://arxiv.org/abs/2611.10227v1): Local Pitch Angles of Galactic Structures in Nearby Galaxies with JWST: II. Dust Lanes and Gas Flows in Bar-Dominated Systems
+### 108) [2611.10227](https://arxiv.org/abs/2611.10227v1): Local Pitch Angles of Galactic Structures in Nearby Galaxies with JWST: II. Dust Lanes and Gas Flows in Bar-Dominated Systems
 
 <p> Stella Faria-Costa, Irapuan Rodrigues, Ivânio Puerari </p>
 <p>
@@ -1134,7 +1189,7 @@ We present a spatially resolved study of local pitch angles in six barred spiral
 <p> <b> Comments: </b> Accepted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.10227v1"> https://arxiv.org/pdf/2611.10227v1 </a> </p>
 
-### 104) [2611.10222](https://arxiv.org/abs/2611.10222v1): Local Pitch Angles of Galactic Structures in Nearby Galaxies with JWST: I. Spiral Arms and Interarm Substructures in Disk-Dominated Systems
+### 109) [2611.10222](https://arxiv.org/abs/2611.10222v1): Local Pitch Angles of Galactic Structures in Nearby Galaxies with JWST: I. Spiral Arms and Interarm Substructures in Disk-Dominated Systems
 
 <p> Stella Faria-Costa, Irapuan Rodrigues, Ivânio Puerari </p>
 <p>
@@ -1145,7 +1200,7 @@ We present a spatially resolved study of spiral arms and feather substructures i
 <p> <b> Comments: </b> Accepted for publication at MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.10222v1"> https://arxiv.org/pdf/2611.10222v1 </a> </p>
 
-### 105) [2611.10125](https://arxiv.org/abs/2611.10125v1): First detection of suprathermal CH^+ rotational emissions from chemical pumping: JWST/MIRI observations of the HH 168 molecular shock
+### 110) [2611.10125](https://arxiv.org/abs/2611.10125v1): First detection of suprathermal CH^+ rotational emissions from chemical pumping: JWST/MIRI observations of the HH 168 molecular shock
 
 <p> David A. Neufeld, Joel D. Green, Dan M. Watson, Paule Sonnentrucker </p>
 <p>
@@ -1156,7 +1211,7 @@ The methylidyne cation forms in warm or shocked interstellar gas through the end
 <p> <b> Comments: </b> Accepted for publication in ApJ Letters. 11 pages, 3 figures, 1 table </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.10125v1"> https://arxiv.org/pdf/2611.10125v1 </a> </p>
 
-### 106) [2611.10122](https://arxiv.org/abs/2611.10122v1): First detection of the forbidden rotational spectrum of H_3^+: JWST/MIRI observations of the shocked gas in HH 168
+### 111) [2611.10122](https://arxiv.org/abs/2611.10122v1): First detection of the forbidden rotational spectrum of H_3^+: JWST/MIRI observations of the shocked gas in HH 168
 
 <p> David A. Neufeld, Joel D. Green, Dan M. Watson, Paule Sonnentrucker </p>
 <p>
@@ -1167,7 +1222,7 @@ The H_3^+ molecular ion is the cornerstone of interstellar ion-molecule chemistr
 <p> <b> Comments: </b> Accepted for publication in ApJ Letters. 15 pages, 7 figures, 1 table </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.10122v1"> https://arxiv.org/pdf/2611.10122v1 </a> </p>
 
-### 107) [2611.09875](https://arxiv.org/abs/2611.09875v1): SN 2026ahvu in NGC 1433 May Be a Prompt Type Ia Supernova with a Delay Time Under 100 Myr
+### 112) [2611.09875](https://arxiv.org/abs/2611.09875v1): SN 2026ahvu in NGC 1433 May Be a Prompt Type Ia Supernova with a Delay Time Under 100 Myr
 
 <p> Sumit K. Sarbadhicary, Kiana Henny, Adam Leroy, Karin Sandstrom, Kirsten L. Larson, David A. Thilker, Gagandeep S. Anand, Ashley T. Barnes, Laura A. Lopez, Daniel Maschmann, Marco Troncoso, Hwihyun Kim, Janice C. Lee, Frank Bigiel, Médéric Boquien, Rupali Chandar, Ryan Chown, Daniel A. Dale, Sinan Deger, Oleg V. Egorov, Simon C. O. Glover, Oleg Y. Gnedin, Jay González Lobos, Hao He, Rebecca J. Houghton, Debosmita Pathak, M. Jimena Rodriguez, Eva Schinnerer, Michael Tucker, Tony D. Weinbeck, Thomas G. Williams, Bradley C. Whitmore, Leonardo Ubeda </p>
 <p>
@@ -1178,7 +1233,7 @@ SN 2026ahvu is a Type Ia supernova (SN) that occurred in the nearby galaxy NGC 1
 <p> <b> Comments: </b> 10 pages, 2 figures, 1 table. Submitted to ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.09875v1"> https://arxiv.org/pdf/2611.09875v1 </a> </p>
 
-### 108) [2611.09397](https://arxiv.org/abs/2611.09397v1): Where the red rise stops: JWST/MIRI reveals a near-infrared turnover in the Little Red Dot Abell2744-QSO1
+### 113) [2611.09397](https://arxiv.org/abs/2611.09397v1): Where the red rise stops: JWST/MIRI reveals a near-infrared turnover in the Little Red Dot Abell2744-QSO1
 
 <p> E. Iani, P. Rinaldi, A. Torralba, J. Matthee, F. D'Eugenio, A. Gupta, S. Mascia, C. Di Cesare, G. Oestlin, G. Kotiwale, M. Catone, G. Rodighiero </p>
 <p>
@@ -1189,7 +1244,7 @@ Little Red Dots (LRDs) are compact sources with a blue rest-frame UV, a steep re
 <p> <b> Comments: </b> 15 pages (main text), 9 figures (main text), 2 tables. Submitted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.09397v1"> https://arxiv.org/pdf/2611.09397v1 </a> </p>
 
-### 109) [2611.08676](https://arxiv.org/abs/2611.08676v1): Expanding the Volatile Abundance Inventory for High-Priority K-Dwarf JWST Exoplanet Systems
+### 114) [2611.08676](https://arxiv.org/abs/2611.08676v1): Expanding the Volatile Abundance Inventory for High-Priority K-Dwarf JWST Exoplanet Systems
 
 <p> David R. Coria, Neda Hejazi, Ian J. M. Crossfield, Ismael Mireles, Casey L. Brinkman, Jared R. Kolecki, Emilio Marfil, Thomas Nordlander, Lauren M. Weiss, Diana Dragomir </p>
 <p>
@@ -1200,7 +1255,7 @@ There are exceedingly few chemical abundance measurements available in the liter
 <p> <b> Comments: </b> 32 pages, 6 figures, 5 tables. Accepted for publication in ApJ (11/3/2026) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.08676v1"> https://arxiv.org/pdf/2611.08676v1 </a> </p>
 
-### 110) [2611.08630](https://arxiv.org/abs/2611.08630v1): VENUS: Strong Lens Mass Models and Einstein Radii of 60 Galaxy Clusters
+### 115) [2611.08630](https://arxiv.org/abs/2611.08630v1): VENUS: Strong Lens Mass Models and Einstein Radii of 60 Galaxy Clusters
 
 <p> Masamune Oguri, Vasily Kokorev, Shun Nishida, Yoshinobu Fudamoto, Seiji Fujimoto, Dan Coe, Johan Richard, Jose M. Diego, Fengwu Sun, Lukas J. Furtak, Maruša Bradač, Larry D. Bradley, John Chisholm, Christopher J. Conselice, Miroslava Dessauges-Zavadsky, Henry C. Ferguson, Steven L. Finkelstein, Brenda L. Frye, Mauro González-Otero, Tiger Yu-Yang Hsiao, Kotaro Kohno, Ray A. Lucas, José M. Palencia, Richard Pan, Massimo Ricotti, Gregor Rihtaršič, Luke Robbins, Chris Willott </p>
 <p>
@@ -1211,7 +1266,7 @@ We present the strong lens mass modeling result of 60 galaxy clusters targeted b
 <p> <b> Comments: </b> 19 pages, 10 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.08630v1"> https://arxiv.org/pdf/2611.08630v1 </a> </p>
 
-### 111) [2611.08612](https://arxiv.org/abs/2611.08612v1): Jeans Dynamical Constraints on the IMF in Massive Quiescent Galaxies at z~0.7 from JWST/NIRSpec
+### 116) [2611.08612](https://arxiv.org/abs/2611.08612v1): Jeans Dynamical Constraints on the IMF in Massive Quiescent Galaxies at z~0.7 from JWST/NIRSpec
 
 <p> Martje Slob, Mariska Kriek, Chloe M. Cheng, Arjen van der Wel, Aliza G. Beverage, Rachel Bezanson, Charlie Conroy, Anna de Graaff, Elham Eftekhari, Robert Feldmann, Wout M. Goesaert, Meng Gu, Joel Leja, Brian Lorenz, Pavel E. Mancera Piña, Ignacio Martín-Navarro, Andrew B. Newman, Sedona H. Price, Alice E. Shapley, Katherine A. Suess, Jesse van de Sande, Pieter van Dokkum </p>
 <p>
@@ -1222,7 +1277,7 @@ We present dynamical masses for nine massive quiescent galaxies at z~0.7 from th
 <p> <b> Comments: </b> Resubmitted to A&A after minor revisions; 15 pages, 6 figures (excluding appendices) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.08612v1"> https://arxiv.org/pdf/2611.08612v1 </a> </p>
 
-### 112) [2611.08594](https://arxiv.org/abs/2611.08594v1): Constraining Dust Attenuation Curves in Star-Forming Galaxies at Cosmic Noon Using Multiple Emission Line Ratios
+### 117) [2611.08594](https://arxiv.org/abs/2611.08594v1): Constraining Dust Attenuation Curves in Star-Forming Galaxies at Cosmic Noon Using Multiple Emission Line Ratios
 
 <p> Owen Zafuta, Joseph Havens, Bren E. Backhaus, Allison Kirkpatrick, Gregory Troiani, Kurt Hamblin </p>
 <p>
@@ -1233,7 +1288,7 @@ Dust attenuation remains a dominant systematic uncertainty in measurements of an
 <p> <b> Comments: </b> 12 pages, 5 figures, 2 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.08594v1"> https://arxiv.org/pdf/2611.08594v1 </a> </p>
 
-### 113) [2611.08346](https://arxiv.org/abs/2611.08346v1): The cold substellar frontier in JWST Extragalactic surveys: a robust parallax measurement yields the most distant known ultra-cold Y dwarf
+### 118) [2611.08346](https://arxiv.org/abs/2611.08346v1): The cold substellar frontier in JWST Extragalactic surveys: a robust parallax measurement yields the most distant known ultra-cold Y dwarf
 
 <p> Feng-Yuan Frey Liu, Derek J. McLeod, Xueqing Chen, Ben J. Sutlieff, Ho-Hin Leung, Clémence Fontanive, James S. Dunlop, Ross J. McLure, Trent J. Dupuy, Adam C. Carnall, Thomas M. Stanton, Beth A. Biller, Isaac J. B. Holst, Callum T. Donnan, Ryan Begley </p>
 <p>
@@ -1244,7 +1299,7 @@ We present an analysis of JADES-GS-BD-5, an extremely cold Y dwarf identified in
 <p> <b> Comments: </b> 36 pages (including 9 pages of appendices), 18 figures, 11 tables, submitted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.08346v1"> https://arxiv.org/pdf/2611.08346v1 </a> </p>
 
-### 114) [2611.08563](https://arxiv.org/abs/2611.08563v1): A combined PRIMER+MINERVA study of the evolution of [O\mboxIII]+Hβ equivalent width from z=3 to z=8.5
+### 119) [2611.08563](https://arxiv.org/abs/2611.08563v1): A combined PRIMER+MINERVA study of the evolution of [O\mboxIII]+Hβ equivalent width from z=3 to z=8.5
 
 <p> Isaac J. B. Holst, Ross J. McLure, Ryan Begley, Derek J. McLeod, James S. Dunlop, Patricia V. Fort, Stella Antonogiannaki, Cecilia Bondestam, Adam C. Carnall, Fergus Cullen, Richard Ellis, Norman A. Grogin, Anton M. Koekemoer, Ho-Hin Leung, Feng-Yuan Frey Liu, Thomas M. Stanton, Struan D. Stevenson, Elizabeth Taylor </p>
 <p>
@@ -1255,7 +1310,7 @@ We present an analysis of the evolution of [O III]+Hβ equivalent width (W_λ) o
 <p> <b> Comments: </b> Submitted to MNRAS, 12 pages, 9 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.08563v1"> https://arxiv.org/pdf/2611.08563v1 </a> </p>
 
-### 115) [2611.07546](https://arxiv.org/abs/2611.07546v1): Violent relaxation in hierarchical stellar systems: pathways toward massive black hole formation in the early Universe
+### 120) [2611.07546](https://arxiv.org/abs/2611.07546v1): Violent relaxation in hierarchical stellar systems: pathways toward massive black hole formation in the early Universe
 
 <p> Dominik R. G. Schleicher, Francesco Flammini Dotti, Matías Liempi, Tommaso Zana, Andrés Escala, Muhammad A. Latif, Roberto Capuzzo-Dolcetta, Marcelo C. Vergara, Lorenzo Paparella </p>
 <p>
@@ -1266,7 +1321,7 @@ Massive stellar systems have been detected in the high-redshift Universe via the
 <p> <b> Comments: </b> 17 pages, 5 figures, 1 table, submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.07546v1"> https://arxiv.org/pdf/2611.07546v1 </a> </p>
 
-### 116) [2611.07070](https://arxiv.org/abs/2611.07070v1): On the importance of medium-resolution continuum spectroscopy for JWST's extragalactic legacy
+### 121) [2611.07070](https://arxiv.org/abs/2611.07070v1): On the importance of medium-resolution continuum spectroscopy for JWST's extragalactic legacy
 
 <p> Adam C. Carnall, Ho-Hin Leung, Struan D. Stevenson, Elizabeth Taylor, Abdurro'uf, Stella Antonogiannaki, Karla Z. Arellano-Cordova, William M. Baker, Guillermo Barro, Arghyadeep Basu, Ryan Begley, Sirio Belli, Danielle A. Berg, Aliza G. Beverage, Rachel Bezanson, Souradeep Bhattacharya, Cecilia Bondestam, Andrew J. Bunker, Emilie Burnham, Alex J. Cameron, Chloe M. Cheng, Yingjie Cheng, M. C. Cooper, Isa G. Cox, Fergus Cullen, Emma Curtis-Lake, Romeel Dave, Rebecca L. Davies, Miroslava Dessauges-Zavadsky, Mark Dickinson, Callum T. Donnan, Qiao Duan, Kenneth J. Duncan, James S. Dunlop, Andreas L. Faisst, Steven L. Finkelstein, Sophia Flury, Anna R. Gallazzi, Adriana Gargiulo, Steven Gillman, Karl Glazebrook, Ansh R. Gupta, Nimish P. Hathi, Kasper E. Heintz, Isaac J. B. Holst, Kei Ito, Christian Kragh Jespersen, Jeyhan S. Kartaltepe, Anton M. Koekemoer, Mariska Kriek, Danial Langeroodi, Joel Leja, Yongming Liang, Yuankang Liu, Derek J. McLeod, Ross McLure, Yurina Nakazato, Themiya Nanayakkara, Gael Noirot, Katherine Ormerod, Richard Pan, Minjung Park, Robert Pascalau, Pablo G. Perez-Gonzalez, Eniko Regos, Pierluigi Rinaldi, Lucie E. Rowland, Kate Rowlands, Ryan L. Sanders, Marc Sarzi, Alice E. Shapley, Maya Skarbinski, Martje Slob, Thomas M. Stanton, Yang Sun, Chamilla Terp, Francesco Valentino, Arjen van der Wel, Jorick S. Vink, Bingjie Wang, Vivienne Wild, Stephen M. Wilkins, Po-Feng Wu, Stefano Zibetti </p>
 <p>
@@ -1277,7 +1332,7 @@ We argue for a significant investment of JWST time into an extremely deep medium
 <p> <b> Comments: </b> White paper submitted to the "Multi-Cycle Treasury Program Concepts with JWST" call, Nov 2026 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.07070v1"> https://arxiv.org/pdf/2611.07070v1 </a> </p>
 
-### 117) [2611.07064](https://arxiv.org/abs/2611.07064v1): The ALPINE-CRISTAL-JWST Survey: The Tully-Fisher Relation at z = 4-6
+### 122) [2611.07064](https://arxiv.org/abs/2611.07064v1): The ALPINE-CRISTAL-JWST Survey: The Tully-Fisher Relation at z = 4-6
 
 <p> Diego A. Gómez-Espinoza, Juan Molina, Edo Ibar, Manuel Aravena, Roberto J. Assef, Mederic Boquien, Matthieu Béthermin, Paolo Cassata, Elisabete da Cunha, Poulomi Dam, Miroslava Dessauges-Zavadsky, Andreas L. Faisst, Seiji Fujimoto, Jorge Gónzalez-López, Rodrigo Herrera-Camus, Hanae Inami, Anton M. Koekemoer, Lilian L. Lee, Yuan Li, L. Liu, Bahram Mobasher, Marco Palla, Monica Relano, Michael Romano, John D. Silverman, Justin Spilker, Hannah Übler, Daniela Vergani, Vicente Villanueva, Wuji Wang </p>
 <p>
@@ -1288,7 +1343,7 @@ The Tully-Fisher relation provides a fundamental link between galaxy mass and th
 <p> <b> Comments: </b> 13 pages, 6 Figures, 2 Tables, Accepted for Publication in A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.07064v1"> https://arxiv.org/pdf/2611.07064v1 </a> </p>
 
-### 118) [2611.07027](https://arxiv.org/abs/2611.07027v1): Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation
+### 123) [2611.07027](https://arxiv.org/abs/2611.07027v1): Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation
 
 <p> Genesis Community, Alice Shapley, Steven L. Finkelstein, Rachel S. Somerville, James Dunlop, Adriano Fontana, Pascal A. Oesch, Danielle A. Berg, Rachel Bezanson, Maruša Bradač, Gabriel Brammer, Caitlin M Casey, John Chisholm, Emma Curtis-Lake, Mark Dickinson, Xiaohui Fan, Yuichi Harikane, Harley Katz, Pablo G. Pérez-González, Brant E. Robertson, Raffaella Schneider, Abdurro'uf, Angela Adamo, K. Aditya, Jose M. Afonso, Belen Alcalde Pampliega, Hiddo Algera, Omar Almaini, Almudena Alonso-Herrero, Javier Álvarez-Márquez, Ricardo Amorín, Makoto Ando, Jacqueline Antwi-Danso, Lorena Aragüete Riesco, Archana Aravindan, Karla Z. Arellano-Cordova, Flor Denisse Arevalo Gonzalez, Junya Arita, Hakim Atek, Mic Bagley, William M. Baker, Guillermo Barro, Arghyadeep Basu, Andrew J. Battisti, Ryan Begley, Peter Behroozi, Sirio Belli, Samantha Berek, Pietro Bergamini, Davide Bevacqua, Souradeep Bhattacharya, Fuyan Bian, Longji Bing, Laura Bisigello, Torsten Böker, Leindert A. Boogaard, Sownak Bose, Sarah E. I. Bosman, Martin A. Bourne, Gibson B. Bowling, Michael Boylan-Kolchin, Larry D. Bradley, Volker Bromm, Greg L. Bryan, Andrew J Bunker, Denis Burgarella, Emilie Burnham, Cristina Cabello, Corentin Cadiou, Christopher Cain, Antonello Calabro', Riccardo Caleno, Alex J. Cameron, Pedro R. Capelo, Karina Caputi, Timothy Carleton, Adam Carnall, Stefano Carniani, Courtney Carreira, Marco Castellano, Michele Catone, Karin Cescon, Anirban Chakraborty, Jaclyn Champagne, Tsang Keung Chan, Chandana Chandrashekhar, Stéphane Charlot, Owen Chase, Yingjie Cheng, Chloe M. Cheng, Hyunseop Choi, Sunmyon Chon, Nicholas Choustikov, Katherine Chworowsky, Leonardo Clarke, Nikko J. Cleri, R. K. Cochrane, Luis Colina, Benjamin P. Collins, Thomas Connor, Christopher J. Conselice, M. C. Cooper, Ryan A. Cooper, Suchetha Cooray, Carla Cornil-Baïotto, Luca Costantin, Nuno Miguel Andrez de Oliveira Covas, Isa Cox, Weiguang Cui, Fergus Cullen, Mirko Curti, Poulomi Dam, Romeel Davé, Rebecca L. Davies, Kelcey Davis, Maya Debski, Alice Deconto-Machado, Guillaume Desprez, Miroslava Dessauges-Zavadsky, Claudia Di Cesare, Jose M. Diego, Floor van Donkelaar, Callum T. Donnan, Nicole E. Drakos, Qiao Duan, Eiichi Egami, Anna-Christina Eilers, Daniel J. Eisenstein, David Elbaz, Richard Ellis, Gaia Edes Esposito, Andreas L. Faisst, Marion Farcy, Emanuele Paolo Farina, Qinyue Fei, Henry Ferguson, Juan Antonio Fernández Ontiveros, Andrea Ferrara, Anna Ferré-Mateu, Sophia R. Flury, Maximilien Franco, Seiji Fujimoto, Lukas Furtak, Francesco Gabrielli, Samuel Gagnon-Hartman, Prakash Gaikwad, Giovanni Gandolfi, Enrico Garaldi, Ismael García-Bernete, Eric Gawiser, Mauro Giavalisco, Steven Gillman, Giovanni, Giorgia Girardi, Karl Glazebrook, Anniek Gloudemans, Simon C. O. Glover, Nickolay Y. Gnedin, Sebastian Gomez, Mauro González-Otero, Andrea Grazian, Luca Graziani, Jenny E Greene, Thomas R. Greve, Norman A. Grogin, Yicheng Guo, Ansh R. Gupta, Thales A. Gutcke, Martin G. Haehnelt, Aryana Haghjoo, ChangHoon Hahn, Santosh Harish, Pablo Arrabal Haro, Anishya Harshan, Nimish P. Hathi, Evanthia Hatziminaoglou, Calum Hawcroft, Matthew J. Hayes, Kasper E. Heintz, Jakob M. Helton, Aurélien Henry, Michaela Hirschmann, Benne W. Holwerda, Tiger Hsiao, Marc Huertas-Company, Taylor A. Hutchison, Anne Hutter, Patricia Iglesias-Navarro, Felix Martinez, Ryota Ikeda, Kohei Inayoshi, Akio Inoue, Kei Ito, Lucy R. Ivey, Kartheik Iyer, Takuma Izumi, Mathilde Jauzac, Junehyoung Jeon, Tae Bong Jeong, Christian Kragh Jespersen, Shuowen Jin, Gareth C Jones, Tucker Jones, Brenda L. Jones, Stephanie Juneau, Intae Jung, Ignas Juodžbalis, Darshan Kakkad, Jeyhan S. Kartaltepe, Shreya Karthikeyan, Gourav Khullar, Taysun Kimm, Tomokazu Kiyota, Dale Kocevski, Anton M. Koekemoer, Vasily Kokorev, Mitsuru Kokubo, Hyunsu Kong, Sophie Koudmani, Mariska Kriek, Nimisha Kumari, Haruka Kusakabe, Alvaro Labiano, Erini Lambrides, Ivanna Langan, Danial Langeroodi, Andrea Lapi, Muhammad Latif, Khee-Gan Lee, Joohyun Lee, Joel Leja, Gene C. K. Leung, Ho-Hin Leung, Zi-Jian Li, Mingyu Li, Yongming Liang, Yongming Liang, Xiaojing Lin, Weizhe Liu, Yuankang Liu, Mario Llerena, Federica Loiacono, Arianna S. Long, Christopher C. Lovell, Ting-Yi Lu, Alessandro Lupi, Georgios Magdis, Umberto Maio, Matthew Malkan, Filippo Mannucci, Rui Marques-Chaves, Sergio Martin-Alvarez, Zorayda Martinez, Nicholas S. Martis, Sara Mascia, Richard Massey, Jorryt Matthee, Lucio Mayer, Elizabeth J. McGrath, Derek J. McLeod, Shyam H Menon, Emiliano Merlin, Andrei Mesinger, Romain A. Meyer, Mar Mezcua, Iker Millan-Irigoyen, Takahiro Morishita, Takashi Moriya, Lauro Moscardini, Julian B. Munoz, Kentaro Nagamine, Yurina Nakazato, Themiya Nanayakkara, Lorenzo Napolitano, Desika Narayanan, Olof Nebrin, Dylan Nelson, Ivan Nikolić, Gaël Noirot, Pierre Ocvirk, Kazuyuki Omukai, Yoshiaki Ono, Masafusa Onoue, Katherine Ormerod, Göran Östlin, Masami Ouchi, Fabio Pacucci, Anthony Pahl, Zhiwei Pan, Richard Pan, Casey Papovich, Robert Pascalau, Yingjie Peng, Laura Pentericci, Borja Pérez-Díaz, Elia Pizzati, Ava Polzin, Francesca Pozzi, Sedona H. Price, Maria Pudoka, Louis Quilley, Marc Rafelski, Raunaq Singh Rai, John Regan, Eniko Regos, Marta Reina-Campos, Martin P. Rey, Massimo Ricotti, Pierluigi Rinaldi, Daniel Roberts, Guido Roberts-Borsani, Giulia Rodighiero, Francisco Rodríguez Montero, William Roper, Lucie E. Rowland, Tirthankar Roy Choudhury, Elka Rusta, R. E. Ryan, Kanak Saha, Bahareh S. Salmasi, Stefania Salvadori, Rasha M. Samir, Jenna Samuel, Ryan L. Sanders, Paola Santini, Daniel Schaerer, Jan-Torge Schindler, Dominik R. G. Schleicher, Francesco Shankar, Paul Shapiro, Xuejian Shen, Yue Shen, Irene Shivaei, Maddie Silcock, Robert Simcoe, Charlotte Simmonds, Raymond C. Simons, Renske Smit, Thomas M. Stanton, Elizabeth R Stanway, Mauro Stefanon, Massimo Stiavelli, Maria C. Straight, Amber Straughn, Yuma Sugahara, Yang Sun, Guochao Sun, Sandro Tacchella, Margherita Talia, Yoichi Tamura, Takumi Tanaka, Masayuki Tanaka, Maxime Tarrasse, Anthony J. Taylor, Elizabeth Taylor, Wei Leong Tee, Chamilla Terp, Dewachter Tim, Yoshiki Toba, Daisuke Toyouchi, Alberto Traina, Benny Trakhtenbrot, Michele Trenti, Tommaso Treu, Nikolaos Triantafyllou, Alessandro Trinca, Roberta Tripodi, Jonathan R. Trump, Takafumi Tsukui, Jack C. Turner, Hannah Übler, Hideki Umehata, Anavi Uppal, Eros Vanzella, Alessandra Venditti, Giacomo Venturi, Enrico Veraldi, Aswin P Vijayan, Natalia C. Villanueva, Fabio Vito, Mark Vogelsberger, Marta Volonteri, Benedetta Vulcani, Fabian Walter, Feige Wang, Tao Wang, Bingjie Wang, John R. Weaver, Arjen van der Wel, Andrew Weldon, Katherine E. Whitaker, Stephen Wilkins, Hayley Williams, Christopher N. A. Willmer, Rogier Windhorst, John H. Wise, Eden Wise, Joris Witstok, Ian E. Wolter, Zihao Wu, Yunjing Wu, Po-Feng Wu, Mengyuan Xiao, Haojing Yan, Hiroto Yanagisawa, Jinyi Yang, Guang Yang, L. Y. Aaron Yung, Erik Zackrisson, Tommaso Zana, Anita Zanella, Zijian Zhang, Huanian Zhang, Saiyang Zhang, Hao Zhang, Haowen Zhang, Roy J. Zhao, Dazhi Zhou, Yongda Zhu, Ming-Yang Zhuang, Adi Zitrin </p>
 <p>
@@ -1299,7 +1354,7 @@ The Genesis Initiative is an extragalactic community-wide effort to coordinate w
 <p> <b> Comments: </b> The Genesis Initiative (https://www.jwst-genesis.com) is an extragalactic community-wide effort to coordinate white papers in response to the STScI MCT concept call. This framing white paper, with two companion Genesis theory white papers, sets the stage for MCT programs and has been submitted to STScI </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.07027v1"> https://arxiv.org/pdf/2611.07027v1 </a> </p>
 
-### 119) [2611.07020](https://arxiv.org/abs/2611.07020v1): The obscured nucleus of NGC3256 S. I. Anisotropic AGN near-IR radiation field traced by CO v=1-0 with JWST/NIRSpec
+### 124) [2611.07020](https://arxiv.org/abs/2611.07020v1): The obscured nucleus of NGC3256 S. I. Anisotropic AGN near-IR radiation field traced by CO v=1-0 with JWST/NIRSpec
 
 <p> Miguel Pereira-Santaella, Eduardo González-Alfonso, Ismael García-Bernete, Andreas Efstathiou, Dimitra Rigopoulou, Giovanna Speranza, Niranjan Thatte </p>
 <p>
@@ -1310,7 +1365,7 @@ The southern nucleus of NGC3256, a nearby luminous infrared (IR) interacting sys
 <p> <b> Comments: </b> Accepted for publication in A&A. 9 pages, 5 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.07020v1"> https://arxiv.org/pdf/2611.07020v1 </a> </p>
 
-### 120) [2611.07013](https://arxiv.org/abs/2611.07013v1): Latest νs from the Earliest Galaxies: Probing neutrino self-interactions with JWST
+### 125) [2611.07013](https://arxiv.org/abs/2611.07013v1): Latest νs from the Earliest Galaxies: Probing neutrino self-interactions with JWST
 
 <p> Ranjini Mondol, Priyank Parashari, Anirban Das, Vera Gluscevic, Ranjan Laha </p>
 <p>
@@ -1321,7 +1376,7 @@ Our Universe serves as a complementary laboratory for particle physics interacti
 <p> <b> Comments: </b> v1: 32 pages, 16 figures. Comments and suggestions welcome. For a short video explaining the work please see: https://www.youtube.com/watch?v=gM9Zw2QHYcE </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.07013v1"> https://arxiv.org/pdf/2611.07013v1 </a> </p>
 
-### 121) [2611.07006](https://arxiv.org/abs/2611.07006v2): Black Hole Seeds and Little Red Dots: Connecting Formation and Growth with a JWST Multi-Cycle Treasury Program
+### 126) [2611.07006](https://arxiv.org/abs/2611.07006v2): Black Hole Seeds and Little Red Dots: Connecting Formation and Growth with a JWST Multi-Cycle Treasury Program
 
 <p> Fabio Pacucci, Raffaella Schneider, Harley Katz, Brant E. Robertson, Rachel S. Somerville, Abdurro'uf, K. Aditya, Jose M. Afonso, Junya Arita, Guillermo Barro, Arghyadeep Basu, Ryan Begley, Sownak Bose, Marusa Bradac, Greg L. Bryan, Christopher Cain, Riccardo Caleno, Alex J. Cameron, Stefano Carniani, Hyunseop Choi, Nicholas Choustikov, Emma Curtis-Lake, Alessia D'Angelo, Romeel Dave, Rebecca L. Davies, Kelcey Davis, Callum T. Donnan, Qiao Duan, Yohan Dubois, Andreas L. Faisst, Marion Farcy, Steven L. Finkelstein, Steven Gillman, Simon C. O. Glover, Luca Graziani, Ansh R. Gupta, Thales A. Gutcke, Martin G. Haehnelt, Nimish P. Hathi, Evanthia Hatziminaoglou, Kasper E. Heintz, Michaela Hirschmann, Luis C. Ho, Lucy R. Ivey, Kartheik Iyer, Junehyoung Jeon, Brenda L. Jones, Ignas Juodzbalis, Anton M. Koekemoer, Christian Kragh Jespersen, Danial Langeroodi, Andrea Lapi, Muhammad A. Latif, Yuankang Liu, Christopher C. Lovell, Filippo Mannucci, Kentaro Nagamine, Priyamvada Natarajan, Zhiwei Pan, Robert Pascalau, Pablo G. Pérez-González, Elia Pizzati, Eniko Regos, Pierluigi Rinaldi, Daniel Roberts, William Roper, Dominik R. G. Schleicher, Francesco Shankar, Xuejian Shen, Thomas M. Stanton, Guochao Sun, Yang Sun, Alessandro Trinca, Jonathan R. Trump, Jack C. Turner, Hannah Übler, Rosa Valiante, Floor van Donkelaar, Giacomo Venturi, Aswin P. Vijayan, Fabio Vito, Tao Wang, Stephen Wilkins, John H. Wise, Joris Witstok, Zihao Wu, L. Y. Aaron Yung, Tommaso Zana, Huanian Zhang, Saiyang Zhang, Ming-Yang Zhuang </p>
 <p>
@@ -1332,7 +1387,7 @@ JWST has revealed an abundant population of faint active galactic nuclei and a n
 <p> <b> Comments: </b> Theory white paper on black hole seeds and Little Red Dots, submitted to the STScI call for JWST Multi-Cycle Treasury concept white papers as part of the Genesis Initiative (www.jwst-genesis.com). 5 pages (plus affiliations and references) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.07006v2"> https://arxiv.org/pdf/2611.07006v2 </a> </p>
 
-### 122) [2611.06916](https://arxiv.org/abs/2611.06916v2): ReveaLLAGN 3: Revealing the Infrared Spectral Energy Distributions of Low Luminosity AGN
+### 127) [2611.06916](https://arxiv.org/abs/2611.06916v2): ReveaLLAGN 3: Revealing the Infrared Spectral Energy Distributions of Low Luminosity AGN
 
 <p> David Ohlson, Anil C. Seth, Kameron Goold, Nischal Acharya, Torsten Böker, Antoine Dumont, Ruby Duncan, Michael Eracleous, Anja Feldmeier-Krause, Juan Antonio Fernández-Ontiveros, Elena Gallo, Andy D. Goulding, Jenny E. Greene, Luis C. Ho, Sera B. Markoff, Mallory Molina, Richard M. Plotkin, Almudena Prieto, Shobita Satyapal, Glenn van de Ven, Jonelle L. Walsh </p>
 <p>
@@ -1343,7 +1398,7 @@ The spectral energy distributions of active galactic nuclei (AGN) provide valuab
 <p> <b> Comments: </b> Accepted to MNRAS Oct 28, 2026 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.06916v2"> https://arxiv.org/pdf/2611.06916v2 </a> </p>
 
-### 123) [2611.06547](https://arxiv.org/abs/2611.06547v1): The dwarf galaxy NGC 185: the flagship of Andromeda's dwarf galaxies for the study of evolved multiple stellar populations
+### 128) [2611.06547](https://arxiv.org/abs/2611.06547v1): The dwarf galaxy NGC 185: the flagship of Andromeda's dwarf galaxies for the study of evolved multiple stellar populations
 
 <p> Paolo Ventura, Chiara Ventura, Richard D'Souza, Flavia Dell'Agli, Matteo Correnti, Claudio Gavetti, Marco Tailo, Miriam Di Stefano, Eric Bell </p>
 <p>
@@ -1354,7 +1409,7 @@ Reaching galaxies at 10-15 Mpc with HST and JWST requires star formation history
 <p> <b> Comments: </b> 12 pages, 12 figures, accepted for publication on Astronomy & Astrophysics </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.06547v1"> https://arxiv.org/pdf/2611.06547v1 </a> </p>
 
-### 124) [2611.06443](https://arxiv.org/abs/2611.06443v1): AGN Host Galaxies in COSMOS-Web: Linking Structural Evolution and Star Formation Quenching up to z=5
+### 129) [2611.06443](https://arxiv.org/abs/2611.06443v1): AGN Host Galaxies in COSMOS-Web: Linking Structural Evolution and Star Formation Quenching up to z=5
 
 <p> Xiao Han, Lilan Yang, T. Kelly, Matthew A. Malkan, Luis C. Ho, John D. Silverman, Zi-Jian Li, Andreas L. Faisst, Andrew J. Battisti, Jeyhan S. Kartaltepe, Lauro Moscardini, Rasha M. Samir, Ronaldo Laishram, Tao Wang, Yiyang Zhang, Caitlin M. Casey, Henry Joy McCracken, Jason Rhodes, Brant E. Robertson, Maximilien Franco, Daizhong Liu, Marko Shuntov, Xuheng Ding </p>
 <p>
@@ -1365,7 +1420,7 @@ The role of active galactic nuclei (AGNs) in the suppression of star formation a
 <p> <b> Comments: </b> 20 pages, 13 figures, submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.06443v1"> https://arxiv.org/pdf/2611.06443v1 </a> </p>
 
-### 125) [2611.06333](https://arxiv.org/abs/2611.06333v1): Understanding galaxies and the origin of the golden mass through the study of scaling relations across cosmic history
+### 130) [2611.06333](https://arxiv.org/abs/2611.06333v1): Understanding galaxies and the origin of the golden mass through the study of scaling relations across cosmic history
 
 <p> C. Tortora, A. Gallazzi, A. Gargiulo, F. La Barbera, N. R. Napolitano, R. Ragusa, S. Zibetti </p>
 <p>
@@ -1376,7 +1431,7 @@ The total mass distribution in galaxies strongly influences star formation (SF),
 <p> <b> Comments: </b> 13 pages, 2 figures. Accepted for publication in the New Astronomy Special Issue: SHARP Science Book </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.06333v1"> https://arxiv.org/pdf/2611.06333v1 </a> </p>
 
-### 126) [2611.06026](https://arxiv.org/abs/2611.06026v1): Spectroscopy-informed Deep Learning Searches for Photometric Little Red Dots in JWST Surveys
+### 131) [2611.06026](https://arxiv.org/abs/2611.06026v1): Spectroscopy-informed Deep Learning Searches for Photometric Little Red Dots in JWST Surveys
 
 <p> Chenxuan Zhang, Huanian Zhang, Qingwen Wu </p>
 <p>
@@ -1387,7 +1442,7 @@ Little Red Dots (LRDs) are a population of compact, red sources discovered at hi
 <p> <b> Comments: </b> 11 figures (9 in the main text and 2 additional in appendix), 5 tables, to appear in ApJS soon 35 new LRD candidates with NIRSpec/PRISM are identified </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.06026v1"> https://arxiv.org/pdf/2611.06026v1 </a> </p>
 
-### 127) [2611.05496](https://arxiv.org/abs/2611.05496v1): ReveaLLAGN 2: Exploring the Nuclear Gas and Stellar Kinematics of Nearby LLAGNs with JWST/NIRSpec IFU
+### 132) [2611.05496](https://arxiv.org/abs/2611.05496v1): ReveaLLAGN 2: Exploring the Nuclear Gas and Stellar Kinematics of Nearby LLAGNs with JWST/NIRSpec IFU
 
 <p> Antoine Dumont, Nadine Neumayer, Anil C. Seth, Torsten Böker, Jonelle L. Walsh, Micheal Eracleous, Luis C. Ho, Kameron Goold, David Ohlson, Timothy A. Davis </p>
 <p>
@@ -1398,7 +1453,7 @@ Low-luminosity active galactic nuclei (LLAGN) represent the most common mode of 
 <p> <b> Comments: </b> Accepted for publication in Astronomy & Astrophysics </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.05496v1"> https://arxiv.org/pdf/2611.05496v1 </a> </p>
 
-### 128) [2611.05486](https://arxiv.org/abs/2611.05486v1): The M87 Black Hole Mass from JWST and Keck Stellar Kinematics Spanning 10 pc to 10 kpc
+### 133) [2611.05486](https://arxiv.org/abs/2611.05486v1): The M87 Black Hole Mass from JWST and Keck Stellar Kinematics Spanning 10 pc to 10 kpc
 
 <p> Emily R. Liepold, Chung-Pei Ma, Refa M. Al-Amri, Jonelle L. Walsh </p>
 <p>
@@ -1409,7 +1464,7 @@ We combine JWST NIRSpec and Keck KCWI observations to construct a contiguous 2D 
 <p> <b> Comments: </b> 18 pages, 11 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.05486v1"> https://arxiv.org/pdf/2611.05486v1 </a> </p>
 
-### 129) [2611.05487](https://arxiv.org/abs/2611.05487v1): A pocket of oxygen in a near-pristine galaxy at z=4.2: chemical inhomogeneity at 10-parsec scales in LAP2
+### 134) [2611.05487](https://arxiv.org/abs/2611.05487v1): A pocket of oxygen in a near-pristine galaxy at z=4.2: chemical inhomogeneity at 10-parsec scales in LAP2
 
 <p> M. Messa, E. Vanzella, S. Rojas-Ruiz, T. Treu, P. Bergamini, G. Di Rosa, M. Lombardi, P. Rosati, A. Zanella, A. Adamo, A. Bolamperti, F. Calura, M. Castellano, R. Gilli, C. Grillo, U. Meštrić </p>
 <p>
@@ -1420,7 +1475,7 @@ We aim to constrain the oxygen abundance, the ionizing properties, and the spati
 <p> <b> Comments: </b> 12 pages (7 figures, 1 table). Submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.05487v1"> https://arxiv.org/pdf/2611.05487v1 </a> </p>
 
-### 130) [2611.05349](https://arxiv.org/abs/2611.05349v1): UV spectra of little red dots: Broad-line N/C, gas recycling and black hole masses
+### 135) [2611.05349](https://arxiv.org/abs/2611.05349v1): UV spectra of little red dots: Broad-line N/C, gas recycling and black hole masses
 
 <p> Albert Sneppen, Darach Watson, Lucy R. Ivey, Kasper E. Heintz, Alex J. Cameron, Joris Witstok, Vadim Rusakov, James H. Matthews, Rasmus Damgaard, Georgios Nikopoulos, Vasily Belokurov </p>
 <p>
@@ -1431,7 +1486,7 @@ Radiative-transfer models of supermassive black holes accreting inside dense gas
 <p> <b> Comments: </b> 11 pages, 10 figures. Comments are welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.05349v1"> https://arxiv.org/pdf/2611.05349v1 </a> </p>
 
-### 131) [2611.04605](https://arxiv.org/abs/2611.04605v1): Probing the Faint Outskirts of Star-Forming Galaxies with 1&lt;z&lt;9 Using Stacked Images
+### 136) [2611.04605](https://arxiv.org/abs/2611.04605v1): Probing the Faint Outskirts of Star-Forming Galaxies with 1&lt;z&lt;9 Using Stacked Images
 
 <p> Cheng Jia, Enci Wang, Yangyao Chen, Cheqiu Lyu, Hongxin Zhang, Ziwen Zhang, Jinyang Wang, Jie Song, Bojun Tao, Xiaoxuan Chen, Junsheng Li </p>
 <p>
@@ -1442,7 +1497,7 @@ We present a systematic study of the faint outer light profiles of star-forming 
 <p> <b> Comments: </b> 19 pages, 15 figures, accepted for publication in ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.04605v1"> https://arxiv.org/pdf/2611.04605v1 </a> </p>
 
-### 132) [2611.03961](https://arxiv.org/abs/2611.03961v1): Mass-Metallicity Relation of the Fossil Disk in Six Nearby Galaxies using JWST RGB Stars
+### 137) [2611.03961](https://arxiv.org/abs/2611.03961v1): Mass-Metallicity Relation of the Fossil Disk in Six Nearby Galaxies using JWST RGB Stars
 
 <p> Avinash Ck, Divakara Mayya, Alessandro Bressan, Jairo Andres Alzate Trujillo, Léo Girardi, Shaunak Mishra, Bolivia Cuevas-Otahola </p>
 <p>
@@ -1453,7 +1508,7 @@ We here present the first ever mass-metallicity relation (MZR) of fossil disk po
 <p> <b> Comments: </b> Accepted for publication in ApJL. 10 pages, 4 figures and 1 table </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.03961v1"> https://arxiv.org/pdf/2611.03961v1 </a> </p>
 
-### 133) [2611.03819](https://arxiv.org/abs/2611.03819v1): Towards Self-consistent Modeling of Quasi-Stars and their NLTE Spectra: Implications for Little Red Dots
+### 138) [2611.03819](https://arxiv.org/abs/2611.03819v1): Towards Self-consistent Modeling of Quasi-Stars and their NLTE Spectra: Implications for Little Red Dots
 
 <p> Jake B. Hassan, Rosalba Perna, Mitchell C. Begelman, Yan-Fei Jiang, Matteo Cantiello, Philip J. Armitage, Taeho Ryu </p>
 <p>
@@ -1464,7 +1519,7 @@ Quasi-stars, massive envelopes surrounding rapidly accreting black hole (BH) see
 <p> <b> Comments: </b> 18 pages, 12 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.03819v1"> https://arxiv.org/pdf/2611.03819v1 </a> </p>
 
-### 134) [2611.03801](https://arxiv.org/abs/2611.03801v1): Lyα in Compact Broad-Line Emitters, Including Little Red Dots, Is More Closely Linked to the Host Galaxy than to the Broad-Line Nucleus
+### 139) [2611.03801](https://arxiv.org/abs/2611.03801v1): Lyα in Compact Broad-Line Emitters, Including Little Red Dots, Is More Closely Linked to the Host Galaxy than to the Broad-Line Nucleus
 
 <p> Yongda Zhu, Zheng Ma, Xiaojing Lin, Junyu Zhang, Jianwei Lyu, Xiaohui Fan, Eiichi Egami, Andrew J. Bunker, Sijia Cai, Laura C. Keating, Joseph Shields, Zhiyuan Ji, Xiangyu Jin, Weizhe Liu, Suprabhas Narisetty, George H. Rieke, Marcia J. Rieke, Pierluigi Rinaldi, Fengwu Sun </p>
 <p>
@@ -1475,7 +1530,7 @@ JWST has found many faint broad-line AGN at z&gt;4, but it is unclear whether th
 <p> <b> Comments: </b> 12 pages, 5 figures, 1 table. Submitted to AAS journals </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.03801v1"> https://arxiv.org/pdf/2611.03801v1 </a> </p>
 
-### 135) [2611.03799](https://arxiv.org/abs/2611.03799v1): Tiny Galaxies, Mighty Nitrogen: Linking Chemical Anomalies to Compact Galaxies at High Redshift using JWST/JADES
+### 140) [2611.03799](https://arxiv.org/abs/2611.03799v1): Tiny Galaxies, Mighty Nitrogen: Linking Chemical Anomalies to Compact Galaxies at High Redshift using JWST/JADES
 
 <p> Urvi Thakurdesai, Xihan Ji, Yuki Isobe, Roberto Maiolino, Vasily Belokurov, Courtney Carreira, Brant Robertson, Will McClymont, David Puskas, Andrew Bunker, Stephane Charlot, Mirko Curti, Qiao Duan, Francesco D'Eugenio, Maria Koller, Jonah Powley, Pierluigi Rinaldi, Jan Scholtz, Charlotte Simmonds, Sandro Tacchella, Hannah Ubler </p>
 <p>
@@ -1486,7 +1541,7 @@ The origin of anomalous chemical enrichment in high-redshift galaxies discovered
 <p> <b> Comments: </b> Submitted to MNRAS, 21 pages, 9 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.03799v1"> https://arxiv.org/pdf/2611.03799v1 </a> </p>
 
-### 136) [2611.03798](https://arxiv.org/abs/2611.03798v1): Surface Nitrogen enrichment from the LMC to the Early Universe: the roles of rotation, overshooting and mass loss
+### 141) [2611.03798](https://arxiv.org/abs/2611.03798v1): Surface Nitrogen enrichment from the LMC to the Early Universe: the roles of rotation, overshooting and mass loss
 
 <p> Gautham N. Sabhahit, Jorick. S Vink </p>
 <p>
@@ -1497,7 +1552,7 @@ The strong nitrogen (N) features observed in high-redshift galaxies, such as GN-
 <p> <b> Comments: </b> Accepted in A&A Letters, 5 pages, 4 figures, 2 appendix </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.03798v1"> https://arxiv.org/pdf/2611.03798v1 </a> </p>
 
-### 137) [2611.03790](https://arxiv.org/abs/2611.03790v2): How bursty star formation shapes spectral diversity at high redshifts: breaking degeneracies in early galaxy formation
+### 142) [2611.03790](https://arxiv.org/abs/2611.03790v2): How bursty star formation shapes spectral diversity at high redshifts: breaking degeneracies in early galaxy formation
 
 <p> Viola Gelli, Charlotte A. Mason, Daniel P. Stark, Mengtao Tang, Julian B. Muñoz, Zuyi Chen, Ivan Nikolić </p>
 <p>
@@ -1508,7 +1563,7 @@ JWST has revealed an unexpected abundance of z&gt;10 galaxies and striking spect
 <p> <b> Comments: </b> 30 pages, 16 figures. Submitted to ApJ. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.03790v2"> https://arxiv.org/pdf/2611.03790v2 </a> </p>
 
-### 138) [2611.03786](https://arxiv.org/abs/2611.03786v1): 3D dark matter map of the JWST COSMOS-Web field using diffusion-based generative priors
+### 143) [2611.03786](https://arxiv.org/abs/2611.03786v1): 3D dark matter map of the JWST COSMOS-Web field using diffusion-based generative priors
 
 <p> Diana Scognamiglio, Brandon Zhao, Katherine L. Bouman, Olivier Doré, Caitlin M. Casey, Maximilien Franco, Ghassem Gozaliasl, David Harvey, Olivier Ilbert, Jeffrey B. Jewell, Jeyhan S. Kartaltepe, Anton M. Koekemoer, Gavin Leroy, Richard Massey, Jason Rhodes, Brant E. Robertson, Marko Shuntov, Sune Toft, Greta Toni, Michael A. Troxel </p>
 <p>
@@ -1519,7 +1574,7 @@ Mapping the three-dimensional distribution of dark matter is key to tracing the 
 <p> <b> Comments: </b> 24 pages, 5 main figures, 6 extended data figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.03786v1"> https://arxiv.org/pdf/2611.03786v1 </a> </p>
 
-### 139) [2611.02915](https://arxiv.org/abs/2611.02915v1): An Empirical Temperature Relation for Chemical Abundances in AGN
+### 144) [2611.02915](https://arxiv.org/abs/2611.02915v1): An Empirical Temperature Relation for Chemical Abundances in AGN
 
 <p> Sophia R. Flury, Oli L. Dors, Rogemar A. Riffel, Karla Z. Arellano-Córdova, Mark Armah, Guillermo F. Hägele, Mónica V. Cardaci, Igor A. Zinchenko </p>
 <p>
@@ -1530,7 +1585,7 @@ We present for the very first time the empirical temperature structure of the na
 <p> <b> Comments: </b> MNRAS accepted, 16 pages, 10 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.02915v1"> https://arxiv.org/pdf/2611.02915v1 </a> </p>
 
-### 140) [2611.01595](https://arxiv.org/abs/2611.01595v1): Physically Motivated Stellar Populations for Galaxies at Cosmic Dawn with a Temperature-Dependent IMF
+### 145) [2611.01595](https://arxiv.org/abs/2611.01595v1): Physically Motivated Stellar Populations for Galaxies at Cosmic Dawn with a Temperature-Dependent IMF
 
 <p> Gibson B. Bowling, Charles L. Steinhardt, Lachlan J. Hobart, Carter Meyerhoff, Jackson Headon, Christopher Cain, Timothy Carleton, Kevin S. Croker, Hunter D. Sparks, Maria J. Sanchez Rincon, Maksymilian T. Malinski, Zachary Borowiak, Caleb S. Watson, Rafael Ortiz, Rogier A. Windhorst, Rolf A. Jansen, Seth H. Cohen, Tanish Parida </p>
 <p>
@@ -1541,7 +1596,7 @@ The first few years of James Webb Space Telescope observations have identified p
 <p> <b> Comments: </b> 22 pages, 7 figures, 5 tables. Submitted to ApJ. Version 1 of SSPT is available on https://github.com/gbbowling/SSPT </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.01595v1"> https://arxiv.org/pdf/2611.01595v1 </a> </p>
 
-### 141) [2611.00215](https://arxiv.org/abs/2611.00215v2): A VLT/CRIRES+ study of helium 1.083μm absorption features towards the inner Orion Nebula
+### 146) [2611.00215](https://arxiv.org/abs/2611.00215v2): A VLT/CRIRES+ study of helium 1.083μm absorption features towards the inner Orion Nebula
 
 <p> Thomas J. Haworth, Mark McCaughrean, Mario van den Ancker, James E. Owen, John Bally, Samuel Pearson </p>
 <p>
@@ -1552,7 +1607,7 @@ JWST NIRCam F115W observations towards the inner Orion Nebula revealed a diverse
 <p> <b> Comments: </b> Accepted for publication in MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.00215v2"> https://arxiv.org/pdf/2611.00215v2 </a> </p>
 
-### 142) [2611.00202](https://arxiv.org/abs/2611.00202v1): A Supermagnified Little Red Dot with a Resolved Host
+### 147) [2611.00202](https://arxiv.org/abs/2611.00202v1): A Supermagnified Little Red Dot with a Resolved Host
 
 <p> Jon Judež, Roberta Tripodi, Nicholas S. Martis, Maruša Bradač, Rosa M. Mérida, Chris J. Willott, Guillaume Desprez, Vesna Pirc Jevšenak, Yoshihisa Asada, Gregor Rihtaršič, Lilan Yang, Roberto Abraham, Gabriel B. Brammer, Viicente Estrada-Carpenter, Jasleen Matharu, Lamiya A. Mowla, Adam Muzzin, Gaël Noirot, Ghassan T. E. Sarrouh, Marcin Sawicki, Sunna Withers, Jacqueline Antwi-Danso, Giordano Felicioni, Anishya Harshan, Vladan Markov, Maya Merchant, Visal Sok </p>
 <p>
@@ -1563,7 +1618,7 @@ Little red dots (LRDs) are an intriguing new class of sources in the early unive
 <p> <b> Comments: </b> Submitted to ApJ Letters. 12 pages including references. It contains 3 figures in the main text + 1 figure in the appendix and 2 tables in the main text </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.00202v1"> https://arxiv.org/pdf/2611.00202v1 </a> </p>
 
-### 143) [2611.00195](https://arxiv.org/abs/2611.00195v1): EMBER: A Little Red Dot Candidate at z<sub>spec</sub>=10.36 in the Seed Black Hole Era
+### 148) [2611.00195](https://arxiv.org/abs/2611.00195v1): EMBER: A Little Red Dot Candidate at z<sub>spec</sub>=10.36 in the Seed Black Hole Era
 
 <p> Takumi S. Tanaka, Hollis B. Akins, John D. Silverman, Caitlin M. Casey, Ezequiel Treister, Manuel Aravena, Yuichi Harikane, Benny Trakhtenbrot, Kohei Inayoshi, Kazuhiro Shimasaku, Maximilien Franco, Seiji Fujimoto, Mingyu Li, Hiroya Umeda, Jan-Torge Schindler, Akio K. Inoue, Jean-Baptiste Billand, Darshan Kakkad, Xuheng Ding, Steven L. Finkelstein, Michaela Hirschmann, Z. Ghaffari, Andrew J. Battisti, Lauro Moscardini, Nicole E. Drakos, Rasha M. Samir, Jeyhan S. Kartaltepe, Qinyue Fei, Ming-Yang Zhuang, Olivier Ilbert, Wuji Wang, Rafael C. Arango-Toro, Hiddo S. B. Algera, Greta Toni, Junya Arita, Kei Ito, Ghassem Gozaliasl, Dale D. Kocevski, Yunjing Wu, Masafusa Onoue, Marc Huertas-Company, Yiyang Zhang, Jason Rhodes, Andreas L. Faisst, Zihao Li, Crystal L. Martin, Makoto Ando, Vasily Kokorev, Sophie L. Newman, Can Xu, Suin Matsui, Jialai Wang, Carter Flayhart, Hossein Hatamnia, Ali Ahmad Khostovan, Ronaldo Laishram, Felix Martinez, David B. Sanders, Sune Toft, Francesco Valentino, Jorge Zavala </p>
 <p>
@@ -1574,7 +1629,7 @@ Little red dots (LRDs) are a newly discovered population that may trace rapidly 
 <p> <b> Comments: </b> 17 pages, 5 figures, 2 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.00195v1"> https://arxiv.org/pdf/2611.00195v1 </a> </p>
 
-### 144) [2611.00199](https://arxiv.org/abs/2611.00199v2): MARTA: An overmassive black hole hidden in a young, clumpy, and metal-poor galaxy at z~3.8
+### 149) [2611.00199](https://arxiv.org/abs/2611.00199v2): MARTA: An overmassive black hole hidden in a young, clumpy, and metal-poor galaxy at z~3.8
 
 <p> Mirko Curti, Bianca Moreschini, Elisa Cataldi, Francesco Belfiore, Ivan Delvecchio, Sophie Koudmani, Anthony J. Taylor, Alessandro Marconi, Filippo Mannucci, Elena Bertola, Giovanni Cresci, Anna Feltre, Roberto Maiolino, Francesca Pozzi, Letizia Scaloni, Alberto Traina, Caterina Bracci, Stefano Carniani, Carlotta Gruppioni, Giacomo Venturi, Magda Arnaboldi, Meriem Behiri, Michele Ginolfi, Mahsa Kohandel, Livia Vallini </p>
 <p>
@@ -1585,7 +1640,7 @@ JWST has extended the search for accreting black holes into the high-redshift, l
 <p> <b> Comments: </b> Replacement : Main body : 20 pages, 13 figures. Appendix : 9 pages, 7 figures, 1 table. Comments are welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.00199v2"> https://arxiv.org/pdf/2611.00199v2 </a> </p>
 
-### 145) [2611.00190](https://arxiv.org/abs/2611.00190v2): Developing Environments: Formation and Quenching at Cosmic Noon Traced by the Large-scale Distribution of Gas and Galaxies
+### 150) [2611.00190](https://arxiv.org/abs/2611.00190v2): Developing Environments: Formation and Quenching at Cosmic Noon Traced by the Large-scale Distribution of Gas and Galaxies
 
 <p> Amir H. Khoram, Sirio Belli, Trevor Mendel, Letizia Bugiani, Matteo Sapori, Andrew B. Newman, Hossein Hatamnia, Finn Giddings, Rebecca L. Davies, Olga Cucciati, Bianca Poggianti, Amirnezam Amiri, Minjung Park, Anita Zanella, Tianmu Gao, Gabriel Maheson, Stefano Sotira, Caterina Liboni, Giulia Papini </p>
 <p>
@@ -1596,7 +1651,7 @@ Environmental density correlates with galaxy properties in the local Universe, b
 <p> <b> Comments: </b> Submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.00190v2"> https://arxiv.org/pdf/2611.00190v2 </a> </p>
 
-### 146) [2610.41584](https://arxiv.org/abs/2610.41584v1): Co-evolution of AGN and Host Galaxies across Cosmic Time Using JWST data
+### 151) [2610.41584](https://arxiv.org/abs/2610.41584v1): Co-evolution of AGN and Host Galaxies across Cosmic Time Using JWST data
 
 <p> Priyanka Jalan, Tomotsugu Goto, Tetsuya Hashimoto, Angel Rodriguez Barbosa, Chih-Teng Ling, Ece Kilerci, Terry Long Phan, Srivardini Ayyappan </p>
 <p>
@@ -1607,7 +1662,7 @@ Understanding the complex co-evolution of active galactic nuclei (AGN) and their
 <p> <b> Comments: </b> Published in PASP </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.41584v1"> https://arxiv.org/pdf/2610.41584v1 </a> </p>
 
-### 147) [2610.41557](https://arxiv.org/abs/2610.41557v1): The JWST/PASSAGE Survey: Metallicity Radial Gradients in Emission-Line Galaxy Pairs at Cosmic Noon with NIRISS
+### 152) [2610.41557](https://arxiv.org/abs/2610.41557v1): The JWST/PASSAGE Survey: Metallicity Radial Gradients in Emission-Line Galaxy Pairs at Cosmic Noon with NIRISS
 
 <p> Sijia Li, Xin Wang, Matthew A. Malkan, Tucker Jones, Vihang Mehta, Y. Sophia Dai, Matthew J. Hayes, Claudia Scarlata, Harry I. Teplitz, Benedetta Vulcani, Ayan Acharyya, Hakim Atek, Andrew J. Bunker, Farhanul Hasan, Mason S. Huberty, Zahra Sattari, Peter J. Watson </p>
 <p>
@@ -1618,7 +1673,7 @@ Using JWST/NIRISS slitless spectroscopy from the PASSAGE program, we analyze 17 
 <p> <b> Comments: </b> 26 pages, 9 figures. Submitted to ApJ; revised following the referee's comments </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.41557v1"> https://arxiv.org/pdf/2610.41557v1 </a> </p>
 
-### 148) [2610.41491](https://arxiv.org/abs/2610.41491v1): OASIS III: Bursty star formation drives observed galaxy sizes at z≥4
+### 153) [2610.41491](https://arxiv.org/abs/2610.41491v1): OASIS III: Bursty star formation drives observed galaxy sizes at z≥4
 
 <p> William M. Baker, Tobias J. Looser, Francesco D'Eugenio, Andrew J. Bunker, Stefano Carniani, Stéphane Charlot, Jacopo Chevallard, Mirko Curti, A. Lola Danhaive, Qiao Duan, Kevin Hainline, Jakob M. Helton, Benjamin D. Johnson, Pierluigi Rinaldi, Brant Robertson, Fengwu Sun, Yang Sun, Sandro Tacchella, James A. A. Trussler, Zihao Wu </p>
 <p>
@@ -1629,7 +1684,7 @@ We employ JWST/NIRSpec MSA PRISM spectroscopy together with NIRCam imaging to in
 <p> <b> Comments: </b> 18 pages, 14 figures, 1 table. Submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.41491v1"> https://arxiv.org/pdf/2610.41491v1 </a> </p>
 
-### 149) [2610.41489](https://arxiv.org/abs/2610.41489v1): OASIS I: Spectroscopy of Mini-Quenched and Lulling Galaxies Constrains the Quiet Side of Bursty Star Formation at z &gt; 4
+### 154) [2610.41489](https://arxiv.org/abs/2610.41489v1): OASIS I: Spectroscopy of Mini-Quenched and Lulling Galaxies Constrains the Quiet Side of Bursty Star Formation at z &gt; 4
 
 <p> Tobias J. Looser, Francesco D'Eugenio, William M. Baker, Santiago Arribas, Andrew J. Bunker, Stefano Carniani, Stéphane Charlot, Jacopo Chevallard, Mirko Curti, Qiao Duan, Kevin Hainline, Jakob M. Helton, Yuki Isobe, Benjamin D. Johnson, Pierluigi Rinaldi, Brant Robertson, Fengwu Sun, Sandro Tacchella, James A. A. Trussler, Hannah Übler, Joris Witstok, Zihao Wu </p>
 <p>
@@ -1640,7 +1695,7 @@ JWST has revealed that star formation in early galaxies is bursty, including epi
 <p> <b> Comments: </b> 25 pages, 20 figures, 2 tables. Submitted to A&A. Paper I of the OASIS series; companion Papers II and III submitted simultaneously </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.41489v1"> https://arxiv.org/pdf/2610.41489v1 </a> </p>
 
-### 150) [2610.40937](https://arxiv.org/abs/2610.40937v1): The Size-Mass Relation and Inside-Out Quenching of Massive Quiescent Galaxies at 2&lt;z&lt;3 with JWST PRIMER and MINERVA
+### 155) [2610.40937](https://arxiv.org/abs/2610.40937v1): The Size-Mass Relation and Inside-Out Quenching of Massive Quiescent Galaxies at 2&lt;z&lt;3 with JWST PRIMER and MINERVA
 
 <p> Vaidik Prasal, Yogesh Wadadekar, Pralay Biswas </p>
 <p>
@@ -1651,7 +1706,7 @@ We investigate the morphology, size&ndash;mass relations, and spatially resolved
 <p> <b> Comments: </b> 27 pages, 13 figures, Submitted to ApJ, Comments Welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.40937v1"> https://arxiv.org/pdf/2610.40937v1 </a> </p>
 
-### 151) [2610.40846](https://arxiv.org/abs/2610.40846v2): From Quantum Field Fluctuations to High-Redshift AGN: Semiclassical Origins of Halo Mass Function Constraints in the JWST Era
+### 156) [2610.40846](https://arxiv.org/abs/2610.40846v2): From Quantum Field Fluctuations to High-Redshift AGN: Semiclassical Origins of Halo Mass Function Constraints in the JWST Era
 
 <p> Elan Yogeswaren, Amir-Homayoon Najmi, Robert K Schaefer </p>
 <p>
@@ -1662,7 +1717,7 @@ We develop a continuous framework connecting quantum field fluctuations in the e
 <p> <b> Comments: </b> Changed title to make paper purpose clearer </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.40846v2"> https://arxiv.org/pdf/2610.40846v2 </a> </p>
 
-### 152) [2610.40796](https://arxiv.org/abs/2610.40796v1): NGDEEP: Anchoring the 0.5 &lt; z &lt; 3.5 Star-Forming Main Sequence at Low Stellar Masses with Ultradeep JWST/NIRISS WFSS
+### 157) [2610.40796](https://arxiv.org/abs/2610.40796v1): NGDEEP: Anchoring the 0.5 &lt; z &lt; 3.5 Star-Forming Main Sequence at Low Stellar Masses with Ultradeep JWST/NIRISS WFSS
 
 <p> Claire Bolda, Casey Papovich, Lu Shen, Nikko J. Cleri, L. Y. Aaron Yung, Vicente Estrada-Carpenter, Steven L. Finkelstein, Anton M. Koekemoer, Nor Pirzkal, Stephen M. Wilkins </p>
 <p>
@@ -1673,7 +1728,7 @@ Here we present deep JWST/NIRISS wide-field slitless spectroscopy (WFSS) that co
 <p> <b> Comments: </b> Submitted for publication in ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.40796v1"> https://arxiv.org/pdf/2610.40796v1 </a> </p>
 
-### 153) [2610.40790](https://arxiv.org/abs/2610.40790v1): The assembly of dusty galaxies at z ≥ 4: grain growth and the evolutionary origin of the dust-to-stellar-mass scatter
+### 158) [2610.40790](https://arxiv.org/abs/2610.40790v1): The assembly of dusty galaxies at z ≥ 4: grain growth and the evolutionary origin of the dust-to-stellar-mass scatter
 
 <p> Alessia D'Angelo, Raffaella Schneider, Luca Graziani, Claudia Di Cesare, Rosa Valiante, Gergő Popping, Giulia Rodighiero, Laura Bisigello, Denis Burgarella, Giovanni Gandolfi, Koki Otaki, Tommaso Zana </p>
 <p>
@@ -1684,7 +1739,7 @@ Understanding dust evolution is essential for interpreting the properties of gal
 <p> <b> Comments: </b> 20 pages, 13 figures; submitted to Astronomy & Astrophysics </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.40790v1"> https://arxiv.org/pdf/2610.40790v1 </a> </p>
 
-### 154) [2610.40787](https://arxiv.org/abs/2610.40787v1): Cosmic merger rates and population evolution of binary black hole mergers in AGN disks
+### 159) [2610.40787](https://arxiv.org/abs/2610.40787v1): Cosmic merger rates and population evolution of binary black hole mergers in AGN disks
 
 <p> Maria Paola Vaccaro, Alessandro Trinca, Michela Mapelli, Lumen Boco, Raffaella Schneider, Rosa Valiante, Dominika Wylezalek </p>
 <p>
@@ -1695,7 +1750,7 @@ Active galactic nuclei (AGN) disks are promising sites for hierarchical binary b
 <p> <b> Comments: </b> 18 pages, 11 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.40787v1"> https://arxiv.org/pdf/2610.40787v1 </a> </p>
 
-### 155) [2610.40770](https://arxiv.org/abs/2610.40770v1): When precise inference is wrong: Diagnosing model misspecification with applications to cosmic dawn and reionisation
+### 160) [2610.40770](https://arxiv.org/abs/2610.40770v1): When precise inference is wrong: Diagnosing model misspecification with applications to cosmic dawn and reionisation
 
 <p> Daniela Breitman </p>
 <p>
@@ -1706,7 +1761,7 @@ As observations of the cosmic dawn (CD) and epoch of reionisation (EoR) rapidly 
 <p> <b> Comments: </b> 42 pages, 13 figures, 11 tables. Prepared for submission to JCAP. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.40770v1"> https://arxiv.org/pdf/2610.40770v1 </a> </p>
 
-### 156) [2610.40633](https://arxiv.org/abs/2610.40633v1): PRISMS GHZ8: Evidence for a Young Burst and Potential Merger Activity at z=10.23
+### 161) [2610.40633](https://arxiv.org/abs/2610.40633v1): PRISMS GHZ8: Evidence for a Young Burst and Potential Merger Activity at z=10.23
 
 <p> Ruqiu Lin, Jorge Zavala, Javier Álvarez-Márquez, Luis Colina, Marco Castellano, Adriano Fontana, Paola Santini, Lorenzo Napolitano, Sarah Kendrew, Alejandro Crespo Gómez, Victoria Salazar, Abdurro'uf, Stefano Carniani, Tiger Hsiao, Yuichi Harikane, Mahmoud Hamed, Takuya Hashimoto, Akio Inoue, Danial Langeroodi, Rui Marques-Chaves, Ikki Mitsuhashi, Yurina Nakazato, Borja Pérez-Díaz, Pierluigi Rinaldi, Carlota Prieto-Jiménez, Ana Varo-O'Ferrall, Fang-Ting Yuan, Shuairu Zhu, Zhen-Ya Zheng </p>
 <p>
@@ -1717,7 +1772,7 @@ UV-bright galaxies in the early Universe provide important constraints on the ra
 <p> <b> Comments: </b> 24 pages, 13 figures, 4 tables. Submitted to ApJ. Comments are welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.40633v1"> https://arxiv.org/pdf/2610.40633v1 </a> </p>
 
-### 157) [2610.37821](https://arxiv.org/abs/2610.37821v1): Simulation-Informed Dust Masses in Typical 6&lt;z&lt;14 JWST Galaxies
+### 162) [2610.37821](https://arxiv.org/abs/2610.37821v1): Simulation-Informed Dust Masses in Typical 6&lt;z&lt;14 JWST Galaxies
 
 <p> Jed McKinney, Dhruv T. Zimmerman, Desika Narayanan, Caitlin M. Casey, Julian B. Munoz, Paul Torrey, Hui Li, Federico Marinacci </p>
 <p>
@@ -1728,7 +1783,7 @@ Direct detections of dust in typical z&gt;8 galaxies remain untenable, despite t
 <p> <b> Comments: </b> 8 pages, 5 figures, submitted to ApJL, comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.37821v1"> https://arxiv.org/pdf/2610.37821v1 </a> </p>
 
-### 158) [2610.37751](https://arxiv.org/abs/2610.37751v1): A GLIMPSE of Dark Matter: JWST Constraints on Early Structure Formation
+### 163) [2610.37751](https://arxiv.org/abs/2610.37751v1): A GLIMPSE of Dark Matter: JWST Constraints on Early Structure Formation
 
 <p> Julian B. Muñoz, John Chisholm, Seiji Fujimoto, Tiger Yu-Yang Hsiao, Kristen B. W. McQuinn, Priyamvada Natarajan, A. Saldana-Lopez, Hakim Atek, Arghyadeep Basu, Danielle Berg, Ryan Endsley, Lukas J. Furtak, Damien Korber, Rohan P. Naidu, Richard Pan, Daniel Schaerer </p>
 <p>
@@ -1739,7 +1794,7 @@ While we have a solid understanding of how dark matter (DM) behaves during recom
 <p> <b> Comments: </b> 7+1 pages, 3+1 figures, comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.37751v1"> https://arxiv.org/pdf/2610.37751v1 </a> </p>
 
-### 159) [2610.37643](https://arxiv.org/abs/2610.37643v1): What shapes the bright end of the UV luminosity function? Stellar mass, star-formation variability, and dust in JADES
+### 164) [2610.37643](https://arxiv.org/abs/2610.37643v1): What shapes the bright end of the UV luminosity function? Stellar mass, star-formation variability, and dust in JADES
 
 <p> Amanda Stoffers, Sandro Tacchella, Benjamin D. Johnson, Brant Robertson, Roberto Maiolino, Andrew J. Bunker, Emma Curtis-Lake, A. Lola Danhaive, Qiao Duan, Francesco D'Eugenio </p>
 <p>
@@ -1750,7 +1805,7 @@ JWST surveys find more UV-bright galaxies at z&gt;10 than galaxy-formation model
 <p> <b> Comments: </b> 39 pages, 25 figures, 4 tables. Submitted to MNRAS. Comments welcome. Machine-readable tables: doi:10.5281/zenodo.23697784 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.37643v1"> https://arxiv.org/pdf/2610.37643v1 </a> </p>
 
-### 160) [2610.37612](https://arxiv.org/abs/2610.37612v2): The Role of Star Formation and Morphology in the Mass-Metallicity Relation of Galaxies at Cosmic Noon
+### 165) [2610.37612](https://arxiv.org/abs/2610.37612v2): The Role of Star Formation and Morphology in the Mass-Metallicity Relation of Galaxies at Cosmic Noon
 
 <p> Farhanul Hasan, Marc Rafelski, Kalina V. Nedkova, Peter J. Watson, Debra M. Elmegreen, Bruce G. Elmegreen, Zahra Sattari, Vihang Mehta, Alaina Henry, Mitchell Revalski, Ayan Acharyya, Benedetta Vulcani, Grecco A. Oyarzun, Y. Sophia Dai, Xin Wang, Matthew A. Malkan, Claudia M. Scarlata, Matthew J. Hayes, Alexandra Le Reste, Andrew J. Battisti, Anahita Alavi, James Colbert, Hakim Atek, Michael Rutkowski, Tucker Jones, Ilias Goovaerts, Alexander Beckett, Andrew J. Bunker, Mason Huberty </p>
 <p>
@@ -1761,7 +1816,7 @@ We investigate the dependence of the mass-metallicity relation (MZR) on star for
 <p> <b> Comments: </b> Submitted to ApJ. Main text has 22 pages, including 10 figures. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.37612v2"> https://arxiv.org/pdf/2610.37612v2 </a> </p>
 
-### 161) [2610.37564](https://arxiv.org/abs/2610.37564v1): Little Red Dots with Broad Hβ Lines Reveal the Black Hole Mass Function at 7&lt;z&lt;9.5
+### 166) [2610.37564](https://arxiv.org/abs/2610.37564v1): Little Red Dots with Broad Hβ Lines Reveal the Black Hole Mass Function at 7&lt;z&lt;9.5
 
 <p> Anthony J. Taylor, Steven L. Finkelstein, Hollis B. Akins, Vasily Kokorev, Pablo Arrabal Haro, Sophie Koudmani, Caitlin M. Casey, Mark Dickinson, Junehyoung Jeon, Madisyn Brooks, Volker Bromm, Christopher J. Conselice, Kelcey Davis, Callum T. Donnan, Andreas L. Faisst, Seiji Fujimoto, Lukas J. Furtak, Mauro Giavalisco, Ansh R. Gupta, Michaela Hirschmann, Tiger Yu-Yang Hsiao, Dale D. Kocevski, Anton M. Koekemoer, Gene C. K. Leung, Ray A. Lucas, Lorenzo Napolitano, Casey Papovich, Laura Pentericci, Pablo G. Perez-Gonzalez, Rachel S. Somerville, Fabian Walter, L. Y. Aaron Yung </p>
 <p>
@@ -1772,7 +1827,7 @@ We present a systematic search for broad Hβ emission at 7&lt;z&lt;9.5 in 21,770
 <p> <b> Comments: </b> 24 pages, 9 figures, 6 tables. Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.37564v1"> https://arxiv.org/pdf/2610.37564v1 </a> </p>
 
-### 162) [2610.37540](https://arxiv.org/abs/2610.37540v1): JWST/MIRI Observations of Amorphous Silicates in Interstellar Comet 3I/ATLAS
+### 167) [2610.37540](https://arxiv.org/abs/2610.37540v1): JWST/MIRI Observations of Amorphous Silicates in Interstellar Comet 3I/ATLAS
 
 <p> Cristina A. Thomas, Michael S. P. Kelley, David E. Harker, Martin A. Cordiner, Davide Farnocchia, Dennis Bodewits, Steven B. Charnley, Maria N. Drozdovskaya, Marco Micheli, Stefanie N. Milam, Cyrielle Opitom, Silvia Protopapa, Nathan X. Roth, Megan E. Schwamb </p>
 <p>
@@ -1783,7 +1838,7 @@ We present JWST/MIRI Low Resolution Spectroscopy (LRS) of 3I/ATLAS obtained post
 <p> <b> Comments: </b> submitted to ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.37540v1"> https://arxiv.org/pdf/2610.37540v1 </a> </p>
 
-### 163) [2610.36651](https://arxiv.org/abs/2610.36651v1): Excitation and Destruction of Small Polycyclic Aromatic Hydrocarbons by the Luminous Seyfert Nucleus of NGC 4151
+### 168) [2610.36651](https://arxiv.org/abs/2610.36651v1): Excitation and Destruction of Small Polycyclic Aromatic Hydrocarbons by the Luminous Seyfert Nucleus of NGC 4151
 
 <p> Grant P. Donnelly, J. -D. T. Smith, Sebastian F. Hönig, Daniel A. Dale, Tanio Díaz-Santos, B. T. Draine, Brandon S. Hensley, Thomas S. -Y. Lai, Karin M. Sandstrom, Andrey Vayner </p>
 <p>
@@ -1794,7 +1849,7 @@ We present a spatially-resolved detection of 3.3 μm emission from polycyclic ar
 <p> <b> Comments: </b> 17 pages, 10 figures, submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.36651v1"> https://arxiv.org/pdf/2610.36651v1 </a> </p>
 
-### 164) [2610.36573](https://arxiv.org/abs/2610.36573v1): A Collimated Protostellar Outflow Likely Driven by Jet and Reshaped by Environment in the Sagittarius C Cloud of the Central Molecular Zone
+### 169) [2610.36573](https://arxiv.org/abs/2610.36573v1): A Collimated Protostellar Outflow Likely Driven by Jet and Reshaped by Environment in the Sagittarius C Cloud of the Central Molecular Zone
 
 <p> Sen-Di Bo, Xing Lu, Tian-Yu Tu, Weiyuan Zhang, Samuel Crowe, Junhao Liu, Shanghuo Li, John Bally </p>
 <p>
@@ -1805,7 +1860,7 @@ The Central Molecular Zone (CMZ) at the center of the Galaxy provides a nearby l
 <p> <b> Comments: </b> Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.36573v1"> https://arxiv.org/pdf/2610.36573v1 </a> </p>
 
-### 165) [2610.36089](https://arxiv.org/abs/2610.36089v1): Heavy Seeds and the Multi-scale Fueling of Early Supermassive Black Holes and Little Red Dots
+### 170) [2610.36089](https://arxiv.org/abs/2610.36089v1): Heavy Seeds and the Multi-scale Fueling of Early Supermassive Black Holes and Little Red Dots
 
 <p> Junehyoung Jeon, Volker Bromm, Boyuan Liu, Stella S. R. Offner, Anthony J. Taylor, Steven L. Finkelstein </p>
 <p>
@@ -1816,7 +1871,7 @@ The formation of supermassive black holes (SMBHs) in the early Universe has been
 <p> <b> Comments: </b> 20 pages, 9 figures. Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.36089v1"> https://arxiv.org/pdf/2610.36089v1 </a> </p>
 
-### 166) [2610.36046](https://arxiv.org/abs/2610.36046v2): Does the Escape Fraction Prescription Shape Reionization History and Morphology?
+### 171) [2610.36046](https://arxiv.org/abs/2610.36046v2): Does the Escape Fraction Prescription Shape Reionization History and Morphology?
 
 <p> Pulkit Sheoran, Ankita Bera, Sultan Hassan </p>
 <p>
@@ -1827,7 +1882,7 @@ The escape fraction of ionizing photons, f<sub>esc</sub>, is among the least con
 <p> <b> Comments: </b> Version submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.36046v2"> https://arxiv.org/pdf/2610.36046v2 </a> </p>
 
-### 167) [2610.36040](https://arxiv.org/abs/2610.36040v1): The Stellar Populations of Resolved Galaxies
+### 172) [2610.36040](https://arxiv.org/abs/2610.36040v1): The Stellar Populations of Resolved Galaxies
 
 <p> Daniel R. Weisz, Alessandro Savino, Evan D. Skillman </p>
 <p>
@@ -1838,7 +1893,7 @@ The study of galaxies outside the Milky Way using observations of resolved stell
 <p> <b> Comments: </b> Invited Review. Accepted for publication in Physics Reports. 221 pages (115 main text, 46 appendices, 60 references), 36 figures. Movie of Fig. 7 at https://doi.org/10.5281/zenodo.23627360 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.36040v1"> https://arxiv.org/pdf/2610.36040v1 </a> </p>
 
-### 168) [2610.35570](https://arxiv.org/abs/2610.35570v1): SPAM: Survey Overview and JWST/NIRCam Multi-Band Photometry Catalog
+### 173) [2610.35570](https://arxiv.org/abs/2610.35570v1): SPAM: Survey Overview and JWST/NIRCam Multi-Band Photometry Catalog
 
 <p> Rebecca L. Larson, Kelcey Davis, Hollis B. Akins, Steven L. Finkelstein, Katherine Chworowsky, Kartheik G. Iyer, Jonathan R. Trump, Jacqueline Antwi-Danso, Pablo Arrabal Haro, Bren E. Backhaus, Micaela B. Bagley, Guillermo Barro, Laura Bisigello, Madisyn Brooks, Jaclyn B. Champagne, Yingjie Cheng, Nikko J. Cleri, Dan Coe, Luca Costantin, Alexander de la Vega, Mark Dickinson, Callum T. Donnan, Henry C. Ferguson, Eric Gawiser, Ananya Ganapathy, Giovanni Gandolfi, Mauro Giavalisco, Norman A. Grogin, Michaela Hirschmann, Weida Hu, Taylor A. Hutchison, Intae Jung, Jeyhan S. Kartaltepe, Dale D. Kocevski, Gene C. K. Leung, Mario Llerena, Ray A. Lucas, Faezeh Manesh, Elizabeth J. McGrath, Jessica A. Mitlehner, Casey Papovich, Pablo G. Pérez-González, Giulia Rodighiero, Raymond C. Simons, Lu Shen, Rachel S. Somerville, Brittany N. Vanderhoof, L. Y. Aaron Yung, Jorge A. Zavala </p>
 <p>
@@ -1849,7 +1904,7 @@ We present the Star-formation from Photometry through the Addition of Medium-ban
 <p> <b> Comments: </b> 14 pages, 10 figures, 1 table, submitted to ApJ. Data release available at: https://kelceydavis33.github.io/SPAM/ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.35570v1"> https://arxiv.org/pdf/2610.35570v1 </a> </p>
 
-### 169) [2610.34552](https://arxiv.org/abs/2610.34552v1): Multiphase Gas Structure in JWST Little Red Dots
+### 174) [2610.34552](https://arxiv.org/abs/2610.34552v1): Multiphase Gas Structure in JWST Little Red Dots
 
 <p> Seok-Jun Chang, Max Gronke, Jorryt Matthee, Charlotte Mason </p>
 <p>
@@ -1860,7 +1915,7 @@ JWST has uncovered a population of compact high-redshift galaxies, 'little red d
 <p> <b> Comments: </b> 38 pages, 13 figures, 5 tables, Submitted </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.34552v1"> https://arxiv.org/pdf/2610.34552v1 </a> </p>
 
-### 170) [2610.34441](https://arxiv.org/abs/2610.34441v1): Theoretical Pulsation Properties of RR Lyrae and Type II Cepheids in the JWST and Roman photometric systems
+### 175) [2610.34441](https://arxiv.org/abs/2610.34441v1): Theoretical Pulsation Properties of RR Lyrae and Type II Cepheids in the JWST and Roman photometric systems
 
 <p> M. Marconi, R. Molinaro, A. Bhardwaj, I. Musella, V. Ripepi, E. Trentin, G. De Somma, T. Sicignano, M. Deka, M. Gholami, E. Luongo, M. Dall Ora, S. Leccia </p>
 <p>
@@ -1871,7 +1926,7 @@ RR Lyrae (RRL) stars and Type II Cepheids (T2Cs) are key standard candles and tr
 <p> <b> Comments: </b> Accepted for publication on A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.34441v1"> https://arxiv.org/pdf/2610.34441v1 </a> </p>
 
-### 171) [2610.33176](https://arxiv.org/abs/2610.33176v1): Recently launched AGN-driven outflow in a lensed quiescent galaxy at Cosmic Noon
+### 176) [2610.33176](https://arxiv.org/abs/2610.33176v1): Recently launched AGN-driven outflow in a lensed quiescent galaxy at Cosmic Noon
 
 <p> Letizia Bugiani, Andrew B. Newman, Sirio Belli, Cosimo Marconcini, Pietro Bergamini, Sai Gangula, Claudio Grillo, Andrea Bolamperti, Katherine E. Whitaker, Aliza Beverage, Richard S. Ellis, Amir H. Khoram, Allison Matthews, Marco Lombardi </p>
 <p>
@@ -1882,7 +1937,7 @@ We analyze JWST/NIRSpec IFU spectroscopy of MRG-M0150, a gravitationally lensed,
 <p> <b> Comments: </b> 12 pages, 10 figures, 2 appendix, submitted to A & A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.33176v1"> https://arxiv.org/pdf/2610.33176v1 </a> </p>
 
-### 172) [2610.33166](https://arxiv.org/abs/2610.33166v1): How Steep is your Dust? Direct Measurements of Nebular Attenuation Curves at Cosmic Noon with JWST
+### 177) [2610.33166](https://arxiv.org/abs/2610.33166v1): How Steep is your Dust? Direct Measurements of Nebular Attenuation Curves at Cosmic Noon with JWST
 
 <p> Gabriel Maheson, Sirio Belli, Sandro Tacchella, Letizia Bugiani, Joel Leja, Rebecca Davies, Minjung Park, Amir H. Khoram, Matteo Sapori, Caterina Liboni, Benjamin P. Collins </p>
 <p>
@@ -1893,7 +1948,7 @@ Tracing the shape of the nebular attenuation curve, which is crucial for accurat
 <p> <b> Comments: </b> 17 pages, 13 figures (+Appendix 3 pages, 6 figures), submitted to MNRAS, comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.33166v1"> https://arxiv.org/pdf/2610.33166v1 </a> </p>
 
-### 173) [2610.33161](https://arxiv.org/abs/2610.33161v1): SN Ares: A Strongly Lensed Type IIb Supernova at z=1.276 with a Predicted 70-Year Time Delay
+### 178) [2610.33161](https://arxiv.org/abs/2610.33161v1): SN Ares: A Strongly Lensed Type IIb Supernova at z=1.276 with a Predicted 70-Year Time Delay
 
 <p> Conor Larison, Justin D. R. Pierel, Matthew Siebert, Tom Resseguier, Lukas J. Furtak, Masamune Oguri, Gavin S. Farley, Hollis B. Akins, Yoshihisa Asada, Rachel Bezanson, Maruša Bradač, Gabriel Brammer, John Chisholm, Dan Coe, Pratika Dayal, Henry C. Ferguson, Steven L. Finkelstein, Seiji Fujimoto, Tomokazu Kiyota, Anton M. Koekemoer, Vasily Kokorev, Minami Nakane, Masami Ouchi, Richard Pan, Casey Papovich, Johan Richard, Luke Robbins, Fengwu Sun, Kana Takechi, Tommaso Treu, Chris Willott, Hiroto Yanagisawa, Abdurro'uf, Joseph F. V. Allingham, Ricardo O. Amorín, Franz E. Bauer, Larry Bradley, Mateusz Bronikowski, Christopher J. Conselice, David A. Coulter, James M. DerKacy, José M. Diego, Eiichi Egami, Andreas L. Faisst, Ori D. Fox, Brenda L. Frye, Yoshinobu Fudamoto, Mauro González-Otero, Massimo Griggio, Nimish P. Hathi, Tiger Yu-Yang Hsiao, Saurabh W. Jha, Y. Jiménez-Teja, Jeyhan S. Kartaltepe, Gourav Khullar, Zachary G. Lane, Paulo A. A. Lopes, Ray A. Lucas, Georgios E. Magdis, Matteo Messa, Rohan P. Naidu, Rafael Ortiz, Massimo Pascale, Armin Rest, Massimo Ricotti, Melissa Shahbandeh, William Sheu, Koji Shukawa, Rogier A. Windhorst, Anita Zanella, Yossef Zenati, Adi Zitrin </p>
 <p>
@@ -1904,7 +1959,7 @@ We present the discovery of supernova (SN) Ares, a strongly lensed supernova at 
 <p> <b> Comments: </b> 22 pages, 12 figures, 4 tables, submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.33161v1"> https://arxiv.org/pdf/2610.33161v1 </a> </p>
 
-### 174) [2610.33154](https://arxiv.org/abs/2610.33154v1): A Composite Rest-Frame UV Spectrum of Galaxies at 5.7 &lt; z &lt; 6.9: Ionization, Outflows, and Implications for Intergalactic Metal Enrichment
+### 179) [2610.33154](https://arxiv.org/abs/2610.33154v1): A Composite Rest-Frame UV Spectrum of Galaxies at 5.7 &lt; z &lt; 6.9: Ionization, Outflows, and Implications for Intergalactic Metal Enrichment
 
 <p> David DePalma, Robert A. Simcoe, Anna-Christina Eilers, Rongmon Bordoloi, Daichi Kashino, Gauri Kotiwale, Jorryt Matthee </p>
 <p>
@@ -1915,7 +1970,7 @@ We present a stacked JWST/NIRSpec spectrum of 104 galaxies at λ_rest=1200&ndash
 <p> <b> Comments: </b> 23 pages, 9 figures, forthcoming in The Astrophysical Journal </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.33154v1"> https://arxiv.org/pdf/2610.33154v1 </a> </p>
 
-### 175) [2610.32497](https://arxiv.org/abs/2610.32497v1): Star clusters at cosmic dawn I: the emergence of the initial cluster mass function
+### 180) [2610.32497](https://arxiv.org/abs/2610.32497v1): Star clusters at cosmic dawn I: the emergence of the initial cluster mass function
 
 <p> Fred S. Thompson, Julien Devriendt, Adrianne Slyz, Taysun Kimm, Cheonsu Kang </p>
 <p>
@@ -1926,7 +1981,7 @@ JWST observations of lensed galaxies reveal unusually bright star-cluster candid
 <p> <b> Comments: </b> 17 figures, 4 tables. Submitted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.32497v1"> https://arxiv.org/pdf/2610.32497v1 </a> </p>
 
-### 176) [2610.32430](https://arxiv.org/abs/2610.32430v1): Local Analogs of Little Red Dots: Clues to the X-ray Weakness
+### 181) [2610.32430](https://arxiv.org/abs/2610.32430v1): Local Analogs of Little Red Dots: Clues to the X-ray Weakness
 
 <p> Shi-Jiang Chen, Jun-Xian Wang, Zhen-Ya Zheng, Ruqiu Lin, Luis C. Ho, Zhen-Yi Cai, Chang-Hao Chen, Zsofi Igo, Jia-Lai Kang, Ruancun Li, Teng Liu, Wenke Ren, Zhen-Bo Su </p>
 <p>
@@ -1937,7 +1992,7 @@ A major question about JWST's little red dots (LRDs) at z~4-8 is the origin of t
 <p> <b> Comments: </b> Accepted. Our custom EP-FXT data analysis software available at https://github.com/AstroChensj/eFXTDAS. Comments are welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.32430v1"> https://arxiv.org/pdf/2610.32430v1 </a> </p>
 
-### 177) [2610.32307](https://arxiv.org/abs/2610.32307v1): Galaxy Luminosity Functions at z~7-10 from Four Years of JWST Observations
+### 182) [2610.32307](https://arxiv.org/abs/2610.32307v1): Galaxy Luminosity Functions at z~7-10 from Four Years of JWST Observations
 
 <p> Bangzheng Sun, Haojing Yan </p>
 <p>
@@ -1948,7 +2003,7 @@ We present galaxy luminosity functions at z≈ 7.4 and 10 based on a comprehensi
 <p> <b> Comments: </b> Submitted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.32307v1"> https://arxiv.org/pdf/2610.32307v1 </a> </p>
 
-### 178) [2610.31078](https://arxiv.org/abs/2610.31078v1): Self-Supervised Representation Learning for JWST Galaxy Images and Low Resolution Spectra
+### 183) [2610.31078](https://arxiv.org/abs/2610.31078v1): Self-Supervised Representation Learning for JWST Galaxy Images and Low Resolution Spectra
 
 <p> Yang Cheng, Morgan Fouesneau, Ivelina G. Momcheva, Tobias Buck, Shengxiu Sun </p>
 <p>
@@ -1959,7 +2014,7 @@ A self-supervised multimodal model recovers galaxy stellar masses from sparse JW
 <p> <b> Comments: </b> 5 pages, 2 figures. Accepted for the NeurIPS 2026 RPS Workshop. Comments welcome. Detailed descriptions of the data, model training and additional benchmarks are included in the appendix (11 pages, 4 figures) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.31078v1"> https://arxiv.org/pdf/2610.31078v1 </a> </p>
 
-### 179) [2610.30604](https://arxiv.org/abs/2610.30604v2): Multiwavelength Classification of Chandra Sources in Omega Centauri
+### 184) [2610.30604](https://arxiv.org/abs/2610.30604v2): Multiwavelength Classification of Chandra Sources in Omega Centauri
 
 <p> Steven Chen, Oleg Kargaltsev, Jeremy Hare, Hui Yang, Oleg Smirnov, Ian Heywood, Talon Myburgh </p>
 <p>
@@ -1970,7 +2025,7 @@ We present a comprehensive study of X-ray sources in the globular cluster NGC 51
 <p> <b> Comments: </b> Submitted to ApJ. Updated affiliations and acknowledgments, and some figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.30604v2"> https://arxiv.org/pdf/2610.30604v2 </a> </p>
 
-### 180) [2610.30441](https://arxiv.org/abs/2610.30441v1): JWST observations of the planetary nebula NGC 6302 IV: PAH spectral characteristics, formation and evolution
+### 185) [2610.30441](https://arxiv.org/abs/2610.30441v1): JWST observations of the planetary nebula NGC 6302 IV: PAH spectral characteristics, formation and evolution
 
 <p> Nicholas Clark, Els Peeters, Jan Cami, Mikako Matsuura, Alexander G. G. M. Tielens, Patrick J. Kavanagh, Michael J. Barlow, Joel Kastner, Kathleen E. Kraemer, Hektor Monteiro, Raghvendra Sahai, G. C. Sloan, N. C. Sterling, Jeremy R. Walsh, L. B. F. M. Waters, Nicholas J. Wright, Isabel Aleman, Bruce Balick, Jeronimo Bernard-Salas, Charmi Bhatt, Joris Blommaert, Harriet L. Dinerstein, Naomi Hirano, Olivia Jones, Francisca Kemper, Eric Lagadec, Paula Moraga Baez, Maryam Torki, Peter A. M. van Hoof, Kevin Volk, Roger Wesson, Albert Zijlstra </p>
 <p>
@@ -1981,7 +2036,7 @@ Polycyclic aromatic hydrocarbons (PAHs) and carbonaceous dust have been observed
 <p> <b> Comments: </b> 20 pages, 8 figures, 7 tables including 6 in appendices, accepted in MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.30441v1"> https://arxiv.org/pdf/2610.30441v1 </a> </p>
 
-### 181) [2610.29887](https://arxiv.org/abs/2610.29887v2): A Little Red Dot emerging from a nitrogen-rich UV-luminous galaxy with Very Massive Stars
+### 186) [2610.29887](https://arxiv.org/abs/2610.29887v2): A Little Red Dot emerging from a nitrogen-rich UV-luminous galaxy with Very Massive Stars
 
 <p> Alberto Torralba, Jorryt Matthee, Rui Marques-Chaves, Fabrice Martins, Benjamín Navarrete, Gabriele Pezzulli, Edoardo Iani, Rohan P. Naidu, Gabriel Brammer, Claudia Di Cesare, Anne Hutter, Gauri Kotiwale, Ruari Mackenzie, Sara Mascia, Romain Meyer, Daniel Schaerer </p>
 <p>
@@ -1992,7 +2047,7 @@ JWST is revealing abundant populations of high-z galaxies with unforeseen proper
 <p> <b> Comments: </b> 18 pages incl. references, 15 figures. Submitted to A&A. v2: Typo corrections, updated references </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.29887v2"> https://arxiv.org/pdf/2610.29887v2 </a> </p>
 
-### 182) [2610.29405](https://arxiv.org/abs/2610.29405v1): FEAST: Spatially Resolved Star Formation History of the NGC 4485/NGC 4490 System and its Tidal Bridge from JWST/NIRCam Color Magnitude Diagrams
+### 187) [2610.29405](https://arxiv.org/abs/2610.29405v1): FEAST: Spatially Resolved Star Formation History of the NGC 4485/NGC 4490 System and its Tidal Bridge from JWST/NIRCam Color Magnitude Diagrams
 
 <p> Giacomo Bortolini, Matteo Correnti, Angela Adamo, Michele Cignoni, Monica Tosi, Göran Östlin, Arjan Bik, Daniela Calzetti, John M. Cannon, Flavia Dell'Agli, Bruce G. Elmegreen, Helena Faustino Vieira, Kathryn Grasha, Kelsey E. Johnson, Thomas S. -Y. Lai, Drew Lapeer, Sean T. Linden, Matteo Messa, Alex Pedrini, Julia Roman-Duval, Elena Sabbi, Linda J. Smith </p>
 <p>
@@ -2003,7 +2058,7 @@ We present the spatially resolved star formation history (SFH) of the interactin
 <p> <b> Comments: </b> 27 pages, 16 figures, 2 appendices, accepted for publication in in The Astrophysical Journal </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.29405v1"> https://arxiv.org/pdf/2610.29405v1 </a> </p>
 
-### 183) [2610.29285](https://arxiv.org/abs/2610.29285v1): B-fields In STar-forming Region Observations (BISTRO): Dual-Wavelength Constraints on Size-Dependent Grain Alignment in Star-Forming Regions
+### 188) [2610.29285](https://arxiv.org/abs/2610.29285v1): B-fields In STar-forming Region Observations (BISTRO): Dual-Wavelength Constraints on Size-Dependent Grain Alignment in Star-Forming Regions
 
 <p> Ray S. Furuya, David Berry, Pierre Bastien, Tetsuo Hasegawa, Masafumi Matsumura, Thiem Hoang, Lapo Fanciullo, Kazunari Iwasaki, Simon Coudé, Takashi Onaka, Pham Ngoc Diep, Sarah Sadavoy, Hua-bai Li, Koji Kawabata, Doris Arzoumanian, Yasuo Doi, Jia-Wei Wang, Tao-Chung Ching, Janik Karoly, Jihye Hwang, Glenn J. White, A-Ran Lyo, Kohji Tomisaka, Le Ngoc Tram, Frédérick Poidevin, Valentin J. M. Le Gouellec, Hiroko Shinnaga, Masato I. N. Kobayashi, Junhao Liu, Mehrnoosh Tahani, Nguyen Bich Ngoc, Jennifer Hatchell, Archana Soam, Hsi-Wei Yen, Chakali Eswaraiah, Vera Könyves, Jintai Wu, Jeong-Eun Lee, Yusuke Tsukamoto, Ekta Sharma, Tie Liu, Qilao Gu, Hiroyuki Nakanishi, Tsuyoshi Inoue, Fumitaka Nakamura, Rachel Friesen, Jean-François Robitaille, Yoshiaki Misugi, Raiga Kashiwagi, Per Friberg, Sarah Graves, Mark Rawlings, Harriet Parsons, David Eden, Huei-Ru Vivien Chen, Najimudeen Bijas, Motohide Tamura, Tyler L. Bourke, Nagayoshi Ohashi, Woojin Kwon, Jongsoo Kim, Shih-Ping Lai, Keping Qiu, Di Li, Shu-ichiro Inutsuka, Kate Pattle, Derek Ward-Thompson, BISTRO Collaboration </p>
 <p>
@@ -2014,7 +2069,7 @@ We compared 450 and 850 μm POL-2 observations from the James Clerk Maxwell Tele
 <p> <b> Comments: </b> 45 pages, 13 figures, 7 tables. Submitted to PASJ. Paper S1 of a series of three (Papers T, S1, and S2); Paper T is posted at the same time, and Paper S2 will be posted in November 2026. The submitted versions of all three papers are available at https://github.com/450um1G/PASJ2026 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.29285v1"> https://arxiv.org/pdf/2610.29285v1 </a> </p>
 
-### 184) [2610.29273](https://arxiv.org/abs/2610.29273v1): B-fields In STar-forming Region Observations (BISTRO): Technical Foundations for Quantitative 450/850 μm JCMT SCUBA-2/POL-2 Polarimetry
+### 189) [2610.29273](https://arxiv.org/abs/2610.29273v1): B-fields In STar-forming Region Observations (BISTRO): Technical Foundations for Quantitative 450/850 μm JCMT SCUBA-2/POL-2 Polarimetry
 
 <p> Ray S. Furuya, David Berry, Pierre Bastien, Tetsuo Hasegawa, Masafumi Matsumura, Koji Kawabata, Kazunari Iwasaki, Per Friberg, Simon Coudé, Lapo Fanciullo, Thiem Hoang, Yasuo Doi, Hua-bai Li, Jia-Wei Wang, Tao-Chung Ching, Hiroko Shinnaga, Hiroyuki Nakanishi, Sarah Graves, A-Ran Lyo, Junhao Liu, Janik Karoly, Jihye Hwang, Glenn J. White, Doris Arzoumanian, Sarah Sadavoy, Kohji Tomisaka, Pham Ngoc Diep, Mehrnoosh Tahani, Nguyen Bich Ngoc, Archana Soam, Hsi-Wei Yen, Chakali Eswaraiah, Vera Könyves, Jeong-Eun Lee, Valentin J. M. Le Gouellec, Ekta Sharma, Le Ngoc Tram, Frédérick Poidevin, Tie Liu, Mark Rawlings, Najimudeen Bijas, Fumitaka Nakamura, Rachel Friesen, Jean-François Robitaille, Yoshiaki Misugi, Raiga Kashiwagi, Takashi Onaka, Motohide Tamura, Harriet Parsons, Tyler L. Bourke, David Eden, Huei-Ru Vivien Chen, Nagayoshi Ohashi, Jongsoo Kim, Shih-Ping Lai, Keping Qiu, Di Li, Woojin Kwon, Shu-ichiro Inutsuka, Kate Pattle, Derek Ward-Thompson, BISTRO Collaboration </p>
 <p>
@@ -2025,7 +2080,7 @@ We present five technical validations of SCUBA-2/POL-2 polarimetry on the James 
 <p> <b> Comments: </b> 75 pages, 33 figures, 10 tables. Submitted to PASJ. Paper T of a series of three (Papers T, S1, and S2); Paper S1 is posted at the same time, and Paper S2 will be posted in November 2026. The submitted versions of all three papers are available at https://github.com/450um1G/PASJ2026 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.29273v1"> https://arxiv.org/pdf/2610.29273v1 </a> </p>
 
-### 185) [2610.28890](https://arxiv.org/abs/2610.28890v1): Not so Fast: Revised Calibration of SIDM Core Collapse
+### 190) [2610.28890](https://arxiv.org/abs/2610.28890v1): Not so Fast: Revised Calibration of SIDM Core Collapse
 
 <p> Frank C. van den Bosch, Yarone M. Tokayer </p>
 <p>
@@ -2036,7 +2091,7 @@ Self-interacting dark matter (SIDM) haloes undergo gravothermal evolution whose 
 <p> <b> Comments: </b> 25 pages, 16 figures, accepted for publication in MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.28890v1"> https://arxiv.org/pdf/2610.28890v1 </a> </p>
 
-### 186) [2610.28743](https://arxiv.org/abs/2610.28743v1): Unveiling the correlation between the UV 2175 Å dust attenuation bump, PAH emission, and gas-phase metallicity at cosmic noon
+### 191) [2610.28743](https://arxiv.org/abs/2610.28743v1): Unveiling the correlation between the UV 2175 Å dust attenuation bump, PAH emission, and gas-phase metallicity at cosmic noon
 
 <p> L. Arriscado, I. Shivaei, L. A. Boogaard, A. Mizener, D. Calzetti, P. G. Pérez-González, F. Rodríguez Montero, G. H. Rieke, Y. Zhu, A. Battisti, A. J. Bunker, E. Curtis-Lake, T. Díaz-Santos, Z. Ji, P. Rinaldi, B. Rodríguez del Pino, S. Tacchella, A. Varo-O'Ferrall, C. C. Williams, J. Witstok </p>
 <p>
@@ -2047,7 +2102,7 @@ The UV 2175 Å attenuation bump is one of the most prominent yet poorly understo
 <p> <b> Comments: </b> Accepted for publication in A&A; 23 pages, 18 figures, 9 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.28743v1"> https://arxiv.org/pdf/2610.28743v1 </a> </p>
 
-### 187) [2610.28738](https://arxiv.org/abs/2610.28738v2): A combined HST and JWST analysis of the stellar population in Draco II
+### 192) [2610.28738](https://arxiv.org/abs/2610.28738v2): A combined HST and JWST analysis of the stellar population in Draco II
 
 <p> Axelle C. Raffin, Giacomo Cordoni, Helmut Jerjen, Gary S. Da Costa, Maria V. Legnardi, Anna F. Marino, Antonino P. Milone, Fabrizio Muratore </p>
 <p>
@@ -2058,7 +2113,7 @@ Draco II (Dra II) is one of the faintest and most metal-poor Milky Way satellite
 <p> <b> Comments: </b> Published in MNRAS. 15 pages, 18 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.28738v2"> https://arxiv.org/pdf/2610.28738v2 </a> </p>
 
-### 188) [2610.28735](https://arxiv.org/abs/2610.28735v1): Discovery of a Broad-Line Active Galactic Nucleus at z = 9.98
+### 193) [2610.28735](https://arxiv.org/abs/2610.28735v1): Discovery of a Broad-Line Active Galactic Nucleus at z = 9.98
 
 <p> Xingyao Cai, Akio K. Inoue, Masafusa Onoue, Suzuka Arai, Yoshinobu Fudamoto, Rohan P. Naidu, Pascal A. Oesch, Jenny E. Greene, Ivo Labbe, Jorryt Matthee, Anna de Graaff, Yuma Sugahara, Ken Mawatari, Pratika Dayal, Xi Kang </p>
 <p>
@@ -2069,7 +2124,7 @@ The James Webb Space Telescope (JWST) has uncovered a previously unexplored popu
 <p> <b> Comments: </b> 14 pages, 5 figures, 1 table, submitted to ApJL, all comments are welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.28735v1"> https://arxiv.org/pdf/2610.28735v1 </a> </p>
 
-### 189) [2610.28717](https://arxiv.org/abs/2610.28717v1): Chemical abundance patterns at z=1-7: Carbon, Nitrogen, Neon, Sulphur, and Argon abundances from JWST spectroscopy
+### 194) [2610.28717](https://arxiv.org/abs/2610.28717v1): Chemical abundance patterns at z=1-7: Carbon, Nitrogen, Neon, Sulphur, and Argon abundances from JWST spectroscopy
 
 <p> E. Cataldi, F. Belfiore, M. Curti, B. Moreschini, A. Marconi, F. Mannucci, G. Cresci, A. Feltre, M. Ginolfi, A. Amiri, M. Arnaboldi, S. Bhattacharya, E. Bertola, C. Bracci, M. Ceci, A. Chakraborty, Q. D'Amato, C. Kobayashi, C. Marconcini, R. Maiolino, L. Querci, M. Scialpi, L. Ulivi, G. Venturi, M. V. Zanchettin </p>
 <p>
@@ -2080,7 +2135,7 @@ The relative abundances of chemical elements in the interstellar medium (ISM) tr
 <p> <b> Comments: </b> 19 pages, 9 figures; submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.28717v1"> https://arxiv.org/pdf/2610.28717v1 </a> </p>
 
-### 190) [2610.28515](https://arxiv.org/abs/2610.28515v1): The clumpy fraction of galaxies at z=1-9 with JADES: evidence for a mass-dependent transition in clump origin
+### 195) [2610.28515](https://arxiv.org/abs/2610.28515v1): The clumpy fraction of galaxies at z=1-9 with JADES: evidence for a mass-dependent transition in clump origin
 
 <p> Dávid Puskás, Sandro Tacchella, Phoebe Chapman, Floor van Donkelaar, Andrew J. Bunker, Courtney Carreira, A. Lola Danhaive, Francesco D'Eugenio, Qiao Duan, Patricia Iglesias-Navarro, Amanda Stoffers, Hannah Übler, Yongda Zhu, Mirko Curti, Emma Curtis-Lake, Kevin Hainline, Eiichi Egami, Daniel J. Eisenstein, Zhiyuan Ji, Benjamin D. Johnson, Roberto Maiolino, Marcia Rieke, Brant Robertson, Christina C. Williams </p>
 <p>
@@ -2091,7 +2146,7 @@ We measure the fraction of clumpy galaxies (f_clumpy) over the redshift range z=
 <p> <b> Comments: </b> 34 pages, 22 figures, 4 tables. Submitted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.28515v1"> https://arxiv.org/pdf/2610.28515v1 </a> </p>
 
-### 191) [2610.27949](https://arxiv.org/abs/2610.27949v1): Constraining Solid HNCO and Its Environment in Open JWST Data with Laboratory Spectra
+### 196) [2610.27949](https://arxiv.org/abs/2610.27949v1): Constraining Solid HNCO and Its Environment in Open JWST Data with Laboratory Spectra
 
 <p> Ruslan Nakibov, Varvara Karteyeva, Katerina Borshcheva, Igor Petrashkevich, Mikhail Medvedev, Anton Vasyunin </p>
 <p>
@@ -2102,7 +2157,7 @@ The presence of HNCO in the gaseous phase is well known for the interstellar med
 <p> <b> Comments: </b> 18 pages, 7 figures, 5 tables, accepted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.27949v1"> https://arxiv.org/pdf/2610.27949v1 </a> </p>
 
-### 192) [2610.27282](https://arxiv.org/abs/2610.27282v1): The Future of Gamma-Ray Bursts as Probes of the Epoch of Reionization in the Era of JWST and the Extremely Large Telescope
+### 197) [2610.27282](https://arxiv.org/abs/2610.27282v1): The Future of Gamma-Ray Bursts as Probes of the Epoch of Reionization in the Era of JWST and the Extremely Large Telescope
 
 <p> H. M. Fausey, A. J. van der Horst, N. R. Tanvir, K. Wiersema </p>
 <p>
@@ -2112,61 +2167,6 @@ The Epoch of Reionization (EoR) is a key era of cosmological history that remain
 <p> <b> Updated: </b> 2026-10-19T20:57:27Z </p>
 <p> <b> Comments: </b> 15 pages, 15 figure, submitted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.27282v1"> https://arxiv.org/pdf/2610.27282v1 </a> </p>
-
-### 193) [2610.27101](https://arxiv.org/abs/2610.27101v1): Leviathan: a very massive, extended sub-millimetre galaxy spectroscopically confirmed at z = 4.05
-
-<p> William M. Baker, Francesco Valentino, Jens Hjorth, Gabriel Brammer, Ugnė Dudzevičiūtė, Kei Ito, Antonio Pensabene, Pengpei Zhu </p>
-<p>
-We present Leviathan, a sub-millimetre galaxy (SMG) spectroscopically confirmed at z=4.051 with JWST/NIRSpec. Modelling 31 bands of photometry from the rest-frame ultraviolet to the millimetre, we find a stellar mass of log(M<sub>&sext;</sub>/M<sub>&odot;</sub>)=11.34^+0.15_-0.22, making Leviathan one of the most massive spectroscopically confirmed galaxies at z&gt;4, yet consistent with ΛCDM for a star-formation efficiency of approximately 20%. Although SMGs are often thought to be building the dense cores of compact quiescent galaxies, Leviathan is extended, with a rest-frame 0.9 μm half-light radius of 4.3 kpc. Spatially resolved SED fitting gives a half-mass radius of 3.1±0.4 kpc, consistent with its size in rest-frame 1.5 μm imaging. This is three times larger than quiescent galaxies of the same mass, but consistent with the size-mass relation of star-forming galaxies at 4&lt;z&lt;5 extrapolated to M<sub>&sext;</sub>=10^11.3M<sub>&odot;</sub>. Leviathan forms stars on the main sequence (approximately 400 M<sub>&odot;</sub> yr^-1) with dust spread across its disc. Both its stellar mass and dust are more extended than those of z≈3 SMGs. Alongside GN20.2b, which has a similar mass and star-formation rate but is three times smaller, these show that massive dusty galaxies at z≈4 can have very different stellar structures, and that not all have their stellar mass concentrated in a compact core.
-</p>
-<p> <b> Published: </b> 2026-10-19T18:01:06Z </p>
-<p> <b> Updated: </b> 2026-10-19T18:01:06Z </p>
-<p> <b> Comments: </b> 4 pages, 3 figures, submitted as a A&A letter </p>
-<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.27101v1"> https://arxiv.org/pdf/2610.27101v1 </a> </p>
-
-### 194) [2610.26788](https://arxiv.org/abs/2610.26788v1): Low-mass and High-sSFR Hα Emitters at z ~ 2 in the ZFOURGE-COSMOS Field
-
-<p> Jeung Yun, Kentaro Motohara, Kosuke Kushibiki, Nuo Chen, Masahiro Konishi, Hidenori Takahashi, Tomoya Yukino, Shuhei Koyama, Akiyoshi Tsujita, Ichi Tanaka, Hirofumi Okita, Tsuyoshi Terai </p>
-<p>
-We present a near-infrared spectroscopic follow-up study of seven Hα emitter candidates at z~2 in the ZFOURGE-COSMOS field, selected via the K_s-band flux excess method. Spectra obtained with Subaru/SWIMS confirm strong Hα emission line at z=2.06-2.49 for all the targets. Three galaxies are low-mass systems (log(M<sub>&sext;</sub>/M<sub>&odot;</sub>) &lt; 9) with high specific SFRs, while four are high-mass systems (log(M<sub>&sext;</sub>/M<sub>&odot;</sub>) &gt; 10) on the star-forming main sequence. The low-mass galaxies show consistent Hα flux measurements between the K_s-band flux excess method and the spectroscopy, whereas the high-mass galaxies show higher Hα flux inferred from the K_s-band flux excess than the spectroscopic measurement which may be attributed to their extended star formation distributions. The low-mass galaxies exhibit extreme [O III] &lambda;5007 emission with high rest-frame equivalent widths (EW_rest) ranging from 480 to 1064 \mathringA. They are characterized by high [O III]/Hβ ratios (&gt;4) and weak [O II] and [N II] emission lines, indicating high ionization parameters and low metallicity. The line ratios are comparable to those of star-forming galaxies at z ≳ 6 and their local analogs. JWST/NIRCam imaging reveals a clear mass-dependent color gradient: the low-mass galaxies present positive F115W-F277W radial gradients with blue cores, while the high-mass galaxies exhibit negative gradients with red cores. These results suggest distinct assembly pathways for low- and high-mass galaxies during the cosmic noon epoch.
-</p>
-<p> <b> Published: </b> 2026-10-19T17:38:13Z </p>
-<p> <b> Updated: </b> 2026-10-19T17:38:13Z </p>
-<p> <b> Comments: </b> 18 pages, 7 figures, 4 tables. Submitted to The Astrophysical Journal </p>
-<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.26788v1"> https://arxiv.org/pdf/2610.26788v1 </a> </p>
-
-### 195) [2610.25984](https://arxiv.org/abs/2610.25984v1): Gravitational Instability of Cold Axion Dark Matter Beyond Minimal Coupling
-
-<p> Bryan Cordero-Patino, Álvaro Duenas-Vidal, Jorge Segovia </p>
-<p>
-Following recent observations of unexpectedly massive galaxies at high redshift by the James Webb Space Telescope, the revision of Dark Matter (DM) models &ndash;specifically regarding how DM couples to gravity&ndash; has become a central topic in Cosmology. In this paper, we develop an axion model for Cold Dark Matter (CDM) with a non-minimal coupling to gravity. From this framework, we evaluate the gravitational instability in the hydrodynamic limit. Our results demonstrate how gravitational instabilities depend on the non-minimal coupling parameter, providing a novel tool for aligning with the high-redshift observations from the James Webb Space Telescope.
-</p>
-<p> <b> Published: </b> 2026-10-19T08:09:45Z </p>
-<p> <b> Updated: </b> 2026-10-19T08:09:45Z </p>
-<p> <b> Comments: </b> 10 pages, 4 figures </p>
-<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.25984v1"> https://arxiv.org/pdf/2610.25984v1 </a> </p>
-
-### 196) [2610.25446](https://arxiv.org/abs/2610.25446v1): Connecting galaxy structure, quenching, and halo environments during cosmic noon
-
-<p> Ziwen Zhang, Cheng Jia, Huiyuan Wang, Enci Wang, Yangyao Chen, Houjun Mo, Xiong Luo, Cheqiu Lyu, Jie Song </p>
-<p>
-The connection between galaxy structure, star formation activity, and large-scale environments provides important insights into the evolution of massive galaxies. However, the relative importance of different galaxy properties in predicting quenching and the environmental dependence of structurally distinct galaxy populations remain poorly constrained at cosmic noon (1≤ z&lt;3). In this work, we investigate massive galaxies with log M_*/M<sub>&odot;</sub>&gt;10.5 at 1≤ z&lt;3 using deep JWST/NIRCam imaging from the COSMOS-Web survey, combining measurements of central stellar mass surface density (Σ_1), star formation activity, and galaxy clustering. We find that Σ_1 is the most informative predictor of quenching among the considered properties, including stellar mass, effective radius, formation redshift, and local overdensity. The quenched fraction shows a strong dependence on Σ_1, increasing rapidly above a characteristic Σ_1. We further show that compact quenched galaxies exhibit a tendency toward stronger clustering than compact and extended star-forming galaxies, while compact and extended star-forming galaxies show similar clustering properties. These results highlight the importance of Σ_1 in tracing quenching and reveal that structural diversity among star-forming galaxies is not strongly reflected in their large-scale environments, providing new constraints on the interplay between galaxy structure, quenching, and halo environments during cosmic noon.
-</p>
-<p> <b> Published: </b> 2026-10-18T18:07:43Z </p>
-<p> <b> Updated: </b> 2026-10-18T18:07:43Z </p>
-<p> <b> Comments: </b> 21 pages, 12 figures, 4 tables </p>
-<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.25446v1"> https://arxiv.org/pdf/2610.25446v1 </a> </p>
-
-### 197) [2610.26969](https://arxiv.org/abs/2610.26969v1): Inferring the shapes of low-mass galaxies at z&gt;6 from FIREbox^HR. Where are the disks?
-
-<p> Haojie Geng, Robert Feldmann, Jorge Moreno, Xuejian Shen, James Bullock </p>
-<p>
-Context. The three-dimensional shapes of galaxies provide clues to their formation and evolution. Inferring intrinsic shapes from projected sizes and axis ratios requires assumptions about the population distribution of shape parameters. Aims. We test commonly adopted assumptions in Bayesian shape inference for high-redshift galaxies. Methods. We analyze FIREboxHR galaxies with log(M<sub>&sext;</sub>/M<sub>&odot;</sub>)=6.5-9.5 at z~6-15. We measure intrinsic shapes from stellar particles using the minimum covariance determinant (MCD) estimator. We also create mock JWST/NIRCam images, measure half-light radii and axis ratios, and infer intrinsic distributions from the joint distribution of projected axis ratio q and size log a. Results. Low-mass galaxies are predominantly prolate, with a substantial spheroidal component. Intrinsic ellipticity E and triaxiality T are well described by Johnson SB distributions, while intrinsic size A is approximately log-normal. We therefore model (logit(E),logit(T),log A) with a multivariate normal distribution and allow general correlations. This model recovers the particle-measured shape distributions more faithfully than a multivariate normal model in (E,T,log A). Triaxiality-related parameters remain difficult to constrain from projected data without large samples or informative priors. Conclusions. Bayesian forward modeling can recover intrinsic shape distributions when its population model adequately describes the underlying galaxies. An unsuitable distribution can bias inferences about morphological evolution at high redshift.
-</p>
-<p> <b> Published: </b> 2026-10-18T17:07:01Z </p>
-<p> <b> Updated: </b> 2026-10-18T17:07:01Z </p>
-<p> <b> Comments: </b> 22 pages, 13 figures </p>
-<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.26969v1"> https://arxiv.org/pdf/2610.26969v1 </a> </p>
 
 ### 198) [2610.24078](https://arxiv.org/abs/2610.24078v4): Beyond the Disc&ndash;Spheroid Dichotomy at 0.6 &lt; z &lt; 8.0: Evidence for a Morphological Indeterminacy Regime from JWST
 
@@ -2212,7 +2212,18 @@ Lyman-α emitters (LAEs) are frequently proposed as analogs of the low-mass, met
 <p> <b> Comments: </b> 18 pages, 8 figures, accepted </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.21232v2"> https://arxiv.org/pdf/2610.21232v2 </a> </p>
 
-### 202) [2610.19244](https://arxiv.org/abs/2610.19244v2): Tracing Accretion and Inner-Disk Gas Evolution in the Orion Nebula via Br-alpha and CO
+### 202) [2610.19926](https://arxiv.org/abs/2610.19926v2): Sleeping or Dead? Probing the Quenching Mechanism of JWST Dormant Galaxies at z &gt; 3 with ALMA
+
+<p> Mengyuan Xiao, Songnan Qi, Pascal A. Oesch, Longji Bing, Miroslava Dessauges-Zavadsky, Andreas L. Faisst, Mahsa Sanati, Rashmi Gottumukkala, Gabriel Brammer, David Elbaz, Robert Feldmann, Yoshinobu Fudamoto, Lucas C. Kimmig, Benjamin Magnelli, Rui Marques-Chaves, Anurag Amol Sawarkar, Sune Toft, Francesco Valentino, Christina C. Williams </p>
+<p>
+JWST has revealed a population of "dormant'' galaxies at z&gt;3 with strong Balmer breaks and weak emission lines, whose star formation appears to have declined only recently. Whether these galaxies are undergoing a lasting transition toward quiescence or merely experiencing a temporary suppression of star formation remains unclear. We investigate their molecular gas content using archival ALMA observations of [CII]158um and CO rotational transitions. Starting from all publicly available JWST/NIRSpec prism observations and using joint spectrophotometric fitting, we construct a parent sample at z&gt;3 and log(Mstar/M<sub>&odot;</sub>)&gt;9.5 in the ALMA-accessible COSMOS, UDS, and GOODS-South fields. Our final sample comprises 6 dormant galaxies and 15 quiescent galaxies with ALMA constraints on their molecular gas content (mostly 3 sigma upper limits). We find that dormant galaxies exhibit systematically lower star formation rates averaged over the past 10Myr (SFR10Myr) than over the past 100Myr (SFR100Myr), supporting a recent rapid decline in their star formation. For the ~70% of the sample, including four of the six dormant galaxies, the molecular gas fraction lie ~0.3-2dex below those expected for main-sequence galaxies. The low gas fractions relative to the main sequence indicate that the well-constrained dormant galaxies have already reached a gas-poor state shortly after quenching and favor a scenario in which the rapid shutdown of star formation is associated with depletion or removal of the molecular gas reservoir, rather than primarily with suppressed star formation efficiency while retaining a substantial molecular gas reservoir. Our results suggest that, if no substantial gas replenishment occurs in the future, these dormant galaxies are more consistent with becoming "dead'' than with being temporarily "sleeping''.
+</p>
+<p> <b> Published: </b> 2026-10-14T10:15:11Z </p>
+<p> <b> Updated: </b> 2026-12-04T13:05:03Z </p>
+<p> <b> Comments: </b> 20 pages, 13 figures, 3 tables (including Appendix). Revised following referee comments and resubmitted to A&A </p>
+<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.19926v2"> https://arxiv.org/pdf/2610.19926v2 </a> </p>
+
+### 203) [2610.19244](https://arxiv.org/abs/2610.19244v2): Tracing Accretion and Inner-Disk Gas Evolution in the Orion Nebula via Br-alpha and CO
 
 <p> Konstantin V. Getman, Maria Claudia Ramirez-Tannus, Jenny Frediani, Kevin L. Luhman, Eric D. Feigelson, Bayron Portilla-Revelo, Christian Rab, Valentin Brunn, Jan Forbrich, Thomas J. Haworth, Rens Waters, Arjan Bik, Charles J. Law, Andrew J. Winter, Vladimir S. Airapetian, Abygail R. Waggoner, Michael A. Kuhn, L. Ilsedore Cleeves, Sergio A. Dzib, Marco Padovani </p>
 <p>
@@ -2222,17 +2233,6 @@ We present a systematic spectroscopic study of hydrogen Brackett-alpha (Br-alpha
 <p> <b> Updated: </b> 2026-11-16T14:43:01Z </p>
 <p> <b> Comments: </b> 23 pages, 8 figures, and 2 tables. Accepted for publication in The Astrophysical Journal on November 16, 2026 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.19244v2"> https://arxiv.org/pdf/2610.19244v2 </a> </p>
-
-### 203) [2610.19182](https://arxiv.org/abs/2610.19182v2): Galactic Outflows and Star-Formation Quenching: A JWST Perspective
-
-<p> Rebecca L. Davies, Sirio Belli </p>
-<p>
-Outflows driven by active galactic nuclei (AGN) are widely considered a key mechanism for regulating and quenching star formation in massive galaxies. However, direct observational evidence linking outflows to quenching has remained elusive for decades. This article reviews recent findings for massive galaxies at cosmic noon (z~ 2), based on sensitive James Webb Space Telescope (JWST) observations tracing both star formation histories (through Balmer absorption lines) and neutral outflows (through blueshifted NaID absorption). Neutral outflows are found in ~ 25 - 50% of massive (log(M_*/M<sub>&odot;</sub>)&gt; 10) galaxies, independent of star formation rate. Outflows from star-forming galaxies are consistent with being powered by star-formation and/or AGN activity, whereas outflows from quiescent systems are generally attributed to current or previous AGN activity. There is growing evidence that recent rapid quenching of star-formation is associated with powerful AGN-driven outflows with mass loading factors η≳ 1 - 10. The neutral gas dominates the outflow mass budget but in most cases its velocity is below the halo escape velocity, indicating that this gas may form part of a galactic fountain. Detections of neutral gas inflows and residual cold gas reservoirs in quiescent galaxies suggest that other feedback mechanisms such as AGN heating are required to keep galaxies quenched over long timescales. We highlight the potential of multiphase outflow measurements to constrain feedback models, describe the main systematic uncertainties in mass outflow rate measurements, and discuss how the z~ 2 results inform our understanding of the formation of the earliest massive quiescent galaxies.
-</p>
-<p> <b> Published: </b> 2026-10-13T20:47:43Z </p>
-<p> <b> Updated: </b> 2026-10-18T22:22:13Z </p>
-<p> <b> Comments: </b> To be published as an invited review in the Astrophysics & Space Science 2025 Astronomy Prize Awardees Collection </p>
-<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.19182v2"> https://arxiv.org/pdf/2610.19182v2 </a> </p>
 
 ### 204) [2610.17575](https://arxiv.org/abs/2610.17575v2): Mergers may not be the main channel for galaxy stellar mass growth at redshift z≳5: Predictions from cosmological hierarchical models and simulations
 
@@ -2674,7 +2674,18 @@ The JADES Transient Survey (JTS) identified 83 supernova (SN) candidates in the 
 <p> <b> Comments: </b> 43 pages, 14 figures, 5 tables. Accepted by ApJ. Companion paper C. Vassallo et al. also accepted by ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.12018v2"> https://arxiv.org/pdf/2607.12018v2 </a> </p>
 
-### 244) [2607.08820](https://arxiv.org/abs/2607.08820v2): What becomes of JWST/NIRCam-selected high-redshift massive galaxies?
+### 244) [2607.08846](https://arxiv.org/abs/2607.08846v2): Mitigating the overcooling problem with sink-based bursty star formation in a high-z dwarf galaxy
+
+<p> Cheonsu Kang, Taysun Kimm, Daniel Han, Maxime Rey, Fred S. Thompson, Martin P. Rey, Harley Katz </p>
+<p>
+Star formation is a fundamental driver of galaxy evolution, yet many galaxy formation models still fail to regulate it realistically, allowing gas to collapse too efficiently and overproduce stars. To investigate a possible solution to this overcooling problem, we perform cosmological zoom-in radiation-hydrodynamics simulations of a dark matter halo reaching 10^10 M<sub>&odot;</sub> at z=6, adopting two distinct star formation models: a Schmidt-type model, in which star formation criteria and efficiency per free-fall time are tied to local gravo-thermo-turbulent conditions, and a sink-based model, in which star formation is governed by local gas inflows. The sink-based model naturally produces bursty star formation through rapid accretion onto young sink particles embedded in strongly convergent gas flows. The resulting intense radiation ionizes and disperses star-forming clumps through photoionization heating before the first supernova explodes. Consequently, supernovae occur in lower-density environments, imparting greater terminal momentum and driving stronger galactic outflows. In contrast, star formation within individual gas clumps is less efficient in the Schmidt-type model, because individual star formation events locally modify cell conditions, temporarily suppressing subsequent star formation and lowering the degree of burstiness. Relative to the Schmidt-type model, the sink-based model yields a total stellar mass lower by a factor of ~3 and a Lyman continuum escape fraction higher by a factor of ~10 by z=6. The bursty model drives stronger metal-enriched outflows and suppresses excess central star formation, exhibiting better agreement with JWST observations in gas-phase metallicity and galaxy size. Our results suggest that bursty star formation is a key mechanism for enhancing feedback and alleviating the overcooling problem in galaxy formation simulations.
+</p>
+<p> <b> Published: </b> 2026-07-09T18:11:36Z </p>
+<p> <b> Updated: </b> 2026-12-04T06:54:31Z </p>
+<p> <b> Comments: </b> 24 pages, 24 figures, published in A&A </p>
+<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.08846v2"> https://arxiv.org/pdf/2607.08846v2 </a> </p>
+
+### 245) [2607.08820](https://arxiv.org/abs/2607.08820v2): What becomes of JWST/NIRCam-selected high-redshift massive galaxies?
 
 <p> Devontae C. Baxter, Alison L. Coil, Ethan O Nadler, Xuejian Shen, Mark Vogelsberger </p>
 <p>
@@ -2685,7 +2696,7 @@ Early JWST/NIRCam surveys revealed a puzzling population of high-redshift massiv
 <p> <b> Comments: </b> Manuscript contains 18 pages and 9 figures. Published in ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.08820v2"> https://arxiv.org/pdf/2607.08820v2 </a> </p>
 
-### 245) [2607.08264](https://arxiv.org/abs/2607.08264v2): Subaru meets JWST: A Direct Measurement of Ly\boldsymbolα Escape Fraction at \boldsymbolz≃6.2 with Dual Narrow-Band Imaging
+### 246) [2607.08264](https://arxiv.org/abs/2607.08264v2): Subaru meets JWST: A Direct Measurement of Ly\boldsymbolα Escape Fraction at \boldsymbolz≃6.2 with Dual Narrow-Band Imaging
 
 <p> Shunta Shimizu, Nobunari Kashikawa, Ryo Emori, Junya Arita, Kohei Inayoshi, Akio K. Inoue, Kei Ito, Satoshi Kikuta, Kentaro Koretomo, Mariko Kubo, Yongming Liang, Rieko Momose, Kentaro Nagamine, Masafusa Onoue, Rhythm Shimakawa, Yoshihiro Takeda, Hisakazu Uchiyama, Takehiro Yoshioka </p>
 <p>
@@ -2696,7 +2707,7 @@ We present a direct measurement of the Lyα escape fraction, f^Lyα<sub>esc</sub
 <p> <b> Comments: </b> 19 pages, 14 figures, submitted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.08264v2"> https://arxiv.org/pdf/2607.08264v2 </a> </p>
 
-### 246) [2607.00921](https://arxiv.org/abs/2607.00921v2): Spatially resolved optical and mid-infrared spectroscopy of SDSS1335+0728: implications for the origin of the Ansky event
+### 247) [2607.00921](https://arxiv.org/abs/2607.00921v2): Spatially resolved optical and mid-infrared spectroscopy of SDSS1335+0728: implications for the origin of the Ansky event
 
 <p> P. Sánchez-Sáez, M. Masterson, L. Hernández-García, R. Arcodia, P. Arévalo, F. Ávila-Vera, F. E. Bauer, J. Chakraborty, J. Cuadra, P. Lira, T. Wevers, R. J. Assef, A. Bayo, S. Bernal, R. Cartier, Y. Diaz, M. Giustini, H. Guo, D. Ilić, E. Kara, A. B. Kovačević, M. L. Martínez-Aldama, A. Merloni, G. Miniutti, C. Ricci, M. Sniegowska, G. Calistro Rivera, M. J. Graham </p>
 <p>
@@ -2707,7 +2718,7 @@ The galaxy SDSS1335+0728 brightened abruptly in December 2019 (the itAnsky event
 <p> <b> Comments: </b> Accepted for publication in A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.00921v2"> https://arxiv.org/pdf/2607.00921v2 </a> </p>
 
-### 247) [2607.00167](https://arxiv.org/abs/2607.00167v3): How can we finally see the first light? Status and perspective in the search for Population III stars
+### 248) [2607.00167](https://arxiv.org/abs/2607.00167v3): How can we finally see the first light? Status and perspective in the search for Population III stars
 
 <p> Alessandra Venditti, Daniel Schaerer, Erik Zackrisson, Yoshihisa Asada, Harley Katz, Stefania Salvadori, Eros Vanzella, Julian B. Muñoz, Anatole Storck, Andrew J. Bunker, Alessandro Trinca, Dirk Scholte, Fabio Pacucci, Pablo G. Pérez-González, Seiji Fujimoto, Corinne Charbonnel, Roberto Maiolino, Andrea Ferrara, Mauro Giavalisco, Raffaella Schneider, Josephine Baggen, Hakim Atek, Volker Bromm, Karina Caputi, Laure Ciesla, Pratika Dayal, Chiaki Kobayashi, Marco Castellano, Paola Santini </p>
 <p>
@@ -2718,7 +2729,7 @@ Finding the first (Population III or Pop III) stars is one of the fundamental qu
 <p> <b> Comments: </b> Corrected Ventura+24 and Hegde+25 curves in Figure 8 and revised time-to-redshift conversions, consistent with the simulation adopted cosmology, for Xu+16 and Skinner+20; added link to an online interactive version of the figure with downloadable data. Correction of selected observational quantities in Tables 1 and 3, with clarified measurement conventions in the table footnotes </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.00167v3"> https://arxiv.org/pdf/2607.00167v3 </a> </p>
 
-### 248) [2607.00084](https://arxiv.org/abs/2607.00084v2): Little Red Dots at z~2 in EIGER reveal a gentle decline with respect to their peak number density at z~5
+### 249) [2607.00084](https://arxiv.org/abs/2607.00084v2): Little Red Dots at z~2 in EIGER reveal a gentle decline with respect to their peak number density at z~5
 
 <p> Shrriya Kapoor, Jorryt Matthee, Alberto Torralba, Ivan G. Kramarenko, Rongmon Bordoloi, Jenny E. Greene, Edoardo Iani, Daichi Kashino, Zhaoran Liu, Ruari Mackenzie, Sara Mascia, Rohan P. Naidu, Rob Simcoe </p>
 <p>
@@ -2729,7 +2740,7 @@ We report the discovery of a sample of little red dots (LRDs) at z ≈ 2 identif
 <p> <b> Comments: </b> Main text 14 pages, 11 figures. Accepted for publication in A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.00084v2"> https://arxiv.org/pdf/2607.00084v2 </a> </p>
 
-### 249) [2606.31189](https://arxiv.org/abs/2606.31189v2): Probing IMF Variations in High-Redshift Early-Type Galaxies with SHARP
+### 250) [2606.31189](https://arxiv.org/abs/2606.31189v2): Probing IMF Variations in High-Redshift Early-Type Galaxies with SHARP
 
 <p> F. La Barbera, G. De Lucia, F. Ditrani, F. Fontanot, P. Franzetti, A. Gallazzi, A. Gargiulo, M. Longhetti, P. Saracco, C. Tortora, A. Vazdekis, S. Zibetti </p>
 <p>
@@ -2740,7 +2751,7 @@ The stellar initial mass function (IMF), which describes the distribution of ste
 <p> <b> Comments: </b> Accepted for publication in New Astronomy as a contribution to the SHARP Science Book </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.31189v2"> https://arxiv.org/pdf/2606.31189v2 </a> </p>
 
-### 250) [2606.30802](https://arxiv.org/abs/2606.30802v2): A Census of the 200 Most Massive Galaxies Spectroscopically Observed with JWST at zspec ~3-15
+### 251) [2606.30802](https://arxiv.org/abs/2606.30802v2): A Census of the 200 Most Massive Galaxies Spectroscopically Observed with JWST at zspec ~3-15
 
 <p> Mengyuan Xiao, Pascal A. Oesch, Longji Bing, Rashmi Gottumukkala, Rui Marques-Chaves, Gabriel Brammer, Miroslava Dessauges-Zavadsky, David Elbaz, Songnan Qi, Anurag Amol Sawarkar, Manuel Aravena, Matthieu Béthermin, Rachel Bezanson, Rychard Bouwens, Caitlin Casey, Pieter van Dokkum, Andreas L. Faisst, Yoshinobu Fudamoto, Anna de Graaff, Olivier Ilbert, Garth Illingworth, Guilaine Lagache, Benjamin Magnelli, Jorryt Matthee, Yurina Nakazato, Daniel Schaerer, Sune Toft, Katherine E. Whitaker, Christina C. Williams </p>
 <p>
@@ -2751,7 +2762,7 @@ Massive galaxies provide strong tests of galaxy formation models, yet a comprehe
 <p> <b> Comments: </b> 23 pages (16 main text, 7 appendix), 16 figures, 9 tables. Resubmitted to A&A after revision. The massive galaxies catalog is available at https://doi.org/10.5281/zenodo.23888775 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.30802v2"> https://arxiv.org/pdf/2606.30802v2 </a> </p>
 
-### 251) [2606.30763](https://arxiv.org/abs/2606.30763v2): A SHARP Look at Quenching and Bulge-Disk Growth in Massive Galaxies at Cosmic Noon
+### 252) [2606.30763](https://arxiv.org/abs/2606.30763v2): A SHARP Look at Quenching and Bulge-Disk Growth in Massive Galaxies at Cosmic Noon
 
 <p> Chiara Mancini, Adriana Gargiulo, Alvio Renzini, Emanuele Daddi, Stefano Zibetti, Fabio R. Ditrani, Anna R. Gallazzi, Susanna Bisogni, Paolo Franzetti, Giustina Vietri, Louis Gabarra, Fabrizio Gentile, Marcella Longhetti, Marco Scodeggio </p>
 <p>
@@ -2762,7 +2773,7 @@ The physical mechanisms that quench star formation in massive galaxies remain po
 <p> <b> Comments: </b> 13 pages, 1 figure, published in New Astronomy as part of Special Issue "SHARP Science Book" </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.30763v2"> https://arxiv.org/pdf/2606.30763v2 </a> </p>
 
-### 252) [2606.30710](https://arxiv.org/abs/2606.30710v2): Morpho-kinematic of galaxies at cosmic noon
+### 253) [2606.30710](https://arxiv.org/abs/2606.30710v2): Morpho-kinematic of galaxies at cosmic noon
 
 <p> F. Rigamonti, F. R. Ditrani </p>
 <p>
@@ -2773,7 +2784,7 @@ Recent studies of local galaxies highlight the need for high-resolution photomet
 <p> <b> Comments: </b> 6 pages, 2 figures, accepted for publication on New Astronomy </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.30710v2"> https://arxiv.org/pdf/2606.30710v2 </a> </p>
 
-### 253) [2606.28590](https://arxiv.org/abs/2606.28590v2): Interaction-induced star formation boosts stellar mass assembly in z~5 galaxies
+### 254) [2606.28590](https://arxiv.org/abs/2606.28590v2): Interaction-induced star formation boosts stellar mass assembly in z~5 galaxies
 
 <p> Kiyoaki C. Omori, Marcin Sawicki, Rosa M. Mérida, Guillaume Desprez, Roberto Abraham, Maruša Bradač, Nicholas S. Martis, Adam Muzzin, Gaël Noirot, Ghassan T. Sarrouh, Christopher J. Willott, Danilo Marchesini, Katherine Myers </p>
 <p>
@@ -2784,7 +2795,7 @@ Galaxy interactions are a key ingredient in galaxy evolution; not only are they 
 <p> <b> Comments: </b> 14 pages, 4 figures, accepted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.28590v2"> https://arxiv.org/pdf/2606.28590v2 </a> </p>
 
-### 254) [2606.28296](https://arxiv.org/abs/2606.28296v3): Memoirs of the curvaton: non-perturbative non-Gaussianity and supermassive primordial black holes
+### 255) [2606.28296](https://arxiv.org/abs/2606.28296v3): Memoirs of the curvaton: non-perturbative non-Gaussianity and supermassive primordial black holes
 
 <p> S. Allegrini, A. J. Iovino, G. Perna, H. Veermäe </p>
 <p>
@@ -2795,7 +2806,7 @@ The curvaton provides a simple mechanism for generating strongly non-Gaussian cu
 <p> <b> Comments: </b> 39 pages + Appendix, 12 figures. Matches the version published in JCAP </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.28296v3"> https://arxiv.org/pdf/2606.28296v3 </a> </p>
 
-### 255) [2606.27853](https://arxiv.org/abs/2606.27853v2): MSA-3D: Rotation Curves and Dark Matter Fractions at z~0.5-1.7 with JWST/NIRSpec
+### 256) [2606.27853](https://arxiv.org/abs/2606.27853v2): MSA-3D: Rotation Curves and Dark Matter Fractions at z~0.5-1.7 with JWST/NIRSpec
 
 <p> Juan M. Espejo Salcedo, Danail Obreschkow, Karl Glazebrook, Tucker Jones, Ivana Barišić, Natascha M. Förster Schreiber, Takafumi Tsukui, Xin Wang, Mengting Ju, Qianqiao Zhou, Amit Nestor-Schachar, Ryan L. Sanders, Stavros Pastras, Namrata Roy, Alaina Henry, Kyle Westfall, Themiya Nanayakkara, Matthew Malkan, Fahmi M. Al Farisy, Isaac Kanowski </p>
 <p>
@@ -2806,7 +2817,7 @@ We present rotation curves and inner mass distributions for 30 star-forming gala
 <p> <b> Comments: </b> 25 pages + 7 appendix + 30 supplementary material, 22 figures, submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.27853v2"> https://arxiv.org/pdf/2606.27853v2 </a> </p>
 
-### 256) [2606.27182](https://arxiv.org/abs/2606.27182v2): Forward-modelling the Tolman and distance-duality tests with IllustrisTNG
+### 257) [2606.27182](https://arxiv.org/abs/2606.27182v2): Forward-modelling the Tolman and distance-duality tests with IllustrisTNG
 
 <p> Harry Desmond, Tariq Yasin, Richard Stiskalek, Sebastian von Hausegger </p>
 <p>
@@ -2817,7 +2828,7 @@ The Tolman surface-brightness test and the angular-size distance-duality test ar
 <p> <b> Comments: </b> 12 pages, 6 figures; minor revision, matches MNRAS published version </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.27182v2"> https://arxiv.org/pdf/2606.27182v2 </a> </p>
 
-### 257) [2606.23808](https://arxiv.org/abs/2606.23808v2): First measurement of narrow-line flux ratios for a lensed quasar with JWST/NIRSpec IFS
+### 258) [2606.23808](https://arxiv.org/abs/2606.23808v2): First measurement of narrow-line flux ratios for a lensed quasar with JWST/NIRSpec IFS
 
 <p> Hadrien Paugnat, Tommaso Treu, Anna M. Nierenberg, Anowar J. Shajib, Shawn Knabel, Daniel Gilman </p>
 <p>
@@ -2828,7 +2839,7 @@ Strong gravitational lensing is a powerful probe of dark matter (DM) structure o
 <p> <b> Comments: </b> 20 pages, 10 figures, published in Physical Review D </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.23808v2"> https://arxiv.org/pdf/2606.23808v2 </a> </p>
 
-### 258) [2606.20804](https://arxiv.org/abs/2606.20804v2): LEGGOS II: A Strong Lens Model and Source-Plane Projection of the Clumpy Star-Forming Galaxy SGASJ111020.0+645950.8 at z=2.48
+### 259) [2606.20804](https://arxiv.org/abs/2606.20804v2): LEGGOS II: A Strong Lens Model and Source-Plane Projection of the Clumpy Star-Forming Galaxy SGASJ111020.0+645950.8 at z=2.48
 
 <p> Pedram Abedi, Keren Sharon, Taylor A. Hutchison, Matthew B. Bayliss, Michael Florian, Gourav Khullar, Michael D. Gladders, Dylan Berry, Catherine Cerny, Håkon Dahle, Aleena Ebey, Juliana S. M. Karp, Keunho Kim, James W. Kulp, Guillaume Mahler, Jane R. Rigby, T. Emil Rivera-Thorsen, Amritaansh Srivastava, Brian Welch, Alex Ross, Julissa Sarmiento </p>
 <p>
@@ -2839,7 +2850,7 @@ Strong gravitational lensing by galaxy clusters combined with the resolution of 
 <p> <b> Comments: </b> 25 pages, 5 figures. Submitted to ApJ on May 5, currently under review </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.20804v2"> https://arxiv.org/pdf/2606.20804v2 </a> </p>
 
-### 259) [2606.17571](https://arxiv.org/abs/2606.17571v3): The Incidence of Large Ionized Bubbles at Redshift 13
+### 260) [2606.17571](https://arxiv.org/abs/2606.17571v3): The Incidence of Large Ionized Bubbles at Redshift 13
 
 <p> Peter Ziwei Hu, Massimo Stiavelli, Colin Norman </p>
 <p>
@@ -2850,7 +2861,7 @@ Ionized bubbles around the first galaxies connect early galaxy growth, ionizing 
 <p> <b> Comments: </b> 21 pages, 10 figures, accepted for publication in ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.17571v3"> https://arxiv.org/pdf/2606.17571v3 </a> </p>
 
-### 260) [2606.16853](https://arxiv.org/abs/2606.16853v2): Optically Invisible Galaxies at Cosmic Noon and beyond with JWST/UNCOVER
+### 261) [2606.16853](https://arxiv.org/abs/2606.16853v2): Optically Invisible Galaxies at Cosmic Noon and beyond with JWST/UNCOVER
 
 <p> Pralay Biswas, Rashi Jain, Yogesh Wadadekar </p>
 <p>
@@ -2861,7 +2872,7 @@ The traditional selection bias in high-redshift galaxy surveys toward rest-frame
 <p> <b> Comments: </b> 22 pages, 12 figures, 8 tables. Accepted for publication in ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.16853v2"> https://arxiv.org/pdf/2606.16853v2 </a> </p>
 
-### 261) [2606.04081](https://arxiv.org/abs/2606.04081v2): The role of major mergers in triggering super-Eddington accretion
+### 262) [2606.04081](https://arxiv.org/abs/2606.04081v2): The role of major mergers in triggering super-Eddington accretion
 
 <p> Riccardo Caleno, Tommaso Zana, Raffaella Schneider, Alessandro Lupi, Pedro R. Capelo, Lucio Mayer, Alessandro Trinca, Rosa Valiante, Marta Volonteri </p>
 <p>
@@ -2871,17 +2882,6 @@ JWST observations have opened a new era in the exploration of the high-redshift 
 <p> <b> Updated: </b> 2026-10-21T12:50:40Z </p>
 <p> <b> Comments: </b> 12+2 pages, 8 figures; accepted for publication in Astronomy & Astrophysics (A&A) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.04081v2"> https://arxiv.org/pdf/2606.04081v2 </a> </p>
-
-### 262) [2606.00205](https://arxiv.org/abs/2606.00205v2): Ultraviolet diversity of Little Red Dots as a probe for direct-collapse black hole ages
-
-<p> Elia Cenci, Melanie Habouzit, Dale D. Kocevski </p>
-<p>
-Little Red Dots (LRDs) uncovered by the James Webb Space Telescope have been proposed as candidate galaxies hosting embedded accreting direct-collapse black holes (DCBHs), yet the relative ultraviolet (UV) emission of their host galaxy remains highly uncertain and diverse across the population. Using a large-scale cosmological hydrodynamical simulation from the scmeli&odot;ra suite, we investigate the contribution of PopIII stars and accreting DCBHs in LRD candidates at z&gt;8.5, in the rest-frame 0.2-0.6~μm band. We find that the UV emission from the host galaxy evolves rapidly over the first ~ 30~Myr following DCBH formation, reflecting the build-up of stellar mass and metal enrichment. This evolution consists of a rapid transition from initially BH-dominated systems, with negligible stellar mass, low metallicity, and high accretion rates, to progressively more developed hosts in which rapid star formation enhances the UV output and metallicity increases. After ~ 30~Myr, the stellar continuum typically overwhelms the accreting DCBH contribution, producing bluer colours and more extended stellar distributions. As a result, UV-bright LRDs are predicted to host older DCBHs, have higher gas-phase metallicities, lower BH-to-stellar mass ratios, and lower Eddington ratios. The short-lived nature of the LRD phase places strong constraints on their emergence over cosmic time. Overall, our results suggest that DCBH ages can be constrained from the host galaxy contribution to the UV-optical spectrum of LRDs, relative to that of the accreting DCBH, and support the picture in which a DCBH evolutionary sequence is systematically encoded in emission line properties, gas-phase metallicities, and accretion states.
-</p>
-<p> <b> Published: </b> 2026-05-29T18:00:00Z </p>
-<p> <b> Updated: </b> 2026-10-19T13:40:52Z </p>
-<p> <b> Comments: </b> 13 pages, 4 figures. Published in the Open Journal of Astrophysics (OJAp) </p>
-<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.00205v2"> https://arxiv.org/pdf/2606.00205v2 </a> </p>
 
 ### 263) [2605.27370](https://arxiv.org/abs/2605.27370v2): First Light and Reionization Epoch Simulations (FLARES) XXII: UV-dust spatial offsets at the Epoch of Reionisation
 
