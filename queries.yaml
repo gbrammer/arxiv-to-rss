@@ -1,6 +1,10 @@
 feed:
-  max_results: 300
+  max_results: 500
   query: '(abs:JWST OR abs:James Webb) AND (cat:astro-ph.GA OR cat:astro-ph.CO)'
+
+roman:
+  max_results: 200
+  query: '(abs:Roman) AND (cat:astro-ph.GA OR cat:astro-ph.CO)'
 
 author:
   max_results: 200
