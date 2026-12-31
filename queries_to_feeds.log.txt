@@ -1415,3 +1415,11 @@ Query: feeds/roman.xml %28abs:Roman%29+AND+%28cat:astro-ph.GA+OR+cat:astro-ph.CO
        Found 200 items (max=645).
 Query: feeds/author.xml %28abs:JWST+OR+abs:James+Webb%29+AND+%28cat:astro-ph.GA+OR+cat:astro-ph.CO%29+AND+%28au:Brammer%29
        Found 200 items (max=298).
+
+######## Thu Dec 31 12:53:24 2026 ########
+Query: feeds/feed.xml %28abs:JWST+OR+abs:James+Webb%29+AND+%28cat:astro-ph.GA+OR+cat:astro-ph.CO%29
+       Found 500 items (max=5426).
+Query: feeds/roman.xml %28abs:Roman%29+AND+%28cat:astro-ph.GA+OR+cat:astro-ph.CO%29
+       Found 200 items (max=647).
+Query: feeds/author.xml %28abs:JWST+OR+abs:James+Webb%29+AND+%28cat:astro-ph.GA+OR+cat:astro-ph.CO%29+AND+%28au:Brammer%29
+       Found 200 items (max=298).

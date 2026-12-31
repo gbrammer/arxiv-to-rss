@@ -1,5 +1,5 @@
 ## author : "(abs:JWST OR abs:James Webb) AND (cat:astro-ph.GA OR cat:astro-ph.CO) AND (au:Brammer)" N=200
-### Updated Wed Dec 30 17:44:36 2026
+### Updated Thu Dec 31 12:53:34 2026
 
 ### 1) [2612.37734](https://arxiv.org/abs/2612.37734v1): An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An M_UV=-22.5 Galaxy Candidate at z≈ 10
 
