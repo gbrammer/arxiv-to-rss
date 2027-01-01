@@ -1,7 +1,40 @@
 ## roman : "(abs:Roman) AND (cat:astro-ph.GA OR cat:astro-ph.CO)" N=200
-### Updated Thu Dec 31 12:53:32 2026
+### Updated Fri Jan  1 13:26:07 2027
 
-### 1) [2612.48105](https://arxiv.org/abs/2612.48105v1): Identification of Ultra Diffuse Galaxies in A3128 with the Nancy Grace Roman Space Telescope
+### 1) [2612.51144](https://arxiv.org/abs/2612.51144v1): A Search for Little Red Dots at Cosmic Noon in the JWST-NEXUS Field with Roman Commissioning Data
+
+<p> Zhiwei Pan, Yue Shen, Ming-Yang Zhuang, Qiaoya Wu, Jason Reeves, Feige Wang, Yilun Ma, Alex Kiely </p>
+<p>
+We present a systematic search for Little Red Dots (LRDs) at 1&lt;z&lt;4 using Roman commissioning data in the JWST-NEXUS field around the North Ecliptic Pole, combined with public data from JWST, Euclid and Subaru. We select 18 strong LRD candidates in this redshift range, over an area of 452 arcmin<sup>2</sup> with full imaging coverage from all facilities. To improve selection completeness, we combine three complementary approaches for (rest) optically red and compact sources using color-color diagrams, continuum slope diagrams, and spectral energy distribution (SED) fitting. Our results show that SED fitting is particularly effective because it captures both the V-shaped UV-optical continuum and the near-infrared turnover characteristic of high-redshift LRDs. We emphasize the necessity of deep photometry beyond 2 microns to constrain the pseudo-blackbody optical emission of LRDs and the deficit of hot dust emission that most crucially distinguish LRDs from dust-reddened active galactic nuclei. Using spectroscopic coverage from Roman prism and grism, JWST NIRCam WFSS and NIRSpec PRISM, and Euclid NISP grism, we confirm redshifts for 14 of the 18 candidates. Four LRD candidates show evidence of broad Hα emission, while the remaining candidates are either too faint or lack Hα coverage for broad-line identification. At cosmic noon (1&lt;z&lt;3), the depth of the JWST NIRCam imaging allows us to trace the rest-frame optical luminosity function down to M_5500=-19 mag. For sources brighter than this limit, we measure preliminary completeness-corrected comoving number densities of 1.13^+2.60_-0.94×10^-6 cMpc^-3 at 1≤ z&lt;2 and 11.28^+6.37_-4.46×10^-6 cMpc^-3 at 2≤ z&lt;3. We discuss the limitations of photometric LRD selection with Roman data and compare with recent results of similar LRD searches using Roman.
+</p>
+<p> <b> Published: </b> 2026-12-31T18:50:24Z </p>
+<p> <b> Updated: </b> 2026-12-31T18:50:24Z </p>
+<p> <b> Comments: </b> 24 pages, 13 figures. Comments are welcome! </p>
+<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.51144v1"> https://arxiv.org/pdf/2612.51144v1 </a> </p>
+
+### 2) [2612.50144](https://arxiv.org/abs/2612.50144v1): A Proper Motion Study in the Carina Star-Forming Region from James Webb Space Telescope and Nancy Grace Roman Space Telescope Observations
+
+<p> Eduardo L. Martín, Ramarao Tata </p>
+<p>
+During commissioning in 2026 October, the Nancy Grace Roman Space Telescope imaged two fields in the Carina star-formation complex that had been observed by the James Webb Space Telescope with NIRCam in 2022 and 2024. They include the Cosmic Cliffs, on the rim of the HII region of the cluster NGC 3324, and the protocluster G286.21+0.17 (G286). Tied to Gaia DR4, the cross matching of these observations yields proper motions for 10,459 objects, with median uncertainties of 0.6 \masyr over 4.4 yr in the Cosmic Cliffs and 1.1&ndash;1.3 \masyr over 2.5 yr in G286, where the two-epoch motions are offset by 0.7 \masyr per coordinate. We report that out of 84 published young star candidates 60&percnt; form a component whose mean proper motion is within 0.12 \masyr of NGC 3324; faint stars undetected by Gaia contain a co-moving component of 40&ndash;80 stars, depending on the field model. We do not find a population streaming outward at the 11 \kms of the surrounding H \sc i shell. From motions and colors we present 48 candidate members in the Cosmic Cliffs, 17 of them undetected by Gaia and selected mainly by color, and 45 candidates in the G286 protocluster. If confirmed by spectroscopy, some of the candidates could be the first substellar objects identified in this region.
+</p>
+<p> <b> Published: </b> 2026-12-31T09:44:07Z </p>
+<p> <b> Updated: </b> 2026-12-31T09:44:07Z </p>
+<p> <b> Comments: </b> 23 pages, 8 figures, submitted to The Astronomical Journal </p>
+<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.50144v1"> https://arxiv.org/pdf/2612.50144v1 </a> </p>
+
+### 3) [2612.49843](https://arxiv.org/abs/2612.49843v1): Oxygen Excitation in Emission-line Galaxies at 1.14 &lt; z &lt; 2.73 with Roman Prism and Grism Spectroscopy
+
+<p> Intae Jung, Yiseul Jeon, Taewan Kim, Jubee Sohn </p>
+<p>
+We study oxygen excitation in ~ 5,600 emission-line galaxies at 1.14 &lt; z &lt; 2.73 in the J269+65 commissioning field of the Nancy Grace Roman Space Telescope. Using the P127 prism and G150 grism spectra together, we measure O_32 = [O III]/[O II] for ~ 1,500 galaxies with [O II] detected at &gt;3σ. While the grism alone covers both oxygen doublets at z ≳ 1.71, nearly three-quarters of the full sample require the prism for complete [O II] coverage. Among galaxies with measured Balmer decrements, dust-corrected O_32 increases toward lower stellar mass and larger rest-frame Hβ equivalent width. Galaxies with high observed O_32 show both stronger [O III] and weaker [O II] relative to Hβ. We compare observed O_32 with [S II]/Hα in 384 galaxies at 1.14 &lt; z &lt; 1.81, of which ~ 87&percnt; require the prism for full [O II] coverage. In the Hα-normalized composites, [S II]/Hα decreases from 0.153^+0.006_-0.006 for the 326 galaxies with O_32≤ 5 to 0.059^+0.012_-0.011 for the 58 galaxies with O_32 &gt; 5. The weakness of [O II] at high O_32 thus extends to [S II]. These results illustrate the potential of Roman for statistical studies of the ionized interstellar medium in galaxies at cosmic noon.
+</p>
+<p> <b> Published: </b> 2026-12-31T05:50:17Z </p>
+<p> <b> Updated: </b> 2026-12-31T05:50:17Z </p>
+<p> <b> Comments: </b> 17 pages, 9 figures, 1 table </p>
+<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.49843v1"> https://arxiv.org/pdf/2612.49843v1 </a> </p>
+
+### 4) [2612.48105](https://arxiv.org/abs/2612.48105v1): Identification of Ultra Diffuse Galaxies in A3128 with the Nancy Grace Roman Space Telescope
 
 <p> Jubee Sohn, Sungsoon Lim, Myung Gyoon Lee, Taehyun Kim, Jong-In Park, Taewan Kim, Intae Jung, Yiseul Jeon </p>
 <p>
@@ -12,7 +45,7 @@ We present the first census of ultra-diffuse galaxies (UDGs) in the field of the
 <p> <b> Comments: </b> 28 pages (including appendix), 9 figures, submitted to AAS Journal </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.48105v1"> https://arxiv.org/pdf/2612.48105v1 </a> </p>
 
-### 2) [2612.48100](https://arxiv.org/abs/2612.48100v1): Decomposition of COWLS strong gravitational lenses into lens, source, and field light with a U-Net
+### 5) [2612.48100](https://arxiv.org/abs/2612.48100v1): Decomposition of COWLS strong gravitational lenses into lens, source, and field light with a U-Net
 
 <p> Fatemeh Abedini, Ghassem Gozaliasl, Xiaosheng Huang, Maarit Korpi-Lagg, Alexis Finoguenov, Akram Hasani Zonoozi, Hollis B. Akins, Mohammed Benhayoun, Caitlin M. Casey, Nicole E. Drakos, Andreas L. Faisst, Carter Flayhart, Maximilien Franco, Hosein Haghi, Santosh Harish, Hossein Hatamnia, Olivier Ilbert, Atousa Kalantari, Jeyhan S. Kartaltepe, Ali Ahmad Khostovan, Gavin Leroy, Daizhong Liu, Guillaume Mahler, Henry Joy McCracken, Jed McKinney, Nicolas McMahon, Sahel Mesforoosh, Louise Paquereau, Jason D. Rhodes, Brant E. Robertson, Ali Rostami-Shirazi, Rasha M. Samir, Stefan Schuldt, Diana Scognamiglio, Marko Shuntov, Bryce Wedig, Dale M. Weigt, Zeyu Yang </p>
 <p>
@@ -23,7 +56,7 @@ Deep multi-band James Webb Space Telescope (JWST) imaging of the COSMOS field re
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.48100v1"> https://arxiv.org/pdf/2612.48100v1 </a> </p>
 
-### 3) [2612.44035](https://arxiv.org/abs/2612.44035v2): Probing the cold ISM in the Milky Way, M31 and Magellanic Clouds with Roman: identification of quasars behind their disks
+### 6) [2612.44035](https://arxiv.org/abs/2612.44035v2): Probing the cold ISM in the Milky Way, M31 and Magellanic Clouds with Roman: identification of quasars behind their disks
 
 <p> Valentin D. Ivanov </p>
 <p>
@@ -34,7 +67,7 @@ The cold ISM in the Milky Way and in nearby galaxies is difficult to detect and 
 <p> <b> Comments: </b> Write up of a contributed talk, presented at SS22 Getting ready for Science with the Nancy Grace Roman Space Telescope at The European Astronomical Society Annual General Meeting, 29 June - 3 July 2025, Lausanne, Switzerland. 7 pages, 4 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.44035v2"> https://arxiv.org/pdf/2612.44035v2 </a> </p>
 
-### 4) [2612.43918](https://arxiv.org/abs/2612.43918v1): A Roman view of a diffuse dwarf galaxy in the Fornax A field: Brokkr (FDSLSB74), an almost-dark galaxy candidate
+### 7) [2612.43918](https://arxiv.org/abs/2612.43918v1): A Roman view of a diffuse dwarf galaxy in the Fornax A field: Brokkr (FDSLSB74), an almost-dark galaxy candidate
 
 <p> Hareesh Thuruthipilly, Krzysztof Lisiecki, Rodrigo Carvajal, Fernando Buitrago </p>
 <p>
@@ -45,7 +78,7 @@ Deep imaging of the nearby Universe has revealed extremely diffuse galaxies with
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.43918v1"> https://arxiv.org/pdf/2612.43918v1 </a> </p>
 
-### 5) [2612.43052](https://arxiv.org/abs/2612.43052v1): Ephsta: A pipeline for resolving blended stars in the era of Euclid and Roman follow-up microlensing observations
+### 8) [2612.43052](https://arxiv.org/abs/2612.43052v1): Ephsta: A pipeline for resolving blended stars in the era of Euclid and Roman follow-up microlensing observations
 
 <p> Efstathia Natalia Rektsini </p>
 <p>
@@ -56,7 +89,7 @@ Follow-up imaging exists for a few dozen microlensing events with Keck and hundr
 <p> <b> Comments: </b> 13 pages + 3 pages of Appendix, 10 figures. Submitted in A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.43052v1"> https://arxiv.org/pdf/2612.43052v1 </a> </p>
 
-### 6) [2612.42416](https://arxiv.org/abs/2612.42416v1): Microlensing signatures of ghost-star formation
+### 9) [2612.42416](https://arxiv.org/abs/2612.42416v1): Microlensing signatures of ghost-star formation
 
 <p> Arturo Núñez-Castiñeyra, Justo Ospino, Luis Núñez </p>
 <p>
@@ -67,7 +100,7 @@ The idea that a given amount of matter could be configured so that its total gra
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.42416v1"> https://arxiv.org/pdf/2612.42416v1 </a> </p>
 
-### 7) [2612.42067](https://arxiv.org/abs/2612.42067v1): Roman Breaker Monitor. Candidates of Lyman and Balmer break galaxies labeled by community and a classifier in the commissioning data of the Nancy Grace Roman Space Telescope
+### 10) [2612.42067](https://arxiv.org/abs/2612.42067v1): Roman Breaker Monitor. Candidates of Lyman and Balmer break galaxies labeled by community and a classifier in the commissioning data of the Nancy Grace Roman Space Telescope
 
 <p> Rhythm Shimakawa, Jialai Wang, Ryo Albert Sutanto, Naoki Matsumoto, Kosuke Takahashi, Riku A. Sato, Kun-Bao Yang, Yongming Liang, Masafusa Onoue, Gareth C. Jones, Takahiro Morishita, Kohei Ichikawa, Akio K. Inoue </p>
 <p>
@@ -78,7 +111,7 @@ We introduce a public catalog of Lyman and Balmer break galaxy candidates and ar
 <p> <b> Comments: </b> 19 pages, 6 sigures, 8 tables, submitted to AAS journal. Welcome feedback on the website (https://romanbreakers.org/) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.42067v1"> https://arxiv.org/pdf/2612.42067v1 </a> </p>
 
-### 8) [2612.41957](https://arxiv.org/abs/2612.41957v1): Atlas of confirmed Planetary Nebula from the Nancy Grace Roman Space Telescope Public Data
+### 11) [2612.41957](https://arxiv.org/abs/2612.41957v1): Atlas of confirmed Planetary Nebula from the Nancy Grace Roman Space Telescope Public Data
 
 <p> Andreas Ritter, Quentin A. Parker, Zhengjie Tian, Albert. A. Zijlstra, SeyedAbdolreza Sadjadi, Partha Sarathi Pal, Haoyang Yuan </p>
 <p>
@@ -89,7 +122,7 @@ Planetary nebulae (PNe) in the inner Galactic Bulge provide indispensable constr
 <p> <b> Comments: </b> 21 pages, 6 figures, 4 tables, submitted. Comments welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.41957v1"> https://arxiv.org/pdf/2612.41957v1 </a> </p>
 
-### 9) [2612.40381](https://arxiv.org/abs/2612.40381v1): A 2% Mass Measurement of Microlensing Planet OGLE-2017-BLG-1434Lb From Keck Imaging
+### 12) [2612.40381](https://arxiv.org/abs/2612.40381v1): A 2% Mass Measurement of Microlensing Planet OGLE-2017-BLG-1434Lb From Keck Imaging
 
 <p> Yoon-Hyun Ryu, Zhixing Li, Zexuan Wu, Andrew Gould, Weicheng Zang, Sun-Ju Chung, Subo Dong, Cheongho Han, Chung-Uk Lee, Shude Mao, Qiyue Qian, Yossi Shvartzvald, Sean Terry, Hongjing Yang </p>
 <p>
@@ -100,7 +133,7 @@ We resolve the lens and source of the planetary microlensing event OGLE-2017-BLG
 <p> <b> Comments: </b> 26 pages, 2 Tables, 4 figures, submitted to AAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.40381v1"> https://arxiv.org/pdf/2612.40381v1 </a> </p>
 
-### 10) [2612.40201](https://arxiv.org/abs/2612.40201v1): Near-IR spectroscopy for DESI quasars from Roman first-look grism data
+### 13) [2612.40201](https://arxiv.org/abs/2612.40201v1): Near-IR spectroscopy for DESI quasars from Roman first-look grism data
 
 <p> Qiaoya Wu, Yue Shen, Ming-Yang Zhuang, Zhiwei Pan, Jason Reeves </p>
 <p>
@@ -111,7 +144,7 @@ We present 1.0-1.9 μm slitless grism spectra of 715 DESI DR1 quasars observed d
 <p> <b> Comments: </b> 18 pages, 11 figures, 4 tables; comments and feedback are welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.40201v1"> https://arxiv.org/pdf/2612.40201v1 </a> </p>
 
-### 11) [2612.39760](https://arxiv.org/abs/2612.39760v1): JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys
+### 14) [2612.39760](https://arxiv.org/abs/2612.39760v1): JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys
 
 <p> Miriam Golubchik, Ron Peled, Adi Zitrin, Rogier A. Windhorst, Rafael Ortiz, Anton M. Koekemoer, Jose M. Diego, Tom J. Broadhurst, Lukas J. Furtak, Joseph F. V. Allingham, Gibson B. Bowling, Christopher J. Conselice, Norman A. Grogin, Richard Pan, Massimo Ricotti </p>
 <p>
@@ -122,7 +155,7 @@ JWST provides unprecedented weak lensing (WL) capability for studying galaxy clu
 <p> <b> Comments: </b> 25 pages, 16 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.39760v1"> https://arxiv.org/pdf/2612.39760v1 </a> </p>
 
-### 12) [2612.38508](https://arxiv.org/abs/2612.38508v1): A SPHEREx Spectral Background Atlas of the Roman Galactic Plane Survey Footprint
+### 15) [2612.38508](https://arxiv.org/abs/2612.38508v1): A SPHEREx Spectral Background Atlas of the Roman Galactic Plane Survey Footprint
 
 <p> Wanggi Lim, Jae Hwan Kang, Keunho Kim </p>
 <p>
@@ -133,7 +166,7 @@ We present a 100-channel atlas of the local infrared background from 0.75 to 5 �
 <p> <b> Comments: </b> 13 pages, 4 figures, 3 tables. Submitted to ApJS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.38508v1"> https://arxiv.org/pdf/2612.38508v1 </a> </p>
 
-### 13) [2612.38155](https://arxiv.org/abs/2612.38155v1): Pulsational Stability of Red Supergiants: Metallicity Dependence, New Stability Thresholds, and Implications for Supernova Progenitors
+### 16) [2612.38155](https://arxiv.org/abs/2612.38155v1): Pulsational Stability of Red Supergiants: Metallicity Dependence, New Stability Thresholds, and Implications for Supernova Progenitors
 
 <p> Shota Wajima, Keiichi Maeda </p>
 <p>
@@ -144,7 +177,7 @@ Red supergiants (RSGs) with a large luminosity-mass ratio (L/M) may experience a
 <p> <b> Comments: </b> 13 pages, 5 figures, submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.38155v1"> https://arxiv.org/pdf/2612.38155v1 </a> </p>
 
-### 14) [2612.37915](https://arxiv.org/abs/2612.37915v1): RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy
+### 17) [2612.37915](https://arxiv.org/abs/2612.37915v1): RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy
 
 <p> Zheng Ma, Yongda Zhu, Eiichi Egami, Xiaohui Fan, Junyu Zhang, Jiani Ding, Minghao Yue, Andrew J. Bunker, Katherine Panebianco, Yang Sun, Christopher N. A. Willmer, Arshia Akhtarkavan, George D. Becker, Jaclyn B. Champagne, Tim Eifler, Fabian Hervas-Peters, Yu-Hsiu Huang, Zhiyuan Ji, Xiangyu Jin, Elisabeth Krause, Laura C. Keating, Yongming Liang, Xiaojing Lin, Yichen Liu, Jianwei Lyu, Emily Macbeth, Sangeeta Malhotra, Maria Pudoka, Dávid Puskás, James E. Rhoads, Pierluigi Rinaldi, Fengwu Sun, Wei Leong Tee, Feige Wang, Jiachuan Xu, Jinyi Yang </p>
 <p>
@@ -155,7 +188,7 @@ We report the discovery of a previously unrecognized dense concentration of emis
 <p> <b> Comments: </b> 20 pages, 8 figures, 3 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.37915v1"> https://arxiv.org/pdf/2612.37915v1 </a> </p>
 
-### 15) [2612.37734](https://arxiv.org/abs/2612.37734v1): An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An M_UV=-22.5 Galaxy Candidate at z≈ 10
+### 18) [2612.37734](https://arxiv.org/abs/2612.37734v1): An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An M_UV=-22.5 Galaxy Candidate at z≈ 10
 
 <p> Thomas Harvey, Anna de Graaff, Rohan P. Naidu, Pascal Oesch, Gabriel Brammer, Eduardo Bañados, Silvia Belladitta, Rebecca A. A. Bowler, Daniela Carollo, Christopher J. Conselice, Pratika Dayal, Carys J. E. Gilbert, Zhaoran Liu, Jorryt Matthee, Alberto Torralba, Sune Toft, John R. Weaver </p>
 <p>
@@ -166,7 +199,7 @@ The James Webb Space Telescope has found surprisingly luminous galaxies at z≳1
 <p> <b> Comments: </b> 10 pages, 5 figures. Submitted to A&A. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.37734v1"> https://arxiv.org/pdf/2612.37734v1 </a> </p>
 
-### 16) [2612.35838](https://arxiv.org/abs/2612.35838v1): Joint Prediction of Hα Line Emission and Continuum Maps for the Nancy Grace Roman Space Telescope via Conditional Generative Adversarial Networks
+### 19) [2612.35838](https://arxiv.org/abs/2612.35838v1): Joint Prediction of Hα Line Emission and Continuum Maps for the Nancy Grace Roman Space Telescope via Conditional Generative Adversarial Networks
 
 <p> Bharath Chowdhary Nagam, Kameswara Bharadwaj Mantha, Hasti Khoraminezhad, Aimee Schechter, Claudia Scarlata, Shun Saito, Yun Wang </p>
 <p>
@@ -177,7 +210,7 @@ Simulating galaxy images and spectra for upcoming slitless spectroscopic surveys
 <p> <b> Comments: </b> Submitted to Astronomy and Computing; 6 Figures and 2 Tables; Abstract shown is abridged from its original form </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.35838v1"> https://arxiv.org/pdf/2612.35838v1 </a> </p>
 
-### 17) [2612.35731](https://arxiv.org/abs/2612.35731v1): RomanXYZ III. A First Look at the Intergalactic Medium-Galaxy Connection at Cosmic Noon with Roman Grism Spectroscopy
+### 20) [2612.35731](https://arxiv.org/abs/2612.35731v1): RomanXYZ III. A First Look at the Intergalactic Medium-Galaxy Connection at Cosmic Noon with Roman Grism Spectroscopy
 
 <p> Yongda Zhu, Jiani Ding, Minghao Yue, Xiaohui Fan, Eiichi Egami, George D. Becker, Laura C. Keating, Andrew J. Bunker, Tim Eifler, Fabian Hervas-Peters, Arshia Akhtarkavan, Jaclyn B. Champagne, Yu-Hsiu Huang, Zhiyuan Ji, Xiangyu Jin, Elisabeth Krause, Yongming Liang, Xiaojing Lin, Yichen Liu, Jianwei Lyu, Zheng Ma, Emily Macbeth, Sangeeta Malhotra, Katherine Panebianco, Maria Pudoka, Dávid Puskás, James E. Rhoads, Pierluigi Rinaldi, Fengwu Sun, Yang Sun, Wei Leong Tee, Feige Wang, Christopher N. A. Willmer, Jiachuan Xu, Jinyi Yang, Junyu Zhang </p>
 <p>
@@ -188,7 +221,7 @@ We investigate how Lyα absorption around galaxies at cosmic noon varies with th
 <p> <b> Comments: </b> Submitted to ApJ. 16 pages, 8 figures. Figures 2 & 3 highlight our main results; RomanXYZ pipeline is now available at https://romanxyz.org; Happy holidays! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.35731v1"> https://arxiv.org/pdf/2612.35731v1 </a> </p>
 
-### 18) [2612.35507](https://arxiv.org/abs/2612.35507v1): The First Detailed Source Reconstruction of a Strong Lens with Roman: A Structured Star-Forming System at z=1.45 behind ACT-CL J0330.9-5228
+### 21) [2612.35507](https://arxiv.org/abs/2612.35507v1): The First Detailed Source Reconstruction of a Strong Lens with Roman: A Structured Star-Forming System at z=1.45 behind ACT-CL J0330.9-5228
 
 <p> Huimin Qu, Andreas Faisst, Vihang Mehta, Kyle Finner, Bangzheng Sun, Greg Walth, Wuji Wang </p>
 <p>
@@ -199,7 +232,7 @@ We present a pixelated reconstruction of DES J0330-5228, a strongly lensed star-
 <p> <b> Comments: </b> 13 pages, 6 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.35507v1"> https://arxiv.org/pdf/2612.35507v1 </a> </p>
 
-### 19) [2612.35443](https://arxiv.org/abs/2612.35443v1): Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning
+### 22) [2612.35443](https://arxiv.org/abs/2612.35443v1): Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning
 
 <p> Bangzheng Sun, Yun Wang, Nikhil Padmanabhan, Keith Buckholz, Sebastian von Hausegger, Kyle Finner, Kalina V. Nedkova, Gregory L. Walth, Vihang Mehta, Ashley J. Ross, Ivelina Momcheva, Claudia Scarlata, James Colbert, Karl Glazebrook, Gina Duggan, Thomas S. -Y. Lai, Antonio Addis, Andrew Robertson, Shun Saito, Aimee Schechter, Joan Xie, Andreas Faisst, Zachary Slepian, the Roman Galaxy Redshift Survey Project Infrastructure Team, the Roman Grism-Prism Data Processing System Team </p>
 <p>
@@ -210,7 +243,7 @@ We present a first look at slitless spectroscopy with the Wide Field Instrument 
 <p> <b> Comments: </b> 21 pages, 8 figures, 5 tables. Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.35443v1"> https://arxiv.org/pdf/2612.35443v1 </a> </p>
 
-### 20) [2612.35053](https://arxiv.org/abs/2612.35053v1): Has Roman Broken the Universe? First Photometric Candidates and Extreme Value Statistics at z&gt;6
+### 23) [2612.35053](https://arxiv.org/abs/2612.35053v1): Has Roman Broken the Universe? First Photometric Candidates and Extreme Value Statistics at z&gt;6
 
 <p> Jack C. Turner, Duncan Austin, Christopher J. Conselice, Jordan C. J. D'Silva, Carys J. E. Gilbert, Louis Quilley </p>
 <p>
@@ -221,7 +254,7 @@ We leverage the deep multi-wavelength dataset produced by commissioning of the N
 <p> <b> Comments: </b> 16 pages, 11 figures. Submitted to the Open Journal of Astrophysics </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.35053v1"> https://arxiv.org/pdf/2612.35053v1 </a> </p>
 
-### 21) [2612.34368](https://arxiv.org/abs/2612.34368v1): Carpe Diem! 28 Hours of Roman Observations of the Large Magellanic Cloud: Eight Microlensing Candidates and Dark Matter Constraints
+### 24) [2612.34368](https://arxiv.org/abs/2612.34368v1): Carpe Diem! 28 Hours of Roman Observations of the Large Magellanic Cloud: Eight Microlensing Candidates and Dark Matter Constraints
 
 <p> David Rubin, Istvan Szapudi </p>
 <p>
@@ -232,7 +265,7 @@ Primordial black holes (PBHs) that contribute to dark matter can be detected thr
 <p> <b> Comments: </b> Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.34368v1"> https://arxiv.org/pdf/2612.34368v1 </a> </p>
 
-### 22) [2612.34154](https://arxiv.org/abs/2612.34154v1): Protoplanetary Disks and Outflows in the First Public Roman Images of Orion and NGC 3324
+### 25) [2612.34154](https://arxiv.org/abs/2612.34154v1): Protoplanetary Disks and Outflows in the First Public Roman Images of Orion and NGC 3324
 
 <p> Ramarao Tata, Ngoc Phan-Bao, Hervé Bouy, Eduardo L. Martín, Eder Martioli, Nicolas Lodieu </p>
 <p>
@@ -243,7 +276,7 @@ Near-infrared images at HST and JWST resolution cover star-forming regions a few
 <p> <b> Comments: </b> Submitted to ApJ. 22 pages, 8 figures, 9 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.34154v1"> https://arxiv.org/pdf/2612.34154v1 </a> </p>
 
-### 23) [2612.33956](https://arxiv.org/abs/2612.33956v1): Galaxy-scale strong-lens candidates in Roman commissioning imaging
+### 26) [2612.33956](https://arxiv.org/abs/2612.33956v1): Galaxy-scale strong-lens candidates in Roman commissioning imaging
 
 <p> B. C. Nagam, P. L. Kelly </p>
 <p>
@@ -254,7 +287,7 @@ Galaxy-scale strong gravitational lenses measure the mass of galaxies and magnif
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.33956v1"> https://arxiv.org/pdf/2612.33956v1 </a> </p>
 
-### 24) [2612.31550](https://arxiv.org/abs/2612.31550v1): Nancy Grace Roman Space Telescope: A First Look at the Number Density of Little Red Dots at z≈ 2.2 and 1.6
+### 27) [2612.31550](https://arxiv.org/abs/2612.31550v1): Nancy Grace Roman Space Telescope: A First Look at the Number Density of Little Red Dots at z≈ 2.2 and 1.6
 
 <p> Bangzheng Sun, Haojing Yan, Kyle Finner, Huimin Qu, Nikhil Padmanabhan, Keith Buckholz, Vihang Mehta, Gregory L. Walth, Andreas Faisst, Yun Wang, Claudia Scarlata, Kalina V. Nedkova, Lado Samushia, Shun Saito </p>
 <p>
@@ -265,7 +298,7 @@ Little Red Dots (LRDs) are one of the most surprising discoveries from the James
 <p> <b> Comments: </b> Submitted to AAS Journals </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.31550v1"> https://arxiv.org/pdf/2612.31550v1 </a> </p>
 
-### 25) [2612.29528](https://arxiv.org/abs/2612.29528v1): A unified galaxy model for UV and Hα emission at z &gt; 4 from JWST to Roman and SPHEREx
+### 28) [2612.29528](https://arxiv.org/abs/2612.29528v1): A unified galaxy model for UV and Hα emission at z &gt; 4 from JWST to Roman and SPHEREx
 
 <p> Sarah Libanore, Adam Lidz, Ely D. Kovetz </p>
 <p>
@@ -276,7 +309,7 @@ JWST is constraining early phases of the cosmic star-formation history and the p
 <p> <b> Comments: </b> 29 pages (including Appendices), 13 figures. The whole code for the analysis can be retrieved on GitHub. Comments and collaborations are welcomed! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.29528v1"> https://arxiv.org/pdf/2612.29528v1 </a> </p>
 
-### 26) [2612.29503](https://arxiv.org/abs/2612.29503v1): GalaxyFriends: Accelerating the Identification of Rare Objects in Photometric Catalogs with Machine Learning
+### 29) [2612.29503](https://arxiv.org/abs/2612.29503v1): GalaxyFriends: Accelerating the Identification of Rare Objects in Photometric Catalogs with Machine Learning
 
 <p> Anavi Uppal, Brant E. Robertson, Tobias J. Looser, Petra Mengistu, Qiao Duan, James A. A. Trussler, Elster C. Young, Sophia Geris, Andrew J. Bunker, Courtney Carreira, Kevin Hainline, Zhiyuan Ji, Roberto Maiolino, Pierluigi Rinaldi, Sandro Tacchella, Christina C. Williams, Christopher N. A. Willmer, Zihao Wu </p>
 <p>
@@ -287,7 +320,7 @@ With the rise of large telescope surveys, searches for new examples of objects o
 <p> <b> Comments: </b> 23 pages, 9 main figures, 1 appendix figure. Submitted to AAS Journals. Data available at https://zenodo.org/records/24986363 ; GalaxyFriends available at https://mango.ucsc.edu/galaxyfriends/ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.29503v1"> https://arxiv.org/pdf/2612.29503v1 </a> </p>
 
-### 27) [2612.29326](https://arxiv.org/abs/2612.29326v1): A Higher Precision Distance to a z&gt;2 Type Ia Supernova via Twins Embedding Spectrophotometric Standardization
+### 30) [2612.29326](https://arxiv.org/abs/2612.29326v1): A Higher Precision Distance to a z&gt;2 Type Ia Supernova via Twins Embedding Spectrophotometric Standardization
 
 <p> Anousha Greiveldinger, Greg Aldering, Taylor J Hoyt, Xiaosheng Huang, Saul Perlmutter, Jannik Truong </p>
 <p>
@@ -298,7 +331,7 @@ Type Ia supernova (SN Ia) constraints on the universe's expansion are based on t
 <p> <b> Comments: </b> 17 pages, 10 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.29326v1"> https://arxiv.org/pdf/2612.29326v1 </a> </p>
 
-### 28) [2612.29317](https://arxiv.org/abs/2612.29317v1): A first look at galaxy-scale strong lenses with Roman
+### 31) [2612.29317](https://arxiv.org/abs/2612.29317v1): A first look at galaxy-scale strong lenses with Roman
 
 <p> Natalie E. P. Lines </p>
 <p>
@@ -309,7 +342,7 @@ We present the first look at the population of galaxy-scale strong gravitational
 <p> <b> Comments: </b> 11 pages, 9 figures. Submitted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.29317v1"> https://arxiv.org/pdf/2612.29317v1 </a> </p>
 
-### 29) [2612.29260](https://arxiv.org/abs/2612.29260v1): Rubin and Roman's First View of Little Red Dot Candidates at z ≲ 1
+### 32) [2612.29260](https://arxiv.org/abs/2612.29260v1): Rubin and Roman's First View of Little Red Dot Candidates at z ≲ 1
 
 <p> Sabrina Marcelo, Katie Auchettl, Tiziana Di Matteo, Mithi A. C. de los Reyes, Fatemeh Hafezianzadeh, Patrick LaChance, Rupert A. C. Croft, Claire McKee, Gourav Khullar, Shun Hatano </p>
 <p>
@@ -320,7 +353,7 @@ The abundance of Little Red Dots (LRDs) at z≲1 is crucial for testing their fo
 <p> <b> Comments: </b> To be submitted to ApJL. Comments welcome! Sabrina Marcelo previously published under the name Sabrina Berger. 18 pages </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.29260v1"> https://arxiv.org/pdf/2612.29260v1 </a> </p>
 
-### 30) [2612.29068](https://arxiv.org/abs/2612.29068v1): A Pathfinder Study of High-z Galaxies with Roman: Candidate GN-z11 Analogs at z~10 and Luminosity Functions, Pairs, and Clustering at z~5-10
+### 33) [2612.29068](https://arxiv.org/abs/2612.29068v1): A Pathfinder Study of High-z Galaxies with Roman: Candidate GN-z11 Analogs at z~10 and Luminosity Functions, Pairs, and Clustering at z~5-10
 
 <p> Yongming Liang, Yuta Kageura, Masami Ouchi, Yoshiaki Ono, Tomokazu Kiyota, Yongda Zhu, Kentaro Nagamine, Hidenobu Yajima, Yuto Kuwayama, Guochao Sun, Yunjing Wu, Xiaohui Fan, Mingyu Li, Sebastiano Cantalupo, Minami Nakane </p>
 <p>
@@ -331,7 +364,7 @@ We present a study of high-z galaxies using commissioning imaging and grism spec
 <p> <b> Comments: </b> 40 pages, 21 figures. Catalog: https://doi.org/10.5281/zenodo.25297675 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.29068v1"> https://arxiv.org/pdf/2612.29068v1 </a> </p>
 
-### 31) [2612.28877](https://arxiv.org/abs/2612.28877v1): Cross-Simulation Generalisation of Galaxy-Based Reconstruction of the Patchy Distribution of Neutral Hydrogen during Reionization
+### 34) [2612.28877](https://arxiv.org/abs/2612.28877v1): Cross-Simulation Generalisation of Galaxy-Based Reconstruction of the Patchy Distribution of Neutral Hydrogen during Reionization
 
 <p> Soumak Maitra, Girish Kulkarni, Vipul Arora, Matteo Viel, James S. Bolton, Martin G. Haehnelt, Laura Keating </p>
 <p>
@@ -342,7 +375,7 @@ The recent demonstration that a three-dimensional U-Net, TORRCH, can reconstruct
 <p> <b> Comments: </b> 8 pages, 3 figures, 2 tables. Submitted to The Astrophysical Journal Letters. Comments welcomed </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.28877v1"> https://arxiv.org/pdf/2612.28877v1 </a> </p>
 
-### 32) [2612.27726](https://arxiv.org/abs/2612.27726v1): An Updated SynthPop Model for Microlensing Simulations II: Predictions and Implications for the Roman Galactic Bulge Time Domain Survey
+### 35) [2612.27726](https://arxiv.org/abs/2612.27726v1): An Updated SynthPop Model for Microlensing Simulations II: Predictions and Implications for the Roman Galactic Bulge Time Domain Survey
 
 <p> Mace J. Huston, Alison L. Crisp, Matthew T. Penny, Sean K. Terry, Marz Newman, Riley Patlak, Natasha S. Abrams, David P. Bennett, Aparna Bhattacharya, Tabetha S. Boyajian, Valerio Bozza, B. Scott Gaudi, Jon Hulberg, Stela Ishitani Silva, Casey Y. Lam, Jessica R. Lu, Amber Malpas, Arjun Murlidhar, Sebastiano Calchi Novati, Greg Olmschenk, Keivan G. Stassun, Takahiro Sumi, Emelly D. Tiburcio, Aikaterini Vandorou, Farzaneh Zohrabi </p>
 <p>
@@ -353,7 +386,7 @@ The  Nancy Grace Roman Space Telescope's upcoming Galactic Bulge Time Domain Sur
 <p> <b> Comments: </b> Submitted to AAS journals. Data available on Zenodo https://doi.org/10.5281/zenodo.25310659 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.27726v1"> https://arxiv.org/pdf/2612.27726v1 </a> </p>
 
-### 33) [2612.27364](https://arxiv.org/abs/2612.27364v1): RomanXYZ I. Galaxies and the Cosmic Web at Cosmic Noon from Roman Commissioning Grism Spectroscopy
+### 36) [2612.27364](https://arxiv.org/abs/2612.27364v1): RomanXYZ I. Galaxies and the Cosmic Web at Cosmic Noon from Roman Commissioning Grism Spectroscopy
 
 <p> Yongda Zhu, Minghao Yue, Jiani Ding, Xiaohui Fan, Eiichi Egami, Tim Eifler, Fabian Hervas-Peters, Elisabeth Krause, Christopher N. A. Willmer, Laura C. Keating, Arshia Akhtarkavan, George D. Becker, Andrew J. Bunker, Jaclyn B. Champagne, Yu-Hsiu Huang, Zhiyuan Ji, Xiangyu Jin, Yongming Liang, Xiaojing Lin, Yichen Liu, Jianwei Lyu, Zheng Ma, Emily Macbeth, Sangeeta Malhotra, Katherine Panebianco, Maria Pudoka, Dávid Puskás, James E. Rhoads, Pierluigi Rinaldi, Tristen Shields, Fengwu Sun, Yang Sun, Wei Leong Tee, Feige Wang, Jiachuan Xu, Jinyi Yang, Junyu Zhang </p>
 <p>
@@ -364,7 +397,7 @@ We present a first look at galaxies and the cosmic web from grism observations o
 <p> <b> Comments: </b> Submitted to ApJ. 30 pages, 13 figures, 3 tables. Catalogs and code will be available at https://romanxyz.org </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.27364v1"> https://arxiv.org/pdf/2612.27364v1 </a> </p>
 
-### 34) [2612.27363](https://arxiv.org/abs/2612.27363v1): RomanXYZ II: The discovery of a z~1 LRD from the Roman Space Telescope Commissioning Data
+### 37) [2612.27363](https://arxiv.org/abs/2612.27363v1): RomanXYZ II: The discovery of a z~1 LRD from the Roman Space Telescope Commissioning Data
 
 <p> Yichen Liu, Yongda Zhu, Xiaojing Lin, Xiaohui Fan, Fuyan Bian, Fengwu Sun, Zheng Cai, Minghao Yue, Jiani Ding, Junyu Zhang, Yang Sun, Zheng Ma, Katherine Panebianco, Arshia Akhtarkavan, George D. Becker, Andrew J. Bunker, Jaclyn B. Champagne, Eiichi Egami, Tim Eifler, Fabian Hervas-Peters, Yu-Hsiu Huang, Zhiyuan Ji, Xiangyu Jin, Laura C. Keating, Elisabeth Krause, Yongming Liang, Jianwei Lyu, Emily Macbeth, Sangeeta Malhotra, Shude Mao, Maria Pudoka, Dávid Puskás, James E. Rhoads, Pierluigi Rinaldi, Tristen Shields, Wei Leong Tee, Feige Wang, Christopher N. A. Willmer, Yunjing Wu, Jiachuan Xu, Jinyi Yang </p>
 <p>
@@ -375,7 +408,7 @@ We report the discovery of a little red dot (LRD) at z=1.0305, RomanXYZ-J269-LRD
 <p> <b> Comments: </b> 11 pages, 4 figures, 1 table, to be submitted to ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.27363v1"> https://arxiv.org/pdf/2612.27363v1 </a> </p>
 
-### 35) [2612.27213](https://arxiv.org/abs/2612.27213v1): A New Window on Cosmic Dawn: UV-Bright Galaxies in the First Roman Observations
+### 38) [2612.27213](https://arxiv.org/abs/2612.27213v1): A New Window on Cosmic Dawn: UV-Bright Galaxies in the First Roman Observations
 
 <p> Vasily Kokorev, John Chisholm, Steven L. Finkelstein, Pierluigi Rinaldi, Lukas J. Furtak, Hakim Atek, Danielle A. Berg, Michael Boylan-Kolchin, Maya H. Debski, Seiji Fujimoto, Michelle Jecmen, Kristen B. ~W. McQuinn, Julian B. Muñoz, Anthony J. Taylor, Francesco Valentino </p>
 <p>
@@ -386,7 +419,7 @@ The rarest and most luminous galaxies at cosmic dawn offer a unique window into 
 <p> <b> Comments: </b> 19 pages, 9 figures, 4 tables. Submitted to ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.27213v1"> https://arxiv.org/pdf/2612.27213v1 </a> </p>
 
-### 36) [2612.27207](https://arxiv.org/abs/2612.27207v1): From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift
+### 39) [2612.27207](https://arxiv.org/abs/2612.27207v1): From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift
 
 <p> Maulik Bhatt, Simona Gallerani, Andrea Pallottini, Daniel Roberts, Francesco Shankar, Andrea Lapi, Lumen Boco, Hao Fu </p>
 <p>
@@ -397,7 +430,7 @@ JWST observations of high-redshift supermassive black holes challenge models of 
 <p> <b> Comments: </b> 21 pages, 12 figures. Submitted to A&A; Revised version after first referee report. Comments are welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.27207v1"> https://arxiv.org/pdf/2612.27207v1 </a> </p>
 
-### 37) [2612.25715](https://arxiv.org/abs/2612.25715v1): A Relativistic Velocity Aberration-Free Window into Measuring Gravitational Waves with Astrometry
+### 40) [2612.25715](https://arxiv.org/abs/2612.25715v1): A Relativistic Velocity Aberration-Free Window into Measuring Gravitational Waves with Astrometry
 
 <p> Christopher Anderson, Tzu-Ching Chang, Kris Pardo </p>
 <p>
@@ -408,7 +441,7 @@ Many modern photometric space telescopes, such as Roman, Kepler, and Gaia, repea
 <p> <b> Comments: </b> 37 pages, 10 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.25715v1"> https://arxiv.org/pdf/2612.25715v1 </a> </p>
 
-### 38) [2612.25589](https://arxiv.org/abs/2612.25589v1): Lyman-α emitter clustering in 3 dimensions during the epoch of reionization: forecasts for the Nancy Grace Roman Space Telescope
+### 41) [2612.25589](https://arxiv.org/abs/2612.25589v1): Lyman-α emitter clustering in 3 dimensions during the epoch of reionization: forecasts for the Nancy Grace Roman Space Telescope
 
 <p> Michael M. Wyatt, Nikolaos Triantafyllou, Steven R. Furlanetto, Andrei Mesinger </p>
 <p>
@@ -419,7 +452,7 @@ We compare the constraining power of various observational strategies possible w
 <p> <b> Comments: </b> 27 pages, 13 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.25589v1"> https://arxiv.org/pdf/2612.25589v1 </a> </p>
 
-### 39) [2612.25358](https://arxiv.org/abs/2612.25358v2): Weak Lensing with the Nancy Grace Roman Space Telescope: Disentangling Abell 3128 from the Background Clusters along the Line of Sight
+### 42) [2612.25358](https://arxiv.org/abs/2612.25358v2): Weak Lensing with the Nancy Grace Roman Space Telescope: Disentangling Abell 3128 from the Background Clusters along the Line of Sight
 
 <p> Kyle Finner </p>
 <p>
@@ -430,7 +463,7 @@ We present the first weak-lensing (WL) analysis with the Wide Field Instrument o
 <p> <b> Comments: </b> Submitted to ApJL. Comments welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.25358v2"> https://arxiv.org/pdf/2612.25358v2 </a> </p>
 
-### 40) [2612.25342](https://arxiv.org/abs/2612.25342v1): PFAC-z8: A Compact, UV-luminous Galaxy Candidate at z≈8.7 in the Roman PFAC Deep Field
+### 43) [2612.25342](https://arxiv.org/abs/2612.25342v1): PFAC-z8: A Compact, UV-luminous Galaxy Candidate at z≈8.7 in the Roman PFAC Deep Field
 
 <p> Mingyu Li, Roberto Maiolino, Zheng Cai, Sijia Cai, Qiao Duan, Bjorn H. C. Emonts, Xiaohui Fan, Ignas Juodžbalis, Yongming Liang, Xiaojing Lin, Chenrui Ma, Robert G. Pascalau, Urvi Thakurdesai, Yunjing Wu, Zijian Zhang, Shuying Zhou </p>
 <p>
@@ -441,7 +474,7 @@ We report PFAC-z8, a luminous Lyman-break galaxy candidate at z<sub>phot</sub>=8
 <p> <b> Comments: </b> 12 pages, 4 figures, 2 tables; submitted </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.25342v1"> https://arxiv.org/pdf/2612.25342v1 </a> </p>
 
-### 41) [2612.25143](https://arxiv.org/abs/2612.25143v2): A new era in strong gravitational lensing &ndash; The first cluster lens model from Roman imaging and spectroscopy
+### 44) [2612.25143](https://arxiv.org/abs/2612.25143v2): A new era in strong gravitational lensing &ndash; The first cluster lens model from Roman imaging and spectroscopy
 
 <p> Lukas J. Furtak, Vasily Kokorev, Pierluigi Rinaldi, John Chisholm, Joseph F. V. Allingham, Adi Zitrin, Miriam Golubchik, Steven L. Finkelstein </p>
 <p>
@@ -452,7 +485,7 @@ We present the first strong lensing (SL) mass model of a galaxy cluster construc
 <p> <b> Comments: </b> Minor updates. Submitted to ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.25143v2"> https://arxiv.org/pdf/2612.25143v2 </a> </p>
 
-### 42) [2612.22850](https://arxiv.org/abs/2612.22850v1): Quiescent Maximus: A first look at the most massive quiescent galaxies with Roman
+### 45) [2612.22850](https://arxiv.org/abs/2612.22850v1): Quiescent Maximus: A first look at the most massive quiescent galaxies with Roman
 
 <p> William M. Baker, Francesco Valentino, Claudia del P. Lagos, Gabriel Brammer, Jens Hjorth, Ángel Chandro-Gómez, Kei Ito, Pengpei Zhu </p>
 <p>
@@ -463,7 +496,7 @@ Recent JWST observations have revealed an unexpectedly large population of high-
 <p> <b> Comments: </b> 12 pages, 6 figures, submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.22850v1"> https://arxiv.org/pdf/2612.22850v1 </a> </p>
 
-### 43) [2612.20845](https://arxiv.org/abs/2612.20845v1): Localizing Two Nearby Tidal Disruption Events to within a Few Parsecs of Their Host Photometric Centers with the Hubble Space Telescope
+### 46) [2612.20845](https://arxiv.org/abs/2612.20845v1): Localizing Two Nearby Tidal Disruption Events to within a Few Parsecs of Their Host Photometric Centers with the Hubble Space Telescope
 
 <p> Shuaiyi Li, Jiazheng Zhu, Ning Jiang, Zhen-Ya Zheng, Shuairu Zhu </p>
 <p>
@@ -474,7 +507,7 @@ Recent discoveries of off-nuclear tidal disruption events (TDEs) raise the quest
 <p> <b> Comments: </b> 12 pages, 6 figures, 3 tables. Submitted to ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.20845v1"> https://arxiv.org/pdf/2612.20845v1 </a> </p>
 
-### 44) [2612.19240](https://arxiv.org/abs/2612.19240v1): The Roman GBTDS Commissioning Catalog
+### 47) [2612.19240](https://arxiv.org/abs/2612.19240v1): The Roman GBTDS Commissioning Catalog
 
 <p> Sean K. Terry, Jay Anderson, Thomas Barclay, Rachael Beaton, Andrea Bellini, David P. Bennett, Aparna Bhattacharya, Luke Bouma, Alison Crisp, Alison Duck, Ashley Elliott, B. Scott Gaudi, Ryusei Hamada, Kelsey Hoffman, Casey Lam, Jessica R. Lu, Amber Malpas, Jorge Martinez-Palomera, Julie McEnery, Peter McGill, Greg Olmschenk, Dylan Paterson, Matthew Penny, Maxime Rizzo, Jason Rowe, Joshua Schlieder, Stela Ishitani Silva, Jennifer Sobeck, Aikaterini Vandorou, Himanshu Verma, Robert F. Wilson </p>
 <p>
@@ -485,7 +518,7 @@ We present a preliminary, shared-risk catalog of point sources measured in Roman
 <p> <b> Comments: </b> Technical Note with Roman Space Telescope Commissioning Data </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.19240v1"> https://arxiv.org/pdf/2612.19240v1 </a> </p>
 
-### 45) [2612.19237](https://arxiv.org/abs/2612.19237v1): First Distance Measurements to a Galaxy from the Roman Space Telescope: The Fornax Dwarf FCC 25
+### 48) [2612.19237](https://arxiv.org/abs/2612.19237v1): First Distance Measurements to a Galaxy from the Roman Space Telescope: The Fornax Dwarf FCC 25
 
 <p> Yimeng Tang, Aaron J. Romanowsky, Kevin A. Bundy </p>
 <p>
@@ -496,7 +529,7 @@ We present the first estimates of distance to a galaxy from Nancy Grace Roman Sp
 <p> <b> Comments: </b> To be submitted to Research Notes of the AAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.19237v1"> https://arxiv.org/pdf/2612.19237v1 </a> </p>
 
-### 46) [2612.17930](https://arxiv.org/abs/2612.17930v1): The High-Latitude Wide-Area Imaging Survey of the Nancy Grace Roman Space Telescope
+### 49) [2612.17930](https://arxiv.org/abs/2612.17930v1): The High-Latitude Wide-Area Imaging Survey of the Nancy Grace Roman Space Telescope
 
 <p> The HLIS Project Infrastructure Team, Dhayaa Anbajagane, Brett H. Andrews, Micaela B. Bagley, Keith Bechtol, Susan D. Benecchi, Federico Berlfein, Michael R. Blanton, Jonathan Blazek, Haley Bowden, Kaili Cao, Chihway Chang, Navin Chaurasiya, Kai-Feng Chen, Ami Choi, Nihar Dalal, Gisella De Rosa, Olivier Doré, Meredith Durbin, Tim Eifler, Yuedong Fang, Michael Gabe, Rafael C. H. Gomes, Axel Guinot, Anthony Harbo Torres, Ryan C. Hickox, Christopher M. Hirata, Yu-Hsiu Huang, Kim HyeongHan, Mike Jarvis, Arun Kannawadi, Elisabeth Krause, Jeffrey W. Kruk, Charles-Philippe Lajoie, Katherine Laliotis, Anja von der Linden, Emily Macbeth, Rachel Mandelbaum, Katarina Markovič, Daniel C. Masters, Sidney Mau, Julie E. McEnery, Clare Meehan, Vivian Miranda, Hironao Miyatake, Elise Moore, Charlie T. Mpetha, Jeffrey A. Newman, Nikhil Padmanabhan, Jennie Paine, Rosemary E. Pike, João Rebouças, Brant Robertson, R. S. Pranjal, Andrés N. Salcedo, Yoquelbin Salcedo Hernandez, Javier Sánchez, Robyn E. Sanderson, Nikolina Šarčević, Zahra Sattari, Edward F. Schlafly, Tae-hyeon Shin, Diana Scognamiglio, Diogo H. F. de Souza, Raul Teixeira, Ismael Tereno, Adrien C. R. Thob, Chun-Hao To, M. A. Troxel, Matthijs van der Wild, Risa H. Wechsler, David H. Weinberg, Brenna Wells, Benjamin F. Williams, Jiachuan Xu, Masaya Yamamoto, Boyan Yin, L. Y. Aaron Yung, Junzhou Zhang, Tianqing Zhang, Yifan Megan Zhao, Yufei Zhen </p>
 <p>
@@ -507,7 +540,7 @@ During its five-year prime mission, the Nancy Grace Roman Space Telescope will d
 <p> <b> Comments: </b> Submitted to AAS Journals. 48 pp, 31 figs </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.17930v1"> https://arxiv.org/pdf/2612.17930v1 </a> </p>
 
-### 47) [2612.15678](https://arxiv.org/abs/2612.15678v1): Chaos at cosmic dawn: Constraining mass- and redshift-dependent stochasticity with high-redshift UV luminosity functions
+### 50) [2612.15678](https://arxiv.org/abs/2612.15678v1): Chaos at cosmic dawn: Constraining mass- and redshift-dependent stochasticity with high-redshift UV luminosity functions
 
 <p> Emily Bregou, Michael Boylan-Kolchin, Julian B. Muñoz </p>
 <p>
@@ -518,7 +551,7 @@ The James Webb Space Telescope (JWST) has found an overabundance of bright galax
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.15678v1"> https://arxiv.org/pdf/2612.15678v1 </a> </p>
 
-### 48) [2612.15665](https://arxiv.org/abs/2612.15665v1): Lensing Anomalies from Wave Dark Matter in Galaxy Clusters
+### 51) [2612.15665](https://arxiv.org/abs/2612.15665v1): Lensing Anomalies from Wave Dark Matter in Galaxy Clusters
 
 <p> Rommulus Francis Lewis, Amruth Alfred, Jeremy Lim </p>
 <p>
@@ -529,7 +562,7 @@ Gravitational lensing has emerged as the cleanest tool to test the various parti
 <p> <b> Comments: </b> Comments and suggestions welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.15665v1"> https://arxiv.org/pdf/2612.15665v1 </a> </p>
 
-### 49) [2612.11672](https://arxiv.org/abs/2612.11672v2): Wayfinding: Stellar Streams Discovered with Gaia DR4 and DELVE DR3
+### 52) [2612.11672](https://arxiv.org/abs/2612.11672v2): Wayfinding: Stellar Streams Discovered with Gaia DR4 and DELVE DR3
 
 <p> Peter S. Ferguson, Nora Shipp </p>
 <p>
@@ -540,7 +573,7 @@ We present 18 new stellar stream candidates, 7 of which we consider strong, and 
 <p> <b> Comments: </b> 24 pages, 10 figures, 3 tables. v2: one candidate reclassified as a known stream (C-19); minor updates to stream properties </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.11672v2"> https://arxiv.org/pdf/2612.11672v2 </a> </p>
 
-### 50) [2612.08216](https://arxiv.org/abs/2612.08216v1): New Backyard Worlds: Planet 9 Discoveries and Roman Space Telescope Substellar Object Colors
+### 53) [2612.08216](https://arxiv.org/abs/2612.08216v1): New Backyard Worlds: Planet 9 Discoveries and Roman Space Telescope Substellar Object Colors
 
 <p> Easton J. Honaker, John E. Gizis, Austin Rothermich, Adam C. Schneider, Jacqueline K. Faherty, Marc J. Kuchner, J. Davy Kirkpatrick, Aaron M. Meisner, Kelle L. Cruz, Jonathan Gagné, Adam J. Burgasser, Daniella C. Bardalez Gagliuffi, Christian Aganze, Michaela B. Allen, Katelyn Allers, Juan Carlos Beamín, Thomas P. Bickle, Emily Calamari, Dan Caselden, Roman Gerasimov, Eileen C. Gonzales, Chih-Chun Hsu, Austin Humphreys, Preethi Karpoor, Rocio Kiman, Mark Popinchalk, Grady Robbins, Emma Softich, Genaro Suárez, Christopher A. Theissen, Johanna M. Vos, Nikolaj Stevnbak Andersen, Paul Beaulieu, Martin Bilsing, Guillaume Colin, Tristan Leleux, Sam Deen, Alexandru Dereveanco, Christoph Franck, Jean Marc Gantier, Sam Goodman, Leopold Gramaize, Les Hamlet, Ken Hinckley, Peter Jałowiczor, Martin Kabatnik, Frank Kiwy, Tarun Kota, Hugo A. Durantini Luca, David W. Martin, William Pendrill, Tapani Plathan, Benjamin Pumphrey, Arttu Sainio, Jörg Schümann, Karl Selg-Mann, Andres G. Stenner, Guoyou Sun, Christopher Tanner, Vinod Thakur, Melina Thevenot, Nikita V. Voloshin, Zbigniew Wędracki, The Backyard Worlds, :, Planet 9 Collaboration </p>
 <p>
@@ -551,7 +584,7 @@ We present the spectroscopic follow-up of 200 ultracool and brown dwarf candidat
 <p> <b> Comments: </b> Submitted to AAS journals, comments welcome. 8 tables, 16 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.08216v1"> https://arxiv.org/pdf/2612.08216v1 </a> </p>
 
-### 51) [2612.00156](https://arxiv.org/abs/2612.00156v1): The Deep Euclid Bulge Survey: 150 million stars, the IMF across the bulge, and the discovery of wide binaries
+### 54) [2612.00156](https://arxiv.org/abs/2612.00156v1): The Deep Euclid Bulge Survey: 150 million stars, the IMF across the bulge, and the discovery of wide binaries
 
 <p> Cheyanne Shariat, Daniel R. Weisz, Kareem El-Badry, Andrew E. Dolphin </p>
 <p>
@@ -562,7 +595,7 @@ We present a deep photometric and astrometric catalog of the Galactic Bulge with
 <p> <b> Comments: </b> 31 pages, 16 figures. Submitted to PASP; comments are welcome. Catalog available at https://doi.org/10.5281/zenodo.24666436 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.00156v1"> https://arxiv.org/pdf/2612.00156v1 </a> </p>
 
-### 52) [2611.38203](https://arxiv.org/abs/2611.38203v2): Stellar Evolution Models and Asteroseismic Predictions for Red Giants in the Galactic Nuclear Star Cluster
+### 55) [2611.38203](https://arxiv.org/abs/2611.38203v2): Stellar Evolution Models and Asteroseismic Predictions for Red Giants in the Galactic Nuclear Star Cluster
 
 <p> Carolina Machado, Diogo Capelo, Ilídio Lopes </p>
 <p>
@@ -573,7 +606,7 @@ The nuclear star cluster (NSC) of the Milky Way is the closest galactic nucleus 
 <p> <b> Comments: </b> Accepted for publication in Astronomy & Astrophysics. 20 pages, 10 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.38203v2"> https://arxiv.org/pdf/2611.38203v2 </a> </p>
 
-### 53) [2611.38160](https://arxiv.org/abs/2611.38160v1): Fifteen years of the variable infrared sky with the WISE Transients Project (WTP): Processing architecture and public data release
+### 56) [2611.38160](https://arxiv.org/abs/2611.38160v1): Fifteen years of the variable infrared sky with the WISE Transients Project (WTP): Processing architecture and public data release
 
 <p> Kishalay De, Robert Simcoe, Aaron M. Meisner, Megan Masterson, Lynne Hillenbrand, Christos Panagiotou, Viraj R. Karambelkar, Geoffrey Mo, Anna-Christina Eilers, Danielle Frostig, Jacob E. Jencson, Erin Kara, Ana Lam, Ryan M. Lau, Gene Leung, Ashish Mahabal, Sam Rose, Kohki Uno, Justin Vega </p>
 <p>
@@ -584,7 +617,7 @@ The Wide-field Infrared Survey Explorer (WISE) surveyed the entire sky at 3.4 an
 <p> <b> Comments: </b> 16 pages, 6 figures, submitted to PASP. Full catalog will be available for download via IRSA upon publication </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.38160v1"> https://arxiv.org/pdf/2611.38160v1 </a> </p>
 
-### 54) [2611.36560](https://arxiv.org/abs/2611.36560v1): Strong Lensing in a non-homogeneous Universe: I. Lensing effective distance
+### 57) [2611.36560](https://arxiv.org/abs/2611.36560v1): Strong Lensing in a non-homogeneous Universe: I. Lensing effective distance
 
 <p> D. Bento, I. Tereno, A. Da Silva, J. P. Mimoso </p>
 <p>
@@ -595,7 +628,7 @@ Strong gravitational lensing is facing a surge of data from space-based high-res
 <p> <b> Comments: </b> 12 pages, 4 appendices </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.36560v1"> https://arxiv.org/pdf/2611.36560v1 </a> </p>
 
-### 55) [2611.36279](https://arxiv.org/abs/2611.36279v1): A nearly complete census of ultra bright QSOs at z~4 in the southern hemisphere: the AGN Luminosity Function
+### 58) [2611.36279](https://arxiv.org/abs/2611.36279v1): A nearly complete census of ultra bright QSOs at z~4 in the southern hemisphere: the AGN Luminosity Function
 
 <p> Konstantina Boutsia, Andrea Grazian, Emanuele Giallongo, Stefano Cristiani, Fabio Fontanot, Giorgio Calderone, Valentina D'Odorico, Francesco Guarneri, Matteo Porru, Andrea Trost </p>
 <p>
@@ -606,7 +639,7 @@ We present a significantly extended and nearly complete determination of the Act
 <p> <b> Comments: </b> 5 pages, 7 figures, 7 tables. Accepted for publication in ApJ. Tables 6 and 7 will appear in their complete form in the published version </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.36279v1"> https://arxiv.org/pdf/2611.36279v1 </a> </p>
 
-### 56) [2611.33276](https://arxiv.org/abs/2611.33276v1): Constraining Intergalactic Dust with Supernova Color Evolution: Current Constraints from DES and Forecasts for LSST and Roman
+### 59) [2611.33276](https://arxiv.org/abs/2611.33276v1): Constraining Intergalactic Dust with Supernova Color Evolution: Current Constraints from DES and Forecasts for LSST and Roman
 
 <p> Erik R. Peterson, Dillon Brout, Daniel Scolnic, Bastien Carreres, Rebecca C. Chen, Richard Kessler, Brodie Popovic, Benjamin M. Rose, Maria Vincenzi, Maria Acevedo, John Franklin Crenshaw, Lluís Galbany, Matthew Grayling, Benne W. Holwerda, Jacqueline McCleary, Ayan Mitra, Rujuta Purohit, Corentin Ravoux, Masao Sako, Bruno O. Sánchez, Christopher W. Stubbs, Syed Uddin, The LSST Dark Energy Science Collaboration, The Roman Science Collaboration </p>
 <p>
@@ -617,7 +650,7 @@ Dust is an important systematic in precision Type Ia supernova (SN Ia) cosmology
 <p> <b> Comments: </b> 17 pages, 8 figures. Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.33276v1"> https://arxiv.org/pdf/2611.33276v1 </a> </p>
 
-### 57) [2611.31231](https://arxiv.org/abs/2611.31231v1): Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data
+### 60) [2611.31231](https://arxiv.org/abs/2611.31231v1): Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitational lens finding networks on Euclid data
 
 <p> Euclid Collaboration, S. H. Vincken, N. E. P. Lines, S. Schuldt, P. Holloway, T. E. Collett, M. Fogliardi, A. Manjón-García, J. Wilde, A. Verma, K. Rojas, R. B. Metcalf, N. Wielders, J. W. Nightingale, A. Nersesian, F. Courbin, S. Serjeant, L. A. Moustakas, D. Stern, S. Kruk, D. Sluse, G. Despali, R. Gavazzi, H. Degaudenzi, M. Grespan, G. Granata, D. P. Johnson, C. M. O'Riordan, M. Millon, D. J. Bowden, J. Pearson, N. Massari, N. Aghanim, S. Andreon, N. Auricchio, C. Baccigalupi, M. Baldi, A. Balestra, S. Bardelli, P. Battaglia, A. Biviano, M. Bolzonella, E. Branchini, M. Brescia, S. Camera, G. Cañas-Herrera, V. Capobianco, C. Carbone, J. Carretero, F. J. Castander, M. Castellano, G. Castignani, S. Cavuoti, A. Cimatti, C. Colodro-Conde, G. Congedo, L. Conversi, Y. Copin, H. M. Courtois, M. Cropper, A. Da Silva, G. De Lucia, C. Dolding, H. Dole, F. Dubath, X. Dupac, S. Dusini, S. Escoffier, M. Farina, R. Farinelli, F. Faustini, S. Ferriol, S. Fotopoulou, M. Frailis, E. Franceschi, M. Fumana, L. Gabarra, S. Galeotta, K. George, B. Gillis, C. Giocoli, J. Gracia-Carpio, A. Grazian, F. Grupp, W. G. Hartley, S. V. H. Haugan, S. Hemmati, W. Holmes, I. M. Hook, F. Hormuth, A. Hornstrup, K. Jahnke, M. Jhabvala, B. Joachimi, S. Kermiche, A. Kiessling, B. Kubik, M. Kümmel, M. Kunz, H. Kurki-Suonio, A. M. C. Le Brun, S. Ligori, P. B. Lilje, V. Lindholm, I. Lloro, M. Magliocchetti, G. Mainetti, O. Mansutti, O. Marggraf, M. Martinelli, N. Martinet, F. Marulli, R. J. Massey, N. Mauri, E. Medinaceli, S. Mei, M. Melchior, M. Meneghetti, E. Merlin, G. Meylan, P. Monaco, A. Mora, M. Moresco, C. Moretti, L. Moscardini, C. Neissner, R. C. Nichol, S. -M. Niemi, C. Padilla, S. Paltani, F. Pasian, W. J. Percival, V. Pettorino, A. Pezzotta, S. Pires, G. Polenta, M. Poncet, L. A. Popa, F. Raison, R. Rebolo, A. Renzi, J. Rhodes, G. Riccio, I. Risso, F. Rizzo, E. Romelli, M. Roncarelli, B. Rusholme, R. Saglia, Z. Sakr, A. G. Sánchez, D. Sapone, B. Sartoris, P. Schneider, T. Schrabback, A. Secroun, E. Sihvola, C. Sirignano, G. Sirri, L. Stanco, J. -L. Starck, P. Tallada-Crespí, A. N. Taylor, I. Tereno, S. Toft, R. Toledo-Moreo, F. Torradeflot, I. Tutusaus, J. Valiviita, T. Vassallo, G. Verdoes Kleijn, A. Veropalumbo, Y. Wang, J. Weller, A. Zacchei, G. Zamorani, E. Zucca, V. Allevato, M. Ballardini, P. Bergamini, S. Borgani, E. Bozzo, C. Burigana, R. Cabanac, M. Calabrese, A. Cappi, F. Caro, T. Castro, J. A. Escartin Vigo, J. García-Bellido, T. Gasparetto, V. Gautard, A. Loureiro, R. Maoli, A. A. Nucita, M. Pöntinen, E. Sarpa, V. Scottez, M. Sereno, M. Tenti, M. Tucci, M. Viel, M. Wiesmann, J. A. Acevedo Barroso, Y. Akrami, I. T. Andika, S. Anselmi, M. Archidiacono, G. Aricò, F. Atrio-Barandela, E. Aubourg, M. Baes, L. Bazzanini, D. Bertacca, M. Bethermin, F. Beutler, A. Blanchard, L. Blot, M. L. Brown, S. Bruton, A. Calabro, B. Camacho Quevedo, C. S. Carvalho, Y. Charles, F. Cogato, S. Conseil, A. R. Cooray, P. Corcho-Caballero, B. Csizi, O. Cucciati, S. Davini, T. de Boer, G. Desprez, A. Díaz-Sánchez, S. Di Domizio, J. M. Diego, P. -A. Duc, V. Duret, M. Y. Elkhashab, Y. Fang, A. Farina, A. G. Ferrari, A. Finoguenov, A. Franco, Y. Fu, K. Ganga, E. Gaztanaga, Z. Ghaffari, F. Giacomini, F. Gianotti, G. Gozaliasl, A. Gruppuso, M. Guidi, C. M. Gutierrez, A. Hall, C. Hernández-Monteagudo, H. Hildebrandt, J. Hjorth, M. Jauzac, J. J. E. Kajava, Y. Kang, V. Kansal, D. Karagiannis, J. Kim, C. C. Kirkpatrick, A. Kovács, I. Kova{č}i{ć}, K. Koyama, M. C. Lam, M. Lattanzi, L. Legrand, G. F. Lesci, J. Lesgourgues, L. Linke, G. Maggio, F. Mannucci, F. R. Marleau, C. J. A. P. Martins, M. Miluzio, G. Morgante, S. Nadathur, K. Naidoo, P. Natoli, A. Navarro-Alsina, S. Nesseris, L. Nicastro, M. Oguri, F. Oppizzi, F. Pace, D. Paoletti, F. Passalacqua, K. Paterson, L. Patrizii, C. Pattison, R. Paviot, A. Pisani, D. Potter, G. W. Pratt, S. Quai, M. Radovich, G. Rodighiero, W. Roster, S. Sacquegna, M. Sahlén, D. B. Sanders, A. Schneider, D. Sciotti, E. Sellentin, L. C. Smith, J. G. Sorce, I. Szapudi, M. Talia, K. Tanidis, C. Tao, G. Testera, R. Teyssier, S. Tosi, A. Troja, C. Uhlemann, C. Valieri, A. Venhola, D. Vergani, G. Vernardos, G. Verza, E. Vilenius, S. Vinciguerra, M. von Wietersheim-Kramsta, N. A. Walton, L. Wang, A. H. Wright, H. W. Yeung, D. Scott </p>
 <p>
@@ -628,7 +661,7 @@ The Euclid Data Release 1 (DR1) strong lens search presents ECLIPSE, the largest
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.31231v1"> https://arxiv.org/pdf/2611.31231v1 </a> </p>
 
-### 58) [2611.31352](https://arxiv.org/abs/2611.31352v1): Spectroscopic identification of z&gt;7 quasars with Roman Space Telescope
+### 61) [2611.31352](https://arxiv.org/abs/2611.31352v1): Spectroscopic identification of z&gt;7 quasars with Roman Space Telescope
 
 <p> Mainak Singha, Wei Leong Tee, Sangeeta Malhotra, Isak Wold, James Rhoads, Xiaohui Fan </p>
 <p>
@@ -639,7 +672,7 @@ The Roman Wide Field Instrument grism will cover a large area over 1.0-1.93 micr
 <p> <b> Comments: </b> 13 pages, 5 figures. Revised manuscript resubmitted to ApJ following a positive referee report </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.31352v1"> https://arxiv.org/pdf/2611.31352v1 </a> </p>
 
-### 59) [2611.29894](https://arxiv.org/abs/2611.29894v1): Binning is Sinning: Absolution for the Unbinned Supernova Hubble Diagram
+### 62) [2611.29894](https://arxiv.org/abs/2611.29894v1): Binning is Sinning: Absolution for the Unbinned Supernova Hubble Diagram
 
 <p> Ayan Mitra, Anish Mukherjee, Richard Kessler </p>
 <p>
@@ -650,7 +683,7 @@ Cosmological analyses of Type Ia supernovae use a covariance matrix to describe 
 <p> <b> Comments: </b> 12 pages, 4 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.29894v1"> https://arxiv.org/pdf/2611.29894v1 </a> </p>
 
-### 60) [2611.26685](https://arxiv.org/abs/2611.26685v1): Little Red Dots at Cosmic Noon: Spectroscopy Reveals Declining Abundance but a Non-Evolving Luminosity Function Shape
+### 63) [2611.26685](https://arxiv.org/abs/2611.26685v1): Little Red Dots at Cosmic Noon: Spectroscopy Reveals Declining Abundance but a Non-Evolving Luminosity Function Shape
 
 <p> Yilun Ma, Daniel J. Lyon, Jenny E. Greene, Alberto Torralba, Jorryt Matthee, Ivo Labbe, Andy D. Goulding, David J. Setton, Marianna Annunziatella, Aayush Desai, Eiichi Egami, Xiaohui Fan, Karl Glazebrook, Vasily Kokorev, Jiaxuan Li, Xiaojing Lin, Danilo Marchesini, Themiya Nanayakkara, Luke Robbins, Anna Sajina, Marcin Sawicki </p>
 <p>
@@ -661,7 +694,7 @@ Little red dots (LRDs) are an extremely abundant population of red, compact, bro
 <p> <b> Comments: </b> 22 pages, 11 figures, 4 tables. Submitted to ApJ. All comments are welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.26685v1"> https://arxiv.org/pdf/2611.26685v1 </a> </p>
 
-### 61) [2611.24110](https://arxiv.org/abs/2611.24110v2): Multi-epoch imaging observations of the Galactic Center with NIRCam and MIRI
+### 64) [2611.24110](https://arxiv.org/abs/2611.24110v2): Multi-epoch imaging observations of the Galactic Center with NIRCam and MIRI
 
 <p> Rainer Schödel, Adam Ginsburg, Steve Longmore, Francisco Nogueras-Lara, John Bally, Samantha Adams, María Álvarez-Santiago, Pau Amaro Seoane, Konstantina Anastasopoulou, Mayura Balakrishnan, Ashley T. Barnes, Giuseppe Bono, Lucía Bravo Ferres, Aaron Bryant, Nazar Budaiev, Santi Cassisi, Anna Ciurlo, Angela S. Cotera, Tuan Do, Marco Donati, Frank Eisenhauer, Rubén Fedriani, Naomi F. Schmökel, Anja Feldmeier-Krause, Karl Fiteni, Nicole M. Ford, A. Teresa Gallego Calvente, Macarena García Marín, Pablo García, Angela Gardini, Andrea M. Ghez, Savannah R. Gramze, Lena Großekathöfer, Alessia Gualandris, Mario G. Guarcello, Daryl Haggard, Matthew J. Hankins, Jonathan D. Henshaw, Matthew W. Hosek, Yue Hu, Namitha Issac, Ralf S. Klessen, J. M. Diederik Kruijssen, Alex Lazarian, Xingchen Li, Mattia Libralato, Dani R. Lipman, Xing Lu, Shifra Mandel, Roeland P. van der Marel, Sera Markoff, Álvaro Martínez-Arranz, Alessandra Mastrobuono-Battisti, Maria Melamed, Joseph M. Michail, Kaya Mori, Mark R. Morris, Lena Murchikova, Francisco Najarro, David Nataf, Nadine Neumayer, Shogo Nishiyama, Masayoshi Nobukawa, Xing Pan, Maya A. Petkova, Gabriele Ponti, Pau Ramos, Carlos G. Román-Zúñiga, Nils Ryde, Nadeen B. Sabha, Claudio Salvo-Guajardo, Álvaro Sánchez-Monge, Mathias Schultheis, Stephen Serjeant, Lijing Shao, Janet P. Simpson, Mattia C. Sormani, Shunya Takekawa, Brian Thorsbro, Pablo Torne, Robin Tress, Álvaro Valenzuela Navarro, Daniel L. Walker, Fengwei Xu, Siyao Xu, Michal Zajaček, Qizhou Zhang, Manuela Zoccali </p>
 <p>
@@ -672,7 +705,7 @@ The center of the Milky Way is the densest and most extreme environment in our G
 <p> <b> Comments: </b> Submitted as White Paper to STScI </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.24110v2"> https://arxiv.org/pdf/2611.24110v2 </a> </p>
 
-### 62) [2611.21962](https://arxiv.org/abs/2611.21962v1): A Catalog of Young Stellar Objects in the Lagoon Nebula
+### 65) [2611.21962](https://arxiv.org/abs/2611.21962v1): A Catalog of Young Stellar Objects in the Lagoon Nebula
 
 <p> L. M. Rebull, L. Venuti, A. M. Cody </p>
 <p>
@@ -683,7 +716,7 @@ M8, the Lagoon Nebula, has been known for more than 100 years as a region formin
 <p> <b> Comments: </b> Accepted by ApJS; figures degraded in resolution for arXiv </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.21962v1"> https://arxiv.org/pdf/2611.21962v1 </a> </p>
 
-### 63) [2611.17410](https://arxiv.org/abs/2611.17410v1): Astrometric microlensing by isolated black holes in the Roman Galactic Bulge Time Domain Survey
+### 66) [2611.17410](https://arxiv.org/abs/2611.17410v1): Astrometric microlensing by isolated black holes in the Roman Galactic Bulge Time Domain Survey
 
 <p> Zofia Kaczmarek, Peter McGill </p>
 <p>
@@ -694,7 +727,7 @@ Most of the hundred million stellar-mass black holes (BHs) expected in the Milky
 <p> <b> Comments: </b> 12 pages, 7 figures, submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.17410v1"> https://arxiv.org/pdf/2611.17410v1 </a> </p>
 
-### 64) [2611.16546](https://arxiv.org/abs/2611.16546v2): Euclid Data Release 1 (DR1): Calibration strategy and observations
+### 67) [2611.16546](https://arxiv.org/abs/2611.16546v2): Euclid Data Release 1 (DR1): Calibration strategy and observations
 
 <p> Euclid Collaboration, M. Schirmer, K. Paterson, A. Alavi, B. Altieri, P. N. Appleton, N. Auricchio, H. Aussel, R. Azzollini, P. Battaglia, R. Barbier, L. Betancourt, D. R. Boxhoorn, J. Brinchmann, G. Buenadicha, G. P. Candini, J. M. Carrasco, P. Casenove, S. Conseil, Y. Copin, J. -C. Cuillandre, J. E. Davies, S. Davini, S. E. Deustua, J. Dinis, C. Dolding, X. Dupac, S. Dusini, J. Martín-Fleitas, M. Frailis, E. Franceschi, P. -A. Frugier, M. Fumana, L. Gabarra, W. Gillard, P. Gómez-Alvarez, C. Grenet, J. Gracia-Carpio, A. Gregorio, F. Grupp, L. Guzzo, W. G. Hartley, S. Hemmati, O. Herent, J. Hoar, H. Hoekstra, W. Holmes, K. Jahnke, J. J. E. Kajava, F. Keller, R. Kohley, B. Kubik, M. Kümmel, K. Kuijken, C. Laigle, R. Laureijs, V. Le Brun, G. Libet, P. Liebing, T. Maciaszek, R. J. Massey, D. C. Masters, H. J. McCracken, E. Medinaceli, J. Mendes, L. Miller, A. Mora, P. W. Morris, S. Mottet, R. Nakajima, D. Neumann, H. N. Nguyen-Kim, J. W. Nightingale, K. Okumura, S. Paltani, W. J. Percival, G. Polenta, M. Portaluppi, G. D. Racca, M. Radovich, I. Risso, E. Romelli, M. Ruffenach, S. Awan, R. Scaramella, C. Scarlata, M. Schmidt, M. Scodeggio, A. Secroun, G. Seidel, A. D. Short, C. Sirignano, J. Skottfelt, L. C. Smith, F. Soldano, S. Szmolka, M. Talia, A. N. Taylor, I. Tereno, E. A. Valentijn, R. Vavrek, L. M. Gaspar Venancio, G. Verdoes Kleijn, A. Zacchei, S. Andreon, C. Baccigalupi, M. Baldi, A. Balestra, S. Bardelli, A. N. Belikov, R. Bender, A. Biviano, A. Bonchi, E. Branchini, M. Brescia, S. Camera, G. Cañas-Herrera, V. Capobianco, C. Carbone, J. Carretero, F. J. Castander, M. Castellano, G. Castignani, S. Cavuoti, A. Cimatti, C. Colodro-Conde, G. Congedo, C. J. Conselice, L. Conversi, F. Courbin, H. M. Courtois, M. Cropper, A. Da Silva, R. da Silva, H. Degaudenzi, G. De Lucia, H. Dole, F. Dubath, C. A. J. Duncan, S. Escoffier, M. Farina, R. Farinelli, S. Farrens, F. Faustini, S. Ferriol, N. Fourmanoit, S. Galeotta, K. George, B. Gillis, C. Giocoli, B. R. Granett, A. Grazian, S. V. H. Haugan, I. M. Hook, F. Hormuth, A. Hornstrup, M. Huertas-Company, M. Jhabvala, S. Kermiche, A. Kiessling, M. Kunz, H. Kurki-Suonio, A. M. C. Le Brun, D. Le Mignant, S. Ligori, P. B. Lilje, V. Lindholm, I. Lloro, M. Magliocchetti, G. Mainetti, O. Mansutti, S. Marcin, O. Marggraf, K. Markovic, M. Martinelli, N. Martinet, F. Marulli, N. Mauri, S. Mei, M. Melchior, M. Meneghetti, E. Merlin, G. Meylan, P. Monaco, M. Moresco, C. Moretti, L. Moscardini, C. Neissner, R. C. Nichol, S. -M. Niemi, C. Padilla, F. Pasian, V. Pettorino, A. Pezzotta, S. Pires, M. Poncet, L. A. Popa, F. Raison, A. Refregier, A. Renzi, J. Rhodes, G. Riccio, F. Rizzo, M. Roncarelli, C. Rosset, B. Rusholme, R. Saglia, Z. Sakr, A. G. Sánchez, D. Sapone, B. Sartoris, P. Schneider, T. Schrabback, E. Sefusatti, M. Seiffert, E. Sihvola, P. Simon, G. Sirri, L. Stanco, P. Tallada-Crespí, H. I. Teplitz, N. Tessore, S. Toft, R. Toledo-Moreo, F. Torradeflot, A. Tsyganov, I. Tutusaus, L. Valenziano, J. Valiviita, T. Vassallo, A. Veropalumbo, Y. Wang, J. Weller, O. R. Williams, G. Zamorani, F. M. Zerbi, E. Zucca, I. T. Andika, M. Ballardini, P. Bergamini, S. Borgani, E. Bozzo, C. Burigana, R. Cabanac, M. Calabrese, A. Cappi, F. Caro, T. Castro, D. Di Ferdinando, J. A. Escartin Vigo, G. Fabbian, J. García-Bellido, T. Gasparetto, V. Gautard, C. M. Gutierrez, A. Hall, Y. Kang, A. Loureiro, J. Macias-Perez, R. Maoli, R. B. Metcalf, M. Pöntinen, E. Sarpa, V. Scottez, M. Sereno, K. Tanidis, M. Tenti, M. Tucci, M. Viel, M. Wiesmann, J. A. Acevedo Barroso, Y. Akrami, G. Angora, S. Anselmi, M. Archidiacono, G. Aricò, F. Atrio-Barandela, M. Aubert, E. Aubourg, M. Baes, L. Bazzanini, J. R. Bermejo-Climent, D. Bertacca, M. Bethermin, F. Beutler, A. Blanchard, F. Bouchè, M. L. Brown, S. Bruton, A. Calabro, B. Camacho Quevedo, P. Carrilho, C. S. Carvalho, Y. Charles, F. Cogato, T. E. Collett, A. R. Cooray, P. Corcho-Caballero, M. Correnti, B. Csizi, O. Cucciati, T. de Boer, F. De Paolis, G. Desprez, A. Díaz-Sánchez, S. Di Domizio, J. M. Diego, V. Duret, Y. Fang, A. Farina, A. M. N. Ferguson, A. Finoguenov, F. Fontanot, A. Franco, A. Fumagalli, Y. Fu, K. Ganga, R. Gavazzi, E. Gaztanaga, Z. Ghaffari, F. Giacomini, F. Gianotti, G. Gozaliasl, A. Gruppuso, M. Guidi, N. A. Hatch, C. Hernández-Monteagudo, T. Heuberger, H. Hildebrandt, J. Hjorth, M. Jauzac, V. Kansal, D. Karagiannis, J. Kim, C. C. Kirkpatrick, A. Kovács, I. Kova{č}i{ć}, K. Koyama, S. Kruk, M. C. Lam, M. Lattanzi, F. Leclercq, S. Lee, J. Le Graet, L. Legrand, M. Lembo, M. D. Lepinzan, G. Leroy, J. Lesgourgues, T. I. Liaudat, L. Linke, S. J. Liu, G. Maggio, A. Manjón-García, F. Mannucci, F. R. Marleau, C. J. A. P. Martins, M. Miluzio, G. Morgante, S. Nadathur, K. Naidoo, P. Natoli, A. Navarro-Alsina, A. Nersesian, S. Nesseris, L. Nicastro, F. Oppizzi, F. Pace, D. Paoletti, F. Passalacqua, L. Patrizii, C. Pattison, A. Pisani, L. Pizzuti, D. Potter, M. Poulain, G. W. Pratt, S. Quai, G. Rodighiero, W. Roster, M. Sahlén, D. B. Sanders, A. Schneider, D. Sciotti, E. Sellentin, S. Serjeant, F. Shankar, A. Shulevski, R. E. Smith, E. Soubrie, I. Szapudi, G. Testera, R. Teyssier, S. Tosi, A. Troja, C. Uhlemann, M. Urbano, C. Valieri, A. Venhola, D. Vergani, E. Vilenius, S. Vinciguerra, M. von Wietersheim-Kramsta, N. A. Walton, L. Wang, A. H. Wright, H. W. Yeung, L. Zalesky, D. Scott </p>
 <p>
@@ -705,7 +738,7 @@ This paper reviews how Euclid's top-level calibration requirements were translat
 <p> <b> Comments: </b> 43 pages, 18 figures; companion paper of Euclid DR1; revised version with updated reference list and one new figure (interference on NISP detector) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.16546v2"> https://arxiv.org/pdf/2611.16546v2 </a> </p>
 
-### 65) [2611.15166](https://arxiv.org/abs/2611.15166v1): The SDSS-V Black Hole Mapper Reverberation Mapping Project: Short Lags in the COSMOS Field
+### 68) [2611.15166](https://arxiv.org/abs/2611.15166v1): The SDSS-V Black Hole Mapper Reverberation Mapping Project: Short Lags in the COSMOS Field
 
 <p> Zachary Stone, Yue Shen, Scott F. Anderson, Roberto Assef, Franz E. Bauer, W. N. Brandt, Joel R. Brownstein, Megan C. Davis, Jason Dexter, Tom Dwelly, Xiaohui Fan, Catherine J. Grier, Norman A. Grogin, P. B. Hall, Lorena Hernández-García, Keith Horne, Yasaman Homayouni, Anton M. Koekemoer, Dhanesh Krishnarao, Jennifer Li, Diego Mardones-Soto, Mary Loli Martínez-Aldama, Knox Long, Sean Morrison, Leonardo Olivares Latorre, Theodore Pena, B. M. Peterson, Donald P. Schneider, Benny Trakhtenbrot, Matthew J. Temple, Jonathan R. Trump, Qian Yang </p>
 <p>
@@ -716,7 +749,7 @@ We present the first reverberation mapping (RM) measurements in the COSMOS field
 <p> <b> Comments: </b> 18 pages, 8 figures, 2 tables. Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.15166v1"> https://arxiv.org/pdf/2611.15166v1 </a> </p>
 
-### 66) [2611.15056](https://arxiv.org/abs/2611.15056v1): Prospects for probing supermassive binary black holes in strongly lensed active galactic nuclei via microlensing effects
+### 69) [2611.15056](https://arxiv.org/abs/2611.15056v1): Prospects for probing supermassive binary black holes in strongly lensed active galactic nuclei via microlensing effects
 
 <p> Zekun Li, Changshuo Yan, Youjun Lu, Zhiwei Chen </p>
 <p>
@@ -727,7 +760,7 @@ Gravitational microlensing in strongly lensed active galactic nuclei (AGNs) prov
 <p> <b> Comments: </b> 10 pages, 8 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.15056v1"> https://arxiv.org/pdf/2611.15056v1 </a> </p>
 
-### 67) [2611.13181](https://arxiv.org/abs/2611.13181v1): Dust Reverberation Mapping of Low-Mass Active Galactic Nuclei
+### 70) [2611.13181](https://arxiv.org/abs/2611.13181v1): Dust Reverberation Mapping of Low-Mass Active Galactic Nuclei
 
 <p> Chi-Zhuo Wang, Hengxiao Guo, Xue-Bing Wu, Wenwen Zuo, Wanling Liu, Jingbo Sun, Wenke Ren, Shu Wang </p>
 <p>
@@ -738,7 +771,7 @@ We perform a systematic dust reverberation mapping study of low-mass (M_BH~10^6-
 <p> <b> Comments: </b> 29 pages, 14 figures, 5 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.13181v1"> https://arxiv.org/pdf/2611.13181v1 </a> </p>
 
-### 68) [2611.12284](https://arxiv.org/abs/2611.12284v2): A Comprehensive Analysis of the Hα Luminosity Functions at z~ 1.3 and z~ 2.0 in the CANUCS Lensing Fields with JWST NIRISS
+### 71) [2611.12284](https://arxiv.org/abs/2611.12284v2): A Comprehensive Analysis of the Hα Luminosity Functions at z~ 1.3 and z~ 2.0 in the CANUCS Lensing Fields with JWST NIRISS
 
 <p> Qianqiao Zhou, Yuxuan Pang, Xin Wang, Karl Glazebrook, Shengzhe Wang, Hang Zhou, Pengfei Ren, Shamuhawu Hailanhazi, Peter J. Watson, Nicha Leethochawalit, Matthew A. Malkan, Themiya Nanayakkara, Xue-Bing Wu, Hu Zhan </p>
 <p>
@@ -749,7 +782,7 @@ We present Hα luminosity function (LF) measurements at redshifts z~1.3 and z~2.
 <p> <b> Comments: </b> 17 pages, 7 figures, submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.12284v2"> https://arxiv.org/pdf/2611.12284v2 </a> </p>
 
-### 69) [2611.09829](https://arxiv.org/abs/2611.09829v1): Odd Loops: What Structures Can Produce a Parity-Violating Inflationary Trispectrum?
+### 72) [2611.09829](https://arxiv.org/abs/2611.09829v1): Odd Loops: What Structures Can Produce a Parity-Violating Inflationary Trispectrum?
 
 <p> William Ortolá Leonard, Zachary Slepian </p>
 <p>
@@ -760,7 +793,7 @@ Non-Gaussian perturbations generated during inflation can often be described per
 <p> <b> Comments: </b> 13 pages, 2 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.09829v1"> https://arxiv.org/pdf/2611.09829v1 </a> </p>
 
-### 70) [2611.07027](https://arxiv.org/abs/2611.07027v1): Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation
+### 73) [2611.07027](https://arxiv.org/abs/2611.07027v1): Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation
 
 <p> Genesis Community, Alice Shapley, Steven L. Finkelstein, Rachel S. Somerville, James Dunlop, Adriano Fontana, Pascal A. Oesch, Danielle A. Berg, Rachel Bezanson, Maruša Bradač, Gabriel Brammer, Caitlin M Casey, John Chisholm, Emma Curtis-Lake, Mark Dickinson, Xiaohui Fan, Yuichi Harikane, Harley Katz, Pablo G. Pérez-González, Brant E. Robertson, Raffaella Schneider, Abdurro'uf, Angela Adamo, K. Aditya, Jose M. Afonso, Belen Alcalde Pampliega, Hiddo Algera, Omar Almaini, Almudena Alonso-Herrero, Javier Álvarez-Márquez, Ricardo Amorín, Makoto Ando, Jacqueline Antwi-Danso, Lorena Aragüete Riesco, Archana Aravindan, Karla Z. Arellano-Cordova, Flor Denisse Arevalo Gonzalez, Junya Arita, Hakim Atek, Mic Bagley, William M. Baker, Guillermo Barro, Arghyadeep Basu, Andrew J. Battisti, Ryan Begley, Peter Behroozi, Sirio Belli, Samantha Berek, Pietro Bergamini, Davide Bevacqua, Souradeep Bhattacharya, Fuyan Bian, Longji Bing, Laura Bisigello, Torsten Böker, Leindert A. Boogaard, Sownak Bose, Sarah E. I. Bosman, Martin A. Bourne, Gibson B. Bowling, Michael Boylan-Kolchin, Larry D. Bradley, Volker Bromm, Greg L. Bryan, Andrew J Bunker, Denis Burgarella, Emilie Burnham, Cristina Cabello, Corentin Cadiou, Christopher Cain, Antonello Calabro', Riccardo Caleno, Alex J. Cameron, Pedro R. Capelo, Karina Caputi, Timothy Carleton, Adam Carnall, Stefano Carniani, Courtney Carreira, Marco Castellano, Michele Catone, Karin Cescon, Anirban Chakraborty, Jaclyn Champagne, Tsang Keung Chan, Chandana Chandrashekhar, Stéphane Charlot, Owen Chase, Yingjie Cheng, Chloe M. Cheng, Hyunseop Choi, Sunmyon Chon, Nicholas Choustikov, Katherine Chworowsky, Leonardo Clarke, Nikko J. Cleri, R. K. Cochrane, Luis Colina, Benjamin P. Collins, Thomas Connor, Christopher J. Conselice, M. C. Cooper, Ryan A. Cooper, Suchetha Cooray, Carla Cornil-Baïotto, Luca Costantin, Nuno Miguel Andrez de Oliveira Covas, Isa Cox, Weiguang Cui, Fergus Cullen, Mirko Curti, Poulomi Dam, Romeel Davé, Rebecca L. Davies, Kelcey Davis, Maya Debski, Alice Deconto-Machado, Guillaume Desprez, Miroslava Dessauges-Zavadsky, Claudia Di Cesare, Jose M. Diego, Floor van Donkelaar, Callum T. Donnan, Nicole E. Drakos, Qiao Duan, Eiichi Egami, Anna-Christina Eilers, Daniel J. Eisenstein, David Elbaz, Richard Ellis, Gaia Edes Esposito, Andreas L. Faisst, Marion Farcy, Emanuele Paolo Farina, Qinyue Fei, Henry Ferguson, Juan Antonio Fernández Ontiveros, Andrea Ferrara, Anna Ferré-Mateu, Sophia R. Flury, Maximilien Franco, Seiji Fujimoto, Lukas Furtak, Francesco Gabrielli, Samuel Gagnon-Hartman, Prakash Gaikwad, Giovanni Gandolfi, Enrico Garaldi, Ismael García-Bernete, Eric Gawiser, Mauro Giavalisco, Steven Gillman, Giovanni, Giorgia Girardi, Karl Glazebrook, Anniek Gloudemans, Simon C. O. Glover, Nickolay Y. Gnedin, Sebastian Gomez, Mauro González-Otero, Andrea Grazian, Luca Graziani, Jenny E Greene, Thomas R. Greve, Norman A. Grogin, Yicheng Guo, Ansh R. Gupta, Thales A. Gutcke, Martin G. Haehnelt, Aryana Haghjoo, ChangHoon Hahn, Santosh Harish, Pablo Arrabal Haro, Anishya Harshan, Nimish P. Hathi, Evanthia Hatziminaoglou, Calum Hawcroft, Matthew J. Hayes, Kasper E. Heintz, Jakob M. Helton, Aurélien Henry, Michaela Hirschmann, Benne W. Holwerda, Tiger Hsiao, Marc Huertas-Company, Taylor A. Hutchison, Anne Hutter, Patricia Iglesias-Navarro, Felix Martinez, Ryota Ikeda, Kohei Inayoshi, Akio Inoue, Kei Ito, Lucy R. Ivey, Kartheik Iyer, Takuma Izumi, Mathilde Jauzac, Junehyoung Jeon, Tae Bong Jeong, Christian Kragh Jespersen, Shuowen Jin, Gareth C Jones, Tucker Jones, Brenda L. Jones, Stephanie Juneau, Intae Jung, Ignas Juodžbalis, Darshan Kakkad, Jeyhan S. Kartaltepe, Shreya Karthikeyan, Gourav Khullar, Taysun Kimm, Tomokazu Kiyota, Dale Kocevski, Anton M. Koekemoer, Vasily Kokorev, Mitsuru Kokubo, Hyunsu Kong, Sophie Koudmani, Mariska Kriek, Nimisha Kumari, Haruka Kusakabe, Alvaro Labiano, Erini Lambrides, Ivanna Langan, Danial Langeroodi, Andrea Lapi, Muhammad Latif, Khee-Gan Lee, Joohyun Lee, Joel Leja, Gene C. K. Leung, Ho-Hin Leung, Zi-Jian Li, Mingyu Li, Yongming Liang, Yongming Liang, Xiaojing Lin, Weizhe Liu, Yuankang Liu, Mario Llerena, Federica Loiacono, Arianna S. Long, Christopher C. Lovell, Ting-Yi Lu, Alessandro Lupi, Georgios Magdis, Umberto Maio, Matthew Malkan, Filippo Mannucci, Rui Marques-Chaves, Sergio Martin-Alvarez, Zorayda Martinez, Nicholas S. Martis, Sara Mascia, Richard Massey, Jorryt Matthee, Lucio Mayer, Elizabeth J. McGrath, Derek J. McLeod, Shyam H Menon, Emiliano Merlin, Andrei Mesinger, Romain A. Meyer, Mar Mezcua, Iker Millan-Irigoyen, Takahiro Morishita, Takashi Moriya, Lauro Moscardini, Julian B. Munoz, Kentaro Nagamine, Yurina Nakazato, Themiya Nanayakkara, Lorenzo Napolitano, Desika Narayanan, Olof Nebrin, Dylan Nelson, Ivan Nikolić, Gaël Noirot, Pierre Ocvirk, Kazuyuki Omukai, Yoshiaki Ono, Masafusa Onoue, Katherine Ormerod, Göran Östlin, Masami Ouchi, Fabio Pacucci, Anthony Pahl, Zhiwei Pan, Richard Pan, Casey Papovich, Robert Pascalau, Yingjie Peng, Laura Pentericci, Borja Pérez-Díaz, Elia Pizzati, Ava Polzin, Francesca Pozzi, Sedona H. Price, Maria Pudoka, Louis Quilley, Marc Rafelski, Raunaq Singh Rai, John Regan, Eniko Regos, Marta Reina-Campos, Martin P. Rey, Massimo Ricotti, Pierluigi Rinaldi, Daniel Roberts, Guido Roberts-Borsani, Giulia Rodighiero, Francisco Rodríguez Montero, William Roper, Lucie E. Rowland, Tirthankar Roy Choudhury, Elka Rusta, R. E. Ryan, Kanak Saha, Bahareh S. Salmasi, Stefania Salvadori, Rasha M. Samir, Jenna Samuel, Ryan L. Sanders, Paola Santini, Daniel Schaerer, Jan-Torge Schindler, Dominik R. G. Schleicher, Francesco Shankar, Paul Shapiro, Xuejian Shen, Yue Shen, Irene Shivaei, Maddie Silcock, Robert Simcoe, Charlotte Simmonds, Raymond C. Simons, Renske Smit, Thomas M. Stanton, Elizabeth R Stanway, Mauro Stefanon, Massimo Stiavelli, Maria C. Straight, Amber Straughn, Yuma Sugahara, Yang Sun, Guochao Sun, Sandro Tacchella, Margherita Talia, Yoichi Tamura, Takumi Tanaka, Masayuki Tanaka, Maxime Tarrasse, Anthony J. Taylor, Elizabeth Taylor, Wei Leong Tee, Chamilla Terp, Dewachter Tim, Yoshiki Toba, Daisuke Toyouchi, Alberto Traina, Benny Trakhtenbrot, Michele Trenti, Tommaso Treu, Nikolaos Triantafyllou, Alessandro Trinca, Roberta Tripodi, Jonathan R. Trump, Takafumi Tsukui, Jack C. Turner, Hannah Übler, Hideki Umehata, Anavi Uppal, Eros Vanzella, Alessandra Venditti, Giacomo Venturi, Enrico Veraldi, Aswin P Vijayan, Natalia C. Villanueva, Fabio Vito, Mark Vogelsberger, Marta Volonteri, Benedetta Vulcani, Fabian Walter, Feige Wang, Tao Wang, Bingjie Wang, John R. Weaver, Arjen van der Wel, Andrew Weldon, Katherine E. Whitaker, Stephen Wilkins, Hayley Williams, Christopher N. A. Willmer, Rogier Windhorst, John H. Wise, Eden Wise, Joris Witstok, Ian E. Wolter, Zihao Wu, Yunjing Wu, Po-Feng Wu, Mengyuan Xiao, Haojing Yan, Hiroto Yanagisawa, Jinyi Yang, Guang Yang, L. Y. Aaron Yung, Erik Zackrisson, Tommaso Zana, Anita Zanella, Zijian Zhang, Huanian Zhang, Saiyang Zhang, Hao Zhang, Haowen Zhang, Roy J. Zhao, Dazhi Zhou, Yongda Zhu, Ming-Yang Zhuang, Adi Zitrin </p>
 <p>
@@ -771,7 +804,7 @@ The Genesis Initiative is an extragalactic community-wide effort to coordinate w
 <p> <b> Comments: </b> The Genesis Initiative (https://www.jwst-genesis.com) is an extragalactic community-wide effort to coordinate white papers in response to the STScI MCT concept call. This framing white paper, with two companion Genesis theory white papers, sets the stage for MCT programs and has been submitted to STScI </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.07027v1"> https://arxiv.org/pdf/2611.07027v1 </a> </p>
 
-### 71) [2611.05535](https://arxiv.org/abs/2611.05535v2): On the Detectability of Compact Multi-Planet Systems via Gravitational Microlensing
+### 74) [2611.05535](https://arxiv.org/abs/2611.05535v2): On the Detectability of Compact Multi-Planet Systems via Gravitational Microlensing
 
 <p> Stephen R. Kane </p>
 <p>
@@ -782,7 +815,7 @@ Compact multi-planet systems orbiting ultracool dwarfs, such as TRAPPIST-1, may 
 <p> <b> Comments: </b> 18 pages, 6 figures, 2 tables, accepted for publication in PASP </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.05535v2"> https://arxiv.org/pdf/2611.05535v2 </a> </p>
 
-### 72) [2611.03497](https://arxiv.org/abs/2611.03497v1): Multiprobe strategies for Kinematic Lensing with the Roman Space Telescope High Latitude Wide Area Survey
+### 75) [2611.03497](https://arxiv.org/abs/2611.03497v1): Multiprobe strategies for Kinematic Lensing with the Roman Space Telescope High Latitude Wide Area Survey
 
 <p> Yu-Hsiu Huang, Jiachuan Xu, Tim Eifler, Elisabeth Krause, Spencer Everett, Fabian Hervas-Peters, Pranjal R. S., Eric Huff, Yan Xiang Lai </p>
 <p>
@@ -793,7 +826,7 @@ In its latest design, the High Latitude Wide Area Survey (HLWAS) Medium Tier com
 <p> <b> Comments: </b> 17 pages, 13 figures, 4 tables. Prepared for submission to PRD. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.03497v1"> https://arxiv.org/pdf/2611.03497v1 </a> </p>
 
-### 73) [2611.02326](https://arxiv.org/abs/2611.02326v1): Harmonic Angular Mapping Method for Binary Microlensing Grid Search
+### 76) [2611.02326](https://arxiv.org/abs/2611.02326v1): Harmonic Angular Mapping Method for Binary Microlensing Grid Search
 
 <p> Kansuke Nunota </p>
 <p>
@@ -804,7 +837,7 @@ Searching for binary-lens microlensing solutions is computationally demanding be
 <p> <b> Comments: </b> 10 pages, 6 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.02326v1"> https://arxiv.org/pdf/2611.02326v1 </a> </p>
 
-### 74) [2611.00415](https://arxiv.org/abs/2611.00415v1): A multiprobe ΛCDM consistency analysis with gravitational-wave standard sirens
+### 77) [2611.00415](https://arxiv.org/abs/2611.00415v1): A multiprobe ΛCDM consistency analysis with gravitational-wave standard sirens
 
 <p> T. M. C. Abbott, M. Aguena, F. Andrade-Oliveira, S. Avila, D. Bacon, D. Brooks, H. Camacho, R. Camilleri, G. Campailla, A. Carnero Rosell, J. Carretero, R. Cawthon, C. Chang, L. N. da Costa, M. E. da Silva Pereira, S. Desai, H. T. Diehl, P. Doel, A. Ferté, D. L. Hollowood, K. Honscheid, D. Huterer, D. Laghi, S. Lee, S. MacBride, J. L. Marshall, I. McMahon, J. Mena-Fernández, R. Miquel, J. Muir, J. Myles, R. L. C. Ogando, A. A. Plazas Malagón, J. Prat, M. Rodríguez-Monroy, R. Rosenfeld, S. Samuroff, E. Sanchez, D. Sanchez-Cid, I. Sevilla-Noarbe, M. Soares-Santos, E. Suchyta, M. E. C. Swanson, V. Vikram, N. Weaverdyck, J. Weller, M. Yamamoto </p>
 <p>
@@ -815,7 +848,7 @@ Multi-messenger cosmology offers an independent path to stress-test the ΛCDM mo
 <p> <b> Comments: </b> 7 pages, 3 figures, 3 tables. Submitted to A&A Letters </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2611.00415v1"> https://arxiv.org/pdf/2611.00415v1 </a> </p>
 
-### 75) [2610.40534](https://arxiv.org/abs/2610.40534v1): The IRAC Distant Cluster Survey
+### 78) [2610.40534](https://arxiv.org/abs/2610.40534v1): The IRAC Distant Cluster Survey
 
 <p> Karolina Garcia, Anthony H. Gonzalez, Mark Brodwin, Peter Eisenhardt, Tyler George, Nadia Hansen, S. A. Stanford, Daniel Stern, Khunanon Thongkham, Ariane Trudeau, Michael J. I. Brown, Buell T. Jannuzi </p>
 <p>
@@ -826,7 +859,7 @@ We present the Infrared Array Camera (IRAC) Distant Cluster Survey (IDCS), a cat
 <p> <b> Comments: </b> Submitted to ApJ. Full catalog available as machine-readable table </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.40534v1"> https://arxiv.org/pdf/2610.40534v1 </a> </p>
 
-### 76) [2610.40341](https://arxiv.org/abs/2610.40341v1): Cosmological lensing as a jump process
+### 79) [2610.40341](https://arxiv.org/abs/2610.40341v1): Cosmological lensing as a jump process
 
 <p> Galymzhan Baltabay, Ville Vaskonen </p>
 <p>
@@ -837,7 +870,7 @@ We develop a jump-process formalism for the probability density function (PDF) o
 <p> <b> Comments: </b> 9 pages, 5 figures. Emulator: https://github.com/baltabaygal/flumen. Numerical solver: https://github.com/baltabaygal/sGL_analytic </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.40341v1"> https://arxiv.org/pdf/2610.40341v1 </a> </p>
 
-### 77) [2610.39094](https://arxiv.org/abs/2610.39094v2): The Korean Space Telescope (KST): A Dedicated Space Observatory for the Dark Universe
+### 80) [2610.39094](https://arxiv.org/abs/2610.39094v2): The Korean Space Telescope (KST): A Dedicated Space Observatory for the Dark Universe
 
 <p> M. James Jee, Ho Seong Hwang, Dongwook Lim, Minjin Kim, Myungshin Im, Sungwook E. Hong, Ho-Gyu Lee, Soung-Chul Yang, David Parkinson, Arman Shafieloo, Jun-Qian Jiang, Haeng Pal Heo, Dongok Ryu, Hagyong Kihm, Hyung Yun Noh, Wooyong Kang, Youngsun Kim </p>
 <p>
@@ -848,7 +881,7 @@ The Korean Space Telescope (KST) is a next-generation 1.4-meter wide-field space
 <p> <b> Comments: </b> 56 pages, 21 figures, 11 tables. White paper for the Korean Space Telescope (KST). Submitted to the Journal of the Korean Astronomical Society (JKAS) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.39094v2"> https://arxiv.org/pdf/2610.39094v2 </a> </p>
 
-### 78) [2610.36040](https://arxiv.org/abs/2610.36040v1): The Stellar Populations of Resolved Galaxies
+### 81) [2610.36040](https://arxiv.org/abs/2610.36040v1): The Stellar Populations of Resolved Galaxies
 
 <p> Daniel R. Weisz, Alessandro Savino, Evan D. Skillman </p>
 <p>
@@ -859,7 +892,7 @@ The study of galaxies outside the Milky Way using observations of resolved stell
 <p> <b> Comments: </b> Invited Review. Accepted for publication in Physics Reports. 221 pages (115 main text, 46 appendices, 60 references), 36 figures. Movie of Fig. 7 at https://doi.org/10.5281/zenodo.23627360 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.36040v1"> https://arxiv.org/pdf/2610.36040v1 </a> </p>
 
-### 79) [2610.34441](https://arxiv.org/abs/2610.34441v1): Theoretical Pulsation Properties of RR Lyrae and Type II Cepheids in the JWST and Roman photometric systems
+### 82) [2610.34441](https://arxiv.org/abs/2610.34441v1): Theoretical Pulsation Properties of RR Lyrae and Type II Cepheids in the JWST and Roman photometric systems
 
 <p> M. Marconi, R. Molinaro, A. Bhardwaj, I. Musella, V. Ripepi, E. Trentin, G. De Somma, T. Sicignano, M. Deka, M. Gholami, E. Luongo, M. Dall Ora, S. Leccia </p>
 <p>
@@ -870,7 +903,7 @@ RR Lyrae (RRL) stars and Type II Cepheids (T2Cs) are key standard candles and tr
 <p> <b> Comments: </b> Accepted for publication on A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.34441v1"> https://arxiv.org/pdf/2610.34441v1 </a> </p>
 
-### 80) [2610.32913](https://arxiv.org/abs/2610.32913v1): Complete Multi-Band Structural Characterization for 10 Million Galaxies in the Hyper Suprime-Cam Wide Survey using Deep Learning
+### 83) [2610.32913](https://arxiv.org/abs/2610.32913v1): Complete Multi-Band Structural Characterization for 10 Million Galaxies in the Hyper Suprime-Cam Wide Survey using Deep Learning
 
 <p> Milind Sarkar, Aritra Ghosh, Andrew Connolly, C. Megan Urry, Andrew Coli, Joshua S. Speagle, Rhythm Shimakawa, Charles Willard, Diego Lockyer </p>
 <p>
@@ -881,7 +914,7 @@ Galaxy structure is wavelength-dependent, as different photometric bands trace d
 <p> <b> Comments: </b> 31 pages, 20 figures, submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.32913v1"> https://arxiv.org/pdf/2610.32913v1 </a> </p>
 
-### 81) [2610.30276](https://arxiv.org/abs/2610.30276v1): Gone Without a Bang: A Search for Failed Core-Collapse Supernovae in ZTF and Predictions for Rubin and Roman
+### 84) [2610.30276](https://arxiv.org/abs/2610.30276v1): Gone Without a Bang: A Search for Failed Core-Collapse Supernovae in ZTF and Predictions for Rubin and Roman
 
 <p> Shion Murakawa, Paul Draghis, Kevin Burdge, Ore Gottlieb, Aaron Householder, Emma Chickles </p>
 <p>
@@ -892,7 +925,7 @@ The core-collapse of massive stars (≥10 M<sub>&odot;</sub>) usually takes the 
 <p> <b> Comments: </b> 17 pages, 7 figures, submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.30276v1"> https://arxiv.org/pdf/2610.30276v1 </a> </p>
 
-### 82) [2610.29868](https://arxiv.org/abs/2610.29868v1): Evaluating Zero-Shot Anomaly Detection for Identifying Unusual Galaxy Morphologies in CEERS and NGDEEP
+### 85) [2610.29868](https://arxiv.org/abs/2610.29868v1): Evaluating Zero-Shot Anomaly Detection for Identifying Unusual Galaxy Morphologies in CEERS and NGDEEP
 
 <p> T. B. Surakan, J. S. Kartaltepe, R. Pattnaik, C. K. Binu, I. G. Cox, T. Y. Hsiao, R. A. Lucas, F. Pacucci, G. Troiani, L. Y. Aaron Yung </p>
 <p>
@@ -903,7 +936,7 @@ Galaxy morphology out to z~ 6 provides insight into galaxy formation and evoluti
 <p> <b> Comments: </b> 33 pages, 21 figures. Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.29868v1"> https://arxiv.org/pdf/2610.29868v1 </a> </p>
 
-### 83) [2610.27088](https://arxiv.org/abs/2610.27088v1): DDELenS: Tomographic Weak Lensing Simulations with Dynamical Dark Energy
+### 86) [2610.27088](https://arxiv.org/abs/2610.27088v1): DDELenS: Tomographic Weak Lensing Simulations with Dynamical Dark Energy
 
 <p> Shu-Fan Chen, J. Colin Hill, Zoltán Haiman </p>
 <p>
@@ -914,7 +947,7 @@ We present a suite of 128 cosmological simulations in w_0w_aCDM cosmologies with
 <p> <b> Comments: </b> 13 pages, 9 figures. The simulation data will be made publicly available upon acceptance of this manuscript. Comments welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.27088v1"> https://arxiv.org/pdf/2610.27088v1 </a> </p>
 
-### 84) [2610.27076](https://arxiv.org/abs/2610.27076v1): Balmer breaks in accreting super-massive black hole binaries
+### 87) [2610.27076](https://arxiv.org/abs/2610.27076v1): Balmer breaks in accreting super-massive black hole binaries
 
 <p> Christopher Tiede, Zoltan Haiman </p>
 <p>
@@ -925,7 +958,7 @@ We show that truncated circumbinary accretion disks around super-massive black h
 <p> <b> Comments: </b> Main text (+ Appendix): 9 (11) pages, 4 (5) figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.27076v1"> https://arxiv.org/pdf/2610.27076v1 </a> </p>
 
-### 85) [2610.25909](https://arxiv.org/abs/2610.25909v1): Constraints on the Cosmic Expansion Rate Using the DECam Local Volume Exploration Survey and the Fifth Gravitational Wave Transient Catalog
+### 88) [2610.25909](https://arxiv.org/abs/2610.25909v1): Constraints on the Cosmic Expansion Rate Using the DECam Local Volume Exploration Survey and the Fifth Gravitational Wave Transient Catalog
 
 <p> Sean Patrick MacBride, Isaac McMahon, Danny Laghi, David Sánchez-Cid, Felipe Andrade-Oliveira, Marcelle Soares-Santos, Maciej Bilicki, Sarah Ferraiuolo, Surhud More, Rachel Gray, Gergely Dálya </p>
 <p>
@@ -936,7 +969,7 @@ Gravitational-wave standard sirens provide a calibration-free measure of distanc
 <p> <b> Comments: </b> 9 Pages, 6 Figures, 2 Tables, Submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.25909v1"> https://arxiv.org/pdf/2610.25909v1 </a> </p>
 
-### 86) [2610.24066](https://arxiv.org/abs/2610.24066v1): Extending SOMPZ beyond Spectroscopic Coverage for Roman Weak Lensing
+### 89) [2610.24066](https://arxiv.org/abs/2610.24066v1): Extending SOMPZ beyond Spectroscopic Coverage for Roman Weak Lensing
 
 <p> Yufei Zhen, Chun-Hao To, Boyan Yin, Junzhou Zhang, Chihway Chang, Finian Ashmead, Brett H. Andrews, Daniel C. Masters, Jeffrey A. Newman, Tianqing Zhang </p>
 <p>
@@ -947,7 +980,7 @@ Precision weak lensing cosmology requires accurate galaxy redshift distributions
 <p> <b> Comments: </b> 17 pages, 11 figures. Comments welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.24066v1"> https://arxiv.org/pdf/2610.24066v1 </a> </p>
 
-### 87) [2610.22766](https://arxiv.org/abs/2610.22766v1): Dust in Galaxies at z=10-15: Attenuation and Re-emission Predictions from the FirstLight Simulations
+### 90) [2610.22766](https://arxiv.org/abs/2610.22766v1): Dust in Galaxies at z=10-15: Attenuation and Re-emission Predictions from the FirstLight Simulations
 
 <p> Yurina Nakazato, Akio K. Inoue, Rachel S. Somerville, Daisuke Toyouchi, Kosei Matsumoto, Daniel Ceverino </p>
 <p>
@@ -958,7 +991,7 @@ Dust masses and grain properties in z&gt;10 galaxies remain poorly constrained, 
 <p> <b> Comments: </b> 30 pages, submitted to ApJ on October 15, 2026. The main results are presented in Figures 9, 11, and 16. Comments are welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.22766v1"> https://arxiv.org/pdf/2610.22766v1 </a> </p>
 
-### 88) [2610.19598](https://arxiv.org/abs/2610.19598v1): Cosmology with strong gravitational lenses
+### 91) [2610.19598](https://arxiv.org/abs/2610.19598v1): Cosmology with strong gravitational lenses
 
 <p> Tommaso Treu </p>
 <p>
@@ -969,7 +1002,7 @@ Three of the most pressing open questions in cosmology &ndash; the nature of dar
 <p> <b> Comments: </b> Reviews of Modern Physics, invited article; 59 pages, 32 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.19598v1"> https://arxiv.org/pdf/2610.19598v1 </a> </p>
 
-### 89) [2610.17212](https://arxiv.org/abs/2610.17212v1): MRI Turbulence versus α-Viscosity in Circumbinary Disks: Implications for Gravitational-Wave Dephasing and Accretion Variability
+### 92) [2610.17212](https://arxiv.org/abs/2610.17212v1): MRI Turbulence versus α-Viscosity in Circumbinary Disks: Implications for Gravitational-Wave Dephasing and Accretion Variability
 
 <p> Mudit Garg, Yan-Fei Jiang </p>
 <p>
@@ -980,7 +1013,7 @@ Our understanding of gas torques on massive black hole binaries (MBHBs) relies o
 <p> <b> Comments: </b> 16 pages, 11 figures. Submitted to ApJ. Comments Welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.17212v1"> https://arxiv.org/pdf/2610.17212v1 </a> </p>
 
-### 90) [2610.13942](https://arxiv.org/abs/2610.13942v2): OGLE-2016-BLG-0523: A Low-mass Brown Dwarf or super-Jupiter in a &gt;100 au Orbit
+### 93) [2610.13942](https://arxiv.org/abs/2610.13942v2): OGLE-2016-BLG-0523: A Low-mass Brown Dwarf or super-Jupiter in a &gt;100 au Orbit
 
 <p> Hongjing Yang, Weicheng Zang, Yoon-Hyun Ryu, Andrzej Udalski, Yuchen Tang, Michael D. Albrow, Sun-Ju Chung, Andrew Gould, Cheongho Han, Kyu-Ha Hwang, Youn Kil Jung, In-Gu Shin, Yossi Shvartzvald, Jennifer C. Yee, Sang-Mok Cha, Dong-Jin Kim, Hyoun-Woo Kim, Seung-Lee Kim, Chung-Uk Lee, Dong-Joo Lee, Yongseok Lee, Byeong-Gon Park, Richard W. Pogge, Przemek Mróz, Michał K. Szymański, Jan Skowron, Radoslaw Poleski, Igor Soszyński, Paweł Pietrukowicz, Szymon Kozłowski, Krzysztof A. Rybicki, Patryk Iwanek, Krzysztof Ulaczyk, Marcin Wrona, Mariusz Gromadzki, Mateusz J. Mróz, Jiyuan Zhang, Shude Mao, Hongyu Li, Qiyue Qian </p>
 <p>
@@ -991,7 +1024,7 @@ To search for very wide-orbit binary-lens events, we cross-match microlensing ev
 <p> <b> Comments: </b> Accepted for publication in ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.13942v2"> https://arxiv.org/pdf/2610.13942v2 </a> </p>
 
-### 91) [2610.12259](https://arxiv.org/abs/2610.12259v1): An analytical model for non-local stochastic field-level galaxy bias on the sphere
+### 94) [2610.12259](https://arxiv.org/abs/2610.12259v1): An analytical model for non-local stochastic field-level galaxy bias on the sphere
 
 <p> Maximilian von Wietersheim-Kramsta, Nicolas Tessore, Benjamin Joachimi, Qianjun Hang, Niall Jeffrey, Joop Schaye </p>
 <p>
@@ -1002,7 +1035,7 @@ We present the `Bias of Overdensities in Large-scale Tracers on the Sphere' (BOL
 <p> <b> Comments: </b> 20 pages, 16 figures. Submitted to Monthly Notices of the Royal Astronomical Society </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.12259v1"> https://arxiv.org/pdf/2610.12259v1 </a> </p>
 
-### 92) [2610.12100](https://arxiv.org/abs/2610.12100v1): A New Era for Supernova Science with the James Webb Space Telescope
+### 95) [2610.12100](https://arxiv.org/abs/2610.12100v1): A New Era for Supernova Science with the James Webb Space Telescope
 
 <p> Justin Pierel, David Coulter, Christa DeCoursey, James DerKacy, Ori Fox, Melissa Shahbandeh, Matthew Siebert, Michael Engesser, Conor Larison, Thomas Moore, Armin Rest, Rodrigo Angulo, Michael Dulude, Eiichi Egami, Massimo Griggio, Mitchell Karmen, Xiaolong Li, Estefania Padilla Gonzalez, Koji Shukawa, Louis-Gregory Strolger </p>
 <p>
@@ -1013,7 +1046,7 @@ Supernovae (SNe) are excellent probes of the physical, chemical, and cosmologica
 <p> <b> Comments: </b> Focus point special issue </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.12100v1"> https://arxiv.org/pdf/2610.12100v1 </a> </p>
 
-### 93) [2610.08903](https://arxiv.org/abs/2610.08903v1): Extreme Stellar Death and Galaxy Feedback at z = 2: A Rest-frame Ultraviolet Characterization of the Strongly Lensed Superluminous Supernova 2025wny
+### 96) [2610.08903](https://arxiv.org/abs/2610.08903v1): Extreme Stellar Death and Galaxy Feedback at z = 2: A Rest-frame Ultraviolet Characterization of the Strongly Lensed Superluminous Supernova 2025wny
 
 <p> Willem B. Hoogendam, David O. Jones, Christopher J. Storfer, Luca Izzo, Kyle W. Davis, Miranda Y. Kong, Katie Auchettl, Aadya Agrawal, David R. Aguilera-Dena, Kenneth C. Chambers, Siyuan Chen, Thomas de Boer, Ryan J. Foley, Matthew Grayling, Jason T. Hinkle, Jens Hjorth, Mark E. Huber, Chien-Cheng Lin, Thomas B. Lowe, Eugene A. Magnier, Kaisey S. Mandel, C. Tanner Murphey, Gautham Narayan, Gregory S. H. Paek, Kishore C. Patra, Haille M. L. Perkins, Armin Rest, Benjamin J. Shappee, Richard J. Wainscoat </p>
 <p>
@@ -1024,7 +1057,7 @@ We present photometric and spectroscopic follow-up observations of the strongly-
 <p> <b> Comments: </b> 27 pages, 17 figures. To be submitted to AAS Journals </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.08903v1"> https://arxiv.org/pdf/2610.08903v1 </a> </p>
 
-### 94) [2610.07182](https://arxiv.org/abs/2610.07182v1): Spectroscopic Confirmation of the Milky Way Satellites Boötes V and Leo Minor I and the LMC Satellite DELVE 2: Three Small Ultra-Faint Dwarf Galaxies
+### 97) [2610.07182](https://arxiv.org/abs/2610.07182v1): Spectroscopic Confirmation of the Milky Way Satellites Boötes V and Leo Minor I and the LMC Satellite DELVE 2: Three Small Ultra-Faint Dwarf Galaxies
 
 <p> W. Cerny, M. Geha, J. D. Simon, T. S. Li, A. B. Pace, R. P. van der Marel, N. Kallivayalil, A. P. Ji, A. Drlica-Wagner, D. Crnojević, G. Limberg, N. E. D. Noël, A. H. Riley, D. J. Sand, G. S. Stringfellow, Y. Choi, P. S. Ferguson, C. E. Martínez-Vázquez, P. Massana, G. E. Medina, B. Mutlu-Pakdil, J. D. Sakowska, C. Y. Tan, A. K. Vivas, J. Bruce </p>
 <p>
@@ -1035,7 +1068,7 @@ We present the first multi-object spectroscopy of Boötes V, Leo Minor I, and DE
 <p> <b> Comments: </b> 26 pages, 13 Figures, 6 tables. To be submitted to the Open Journal of Astrophysics. Member catalogs available on Zenodo: https://doi.org/10.5281/zenodo.23045325 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.07182v1"> https://arxiv.org/pdf/2610.07182v1 </a> </p>
 
-### 95) [2610.07152](https://arxiv.org/abs/2610.07152v1): Uncovering the Physical Origins of Black Holes in the Milky Way for Astronomical Surveys
+### 98) [2610.07152](https://arxiv.org/abs/2610.07152v1): Uncovering the Physical Origins of Black Holes in the Milky Way for Astronomical Surveys
 
 <p> Ilia Kiato, Pierson Lipschultz, Vicky Kalogera, Jeff J. Andrews, Max M. Briel, Abhishek Chattaraj, Seth Gossage, Philipp M. Srivastava </p>
 <p>
@@ -1046,7 +1079,7 @@ The observational landscape of stellar-mass black holes (BHs) in the Milky Way i
 <p> <b> Comments: </b> Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.07152v1"> https://arxiv.org/pdf/2610.07152v1 </a> </p>
 
-### 96) [2610.03447](https://arxiv.org/abs/2610.03447v1): Dark Energy Survey Year 6 Results: fast and interpretable posterior predictive checks for correlated cosmic probes
+### 99) [2610.03447](https://arxiv.org/abs/2610.03447v1): Dark Energy Survey Year 6 Results: fast and interpretable posterior predictive checks for correlated cosmic probes
 
 <p> C. Doux, J. Muir, A. Ferté, M. Raveri, D. Sanchez Cid, N. Weaverdyck, E. J. Baxter, W. d'Assignies, T. Karwal, A. Amon, D. Anbajagane, F. Andrade-Oliveira, M. R. Becker, J. Blazek, A. Carnero Rosell, C. Chang, J. M. Coloma-Nadal, M. Crocce, J. DeRose, S. Dodelson, G. Giannini, E. Krause, E. Legnani, N. MacCrann, J. Mena-Fernández, A. Porredon, J. Prat, C. Preston, M. Rodriguez-Monroy, P. Rogozenski, R. Rosenfeld, S. Samuroff, E. Sanchez, I. Sevilla-Noarbe, M. Soares-Santos, C. To, M. A. Troxel, M. Yamamoto, B. Yin, J. Zuntz, S. Allam, M. Aguena, D. Bacon, D. Brooks, R. Camilleri, R. Cawthon, L. N. da Costa, S. Desai, P. Doel, K. Glazebrook, K. Honscheid, D. Huterer, K. Kuehn, J. L. Marshall, R. Miquel, M. Paterno, A. A. Plazas Malagón, M. Smith, E. Suchyta, D. L. Tucker, V. Vikram, J. Weller </p>
 <p>
@@ -1057,7 +1090,7 @@ We present a fast and numerically stable framework for conducting posterior pred
 <p> <b> Comments: </b> 19 pages, 6 figures, 2 tables. Submitted to the Open Journal of Astrophysics. Code publicly available at https://github.com/des-science/y6-ppd-public/ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.03447v1"> https://arxiv.org/pdf/2610.03447v1 </a> </p>
 
-### 97) [2610.02315](https://arxiv.org/abs/2610.02315v1): Point spread function requirements for dark matter subhalo detection with the Habitable Worlds Observatory
+### 100) [2610.02315](https://arxiv.org/abs/2610.02315v1): Point spread function requirements for dark matter subhalo detection with the Habitable Worlds Observatory
 
 <p> Georgios N. Vassilakis, Susan F. Redmond, Jason D. Rhodes, Richard J. Massey, Qiuhan He </p>
 <p>
@@ -1068,7 +1101,7 @@ Different theories of dark matter predict different populations and morphologies
 <p> <b> Comments: </b> 16 pages, 8 figures. Submitted to RAS Techniques and Instruments </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2610.02315v1"> https://arxiv.org/pdf/2610.02315v1 </a> </p>
 
-### 98) [2609.37960](https://arxiv.org/abs/2609.37960v1): Constraining exoplanet population parameters with Kepler and simulation-based inference
+### 101) [2609.37960](https://arxiv.org/abs/2609.37960v1): Constraining exoplanet population parameters with Kepler and simulation-based inference
 
 <p> Chloé Padois, Friedrich Anders, Daniel del Ser </p>
 <p>
@@ -1079,7 +1112,7 @@ In the context of the rapidly growing field of galactic exoplanet population stu
 <p> <b> Comments: </b> To appear in the Proceedings of the IAU Symposium 408, 6 pages, 4 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.37960v1"> https://arxiv.org/pdf/2609.37960v1 </a> </p>
 
-### 99) [2609.36673](https://arxiv.org/abs/2609.36673v1): A Bayesian Inference Framework for Binary Lens Events Fully Incorporating Higher-Order Effects
+### 102) [2609.36673](https://arxiv.org/abs/2609.36673v1): A Bayesian Inference Framework for Binary Lens Events Fully Incorporating Higher-Order Effects
 
 <p> Kansuke Nunota, Kento Masuda </p>
 <p>
@@ -1090,7 +1123,7 @@ Higher-order effects, such as microlensing parallax and lens orbital motion, are
 <p> <b> Comments: </b> 24 pages, 5 figures, 2 tables; accepted for publication in The Astronomical Journal </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.36673v1"> https://arxiv.org/pdf/2609.36673v1 </a> </p>
 
-### 100) [2609.36355](https://arxiv.org/abs/2609.36355v1): Probing Baryons with the Kinematic Sunyae Zel'dovich Effect and Machine Learning Derived Peculiar Velocities using DESI DR2 and ACT DR6
+### 103) [2609.36355](https://arxiv.org/abs/2609.36355v1): Probing Baryons with the Kinematic Sunyae Zel'dovich Effect and Machine Learning Derived Peculiar Velocities using DESI DR2 and ACT DR6
 
 <p> Yulin Gong, Rachel Bean, Patricio A. Gallardo, Boryana Hadzhiyska, Yun-Hsin Hsu, Jenna Moore, Eve M. Vavagiakis, Nicholas Battaglia, J. Aguilar, S. Ahlen, A. Aviles, F. Beutler, D. Bianchi, D. Brooks, A. Carnero Rosell, T. Claybaugh, A. de la Macorra, Arjun Dey, Biprateep Dey, P. Doel, A. Font-Ribera, J. E. Forero-Romero, E. Gaztañaga, G. Gutierrez, K. Honscheid, S. Juneau, T. Karim, R. Kehoe, D. Kirkby, A. Kremin, O. Lahav, M. Landriau, L. Le Guillou, M. Manera, A. Meisner, R. Miquel, S. Nadathur, J. A. Newman, H. E. Noriega, E. Paillas, N. Palanque-Delabrouille, W. J. Percival, F. Prada, I. Pérez-Ràfols, C. Ravoux, G. Rossi, L. Samushia, E. Sanchez, C. Saulder, D. Schlegel, M. Schubnell, H. Seo, J. Silber, M. Siudek, G. Tarlé, B. A. Weaver, R. Zhou </p>
 <p>
@@ -1101,7 +1134,7 @@ We present novel empirical constraints on average optical depths and gas density
 <p> <b> Comments: </b> 18 pages, 6 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.36355v1"> https://arxiv.org/pdf/2609.36355v1 </a> </p>
 
-### 101) [2609.36092](https://arxiv.org/abs/2609.36092v2): Constraining reionization with persistent homology: a novel summary statistic for wide-field Lyman-α emitter observations
+### 104) [2609.36092](https://arxiv.org/abs/2609.36092v2): Constraining reionization with persistent homology: a novel summary statistic for wide-field Lyman-α emitter observations
 
 <p> Michael M. Wyatt, Nikolaos Triantafyllou, Steven R. Furlanetto, Hiroya Umeda, Samuel Gagnon-Hartman, Andrei Mesinger, Masami Ouchi </p>
 <p>
@@ -1112,7 +1145,7 @@ The spatial clustering of Lyman-α emitters (LAEs) is one of the most promising 
 <p> <b> Comments: </b> 29 pages, 10 figures; updated formatting for submission to JCAP </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.36092v2"> https://arxiv.org/pdf/2609.36092v2 </a> </p>
 
-### 102) [2609.35957](https://arxiv.org/abs/2609.35957v1): LIMFAST. V. Probing Reionization with the Synergy Between 21 cm and Photometric Galaxy Surveys
+### 105) [2609.35957](https://arxiv.org/abs/2609.35957v1): LIMFAST. V. Probing Reionization with the Synergy Between 21 cm and Photometric Galaxy Surveys
 
 <p> Guochao Sun, Adam Lidz, Tzu-Ching Chang, Claude-André Faucher-Giguère, Steven R. Furlanetto, Aritra Kundu, Jordan Mirocha </p>
 <p>
@@ -1123,7 +1156,7 @@ Cross-correlating the 21 cm signal from intergalactic neutral hydrogen with the 
 <p> <b> Comments: </b> 35 pages, 13 figures and 1 table, submitted to JCAP (abstract abridged for arXiv) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.35957v1"> https://arxiv.org/pdf/2609.35957v1 </a> </p>
 
-### 103) [2609.33817](https://arxiv.org/abs/2609.33817v1): Constraining the galaxy-halo connection at z&gt;10 using the neighbors of UV-bright galaxies
+### 106) [2609.33817](https://arxiv.org/abs/2609.33817v1): Constraining the galaxy-halo connection at z&gt;10 using the neighbors of UV-bright galaxies
 
 <p> Ivan Nikolić, Charlotte A. Mason </p>
 <p>
@@ -1134,7 +1167,7 @@ JWST has discovered an overabundance of UV-luminous galaxies compared to extrapo
 <p> <b> Comments: </b> 23 pages, 11 figures. Submitted to A&A. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.33817v1"> https://arxiv.org/pdf/2609.33817v1 </a> </p>
 
-### 104) [2609.30441](https://arxiv.org/abs/2609.30441v1): A tidal disruption event in a quasar at redshift 7.19
+### 107) [2609.30441](https://arxiv.org/abs/2609.30441v1): A tidal disruption event in a quasar at redshift 7.19
 
 <p> S. Fujimoto, Q. Fei, G. B. Brammer, K. Inayoshi, V. Kokorev, L. C. Ho, R. Li, F. Walter, V. Bromm, L. Colina, P. Dayal, S. L. Finkelstein, M. Ginolfi, Z. Liu, G. C. K. Leung, G. E. Magdis, J. Matthee, R. P. Naidu, P. Oesch, M. Onoue, P. G. Pérez-González, D. Watson, J. Álvarez-Márquez, J. Antwi-Danso, Y. Asada, G. Barro, C. M. Casey, J. Chisholm, S. Gillman, R. Marques-Chaves, J. P. U. Fynbo, T. R. Greve, I. Labbe, R. A. Meyer, F. Rizzo, A. Robbins, R. Schneider, C. L. Steinhardt, S. Toft, A. Trinca, F. Valentino, R. Valiante, M. Vestergaard, M. Xiao </p>
 <p>
@@ -1145,7 +1178,7 @@ We report a long-lived nuclear transient in GNz7q, a red quasar at z=7.19 powere
 <p> <b> Comments: </b> 18 pages, 8 (+2) figures, 1 table. Submitted to OJA. Comments are welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.30441v1"> https://arxiv.org/pdf/2609.30441v1 </a> </p>
 
-### 105) [2609.30145](https://arxiv.org/abs/2609.30145v2): CERIDWEN: Fast and Flexible GPU-Accelerated Stellar Population Inference
+### 108) [2609.30145](https://arxiv.org/abs/2609.30145v2): CERIDWEN: Fast and Flexible GPU-Accelerated Stellar Population Inference
 
 <p> Amanda Stoffers, Sandro Tacchella, Benjamin D. Johnson </p>
 <p>
@@ -1156,7 +1189,7 @@ JWST has dramatically increased the number of high-redshift galaxies with high-q
 <p> <b> Comments: </b> 25 pages, 18 figures, 2 tables, plus appendices. Submitted to MNRAS. The package is available at https://github.com/Espe13/ceridwen and via pip install ceridwen </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.30145v2"> https://arxiv.org/pdf/2609.30145v2 </a> </p>
 
-### 106) [2609.29211](https://arxiv.org/abs/2609.29211v1): A Census of Stellar-mass Black Holes in the Milky Way with POPKIN. I. Isolated Black Holes
+### 109) [2609.29211](https://arxiv.org/abs/2609.29211v1): A Census of Stellar-mass Black Holes in the Milky Way with POPKIN. I. Isolated Black Holes
 
 <p> Jian-Guo He, Yong Shao, Yu-Dong Nie, Gui-Yu Wang, Xiao-Tian Xu, Chen Wang, Xiao-Jie Xu, Xiang-Dong Li </p>
 <p>
@@ -1167,7 +1200,7 @@ Gravitational-wave observations have revealed hundreds of stellar-mass black hol
 <p> <b> Comments: </b> 61 pages, 41 figures, 7 tables; submitted to AAS Journals. This paper includes a Python code, POPKIN, that combines population synthesis with stellar kinematics. Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.29211v1"> https://arxiv.org/pdf/2609.29211v1 </a> </p>
 
-### 107) [2609.28821](https://arxiv.org/abs/2609.28821v1): PSFSim: PhySics First Simulations for the Point Spread Function of the Roman Space Telescope
+### 110) [2609.28821](https://arxiv.org/abs/2609.28821v1): PSFSim: PhySics First Simulations for the Point Spread Function of the Roman Space Telescope
 
 <p> Nihar Dalal, Chris Hirata, Charuhas Shiveshwarkar, Anthony Harbo Torres, Chun-Hao To, Elise Moore, Katherine Laliotis, David Kuhtenia, Emily Macbeth </p>
 <p>
@@ -1178,7 +1211,7 @@ We present a new tool for generating simulated point spread functions (PSFs) in 
 <p> <b> Comments: </b> To be submitted to PASJ, comments welcome! (14 pages, 14 figures) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.28821v1"> https://arxiv.org/pdf/2609.28821v1 </a> </p>
 
-### 108) [2609.28420](https://arxiv.org/abs/2609.28420v1): A Search For Stellar-mass Black Holes Via Astrometric Microlensing II: 2012-2015 Keck Candidates
+### 111) [2609.28420](https://arxiv.org/abs/2609.28420v1): A Search For Stellar-mass Black Holes Via Astrometric Microlensing II: 2012-2015 Keck Candidates
 
 <p> Mace J. Huston, Jessica R. Lu, Casey Y. Lam, J. Nijaid Arredondo, Natasha S. Abrams, Shep Brooke, Sage H. Remulla, Eran Ofek, Michael S. Medford, Fatima Abdurrahman, Shrihan Agarwal, Edward Broadberry, Matthew Freeman, Matthew W. Hosek, Siyao Jia, Sean K. Terry, The OGLE Collaboration, :, Andrzej Udalski, Przemek Mroz, Radoslaw Poleski, Jan Skowron, Michal K. Szymanski, Igor Soszynski, Pawel Pietrukowicz, Szymon Kozlowski, Krzysztof Ulaczyk, Krzysztof A. Rybicki, Patryk Iwanek, Marcin Wrona, Mariusz Gromadzki, Mateusz J. Mroz, Michal Malkowski, The MOA Collaboration, :, Fumio Abe, David P. Bennett, Aparna Bhattacharya, Ian A. Bond, Kotaro Daimon, Ryusei Hamada, Yuki Hirao, Shuma Makida, Stela Ishitani Silva, Shota Miyazaki, Yasushi Muraki, Tutumi Nagai, Kansuke Nunota, Ryo Ogawa, Ryunosuke Oishi, Hideaki Ose, Greg Olmschenk, Clement Ranc, Nicholas J. Rattenbury, Yuki K. Satoh, Takahiro Sumi, Daisuke Suzuki, Takuto Tamaoki, Chihiro Ueda, Paul J. Tristram, Aikaterini Vandorou, Hibiki Yama </p>
 <p>
@@ -1189,7 +1222,7 @@ The Milky Way is expected to host ~10^8 stellar-mass black holes with an uncerta
 <p> <b> Comments: </b> submitted to AAS Journals; 32 pages, 12 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.28420v1"> https://arxiv.org/pdf/2609.28420v1 </a> </p>
 
-### 109) [2609.24987](https://arxiv.org/abs/2609.24987v1): EPOCHS-DR2 I: Expanded data release and properties of 6.5&lt;z&lt;16.5 photometrically selected galaxies across NIRCam deep fields covering ~700 arcmin<sup>2</sup> with the galfind software
+### 112) [2609.24987](https://arxiv.org/abs/2609.24987v1): EPOCHS-DR2 I: Expanded data release and properties of 6.5&lt;z&lt;16.5 photometrically selected galaxies across NIRCam deep fields covering ~700 arcmin<sup>2</sup> with the galfind software
 
 <p> Duncan Austin, Christopher J. Conselice, Thomas Harvey, Nathan J. Adams, Louis Quilley, Jordan C. J. D'Silva, Vadim Rusakov, Qiong Li, Lewi Westcott, Caio Goolsby, James Arcidiacono, Kai Madgwick, William J. Roper, Brenda Frye, Norman A. Grogin, Rafael Ortiz, Rogier Windhorst </p>
 <p>
@@ -1200,7 +1233,7 @@ We present the \epochstwo sample of 2452 star forming galaxies at 6.5&lt;z<sub>p
 <p> <b> Comments: </b> 38 pages, 11 figures, 8 tables, Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.24987v1"> https://arxiv.org/pdf/2609.24987v1 </a> </p>
 
-### 110) [2609.24588](https://arxiv.org/abs/2609.24588v2): LATED: Lyα-anchored photometric selection of candidate metal-free and extremely metal-poor star formation from the end of reionisation to cosmic noon
+### 113) [2609.24588](https://arxiv.org/abs/2609.24588v2): LATED: Lyα-anchored photometric selection of candidate metal-free and extremely metal-poor star formation from the end of reionisation to cosmic noon
 
 <p> Mingyu Li, Zheng Cai, Roberto Maiolino, Fuyan Bian, Sijia Cai, Francesco D'Eugenio, Qiao Duan, Eiichi Egami, Xiaohui Fan, Yuki Isobe, Xihan Ji, Gareth C. Jones, Maria Koller, Xiaojing Lin, Boyuan Liu, Christopher C. Lovell, Kimihiko Nakajima, Masami Ouchi, Robert G. Pascalau, Zijin Su, Jan Scholtz, Fengwu Sun, Sandro Tacchella, Hannah Übler, Yunjing Wu, Fujiang Yu, Zijian Zhang </p>
 <p>
@@ -1211,7 +1244,7 @@ Cosmological simulations allow a low-level tail of Population III (Pop III) star
 <p> <b> Comments: </b> 40 pages, 22 figures, 3 tables; submitted to MNRAS; selection criteria and LATED Explorer are available on https://lated.pop3star.com </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.24588v2"> https://arxiv.org/pdf/2609.24588v2 </a> </p>
 
-### 111) [2609.23148](https://arxiv.org/abs/2609.23148v1): Surveying the Universe in 4D: Beating Cosmic Variance with Wide-Field Slitless Spectroscopy from HST, JWST, Euclid, Roman, and Beyond
+### 114) [2609.23148](https://arxiv.org/abs/2609.23148v1): Surveying the Universe in 4D: Beating Cosmic Variance with Wide-Field Slitless Spectroscopy from HST, JWST, Euclid, Roman, and Beyond
 
 <p> Andreea Petric, Gaël Noirot, Stacey Alberts, Russell Ryan, Louis-Gregory Strolger, Vicente Estrada-Carpenter, Mainak Singha, Adrian E. Bayer, Olivier Gilbert, Farhanul Hasan, Mason Huberty, Bingcheng Jin, Xiangyu Jin, Anika Kumar, Kasra Mokhtarpour, Preethi Nair, Eleni Tsiakaliari, Vivian U, Brittany N. Vanderhoof, Arshia Akhtarkavan, Natalia Alvarez-Ibanez, Roman Fernandez Aranda, Tri L. Astraatmadja, Clive Binu, Claire Bolda, Westley Brown, Guillermo Romero Cruz, Mohamed H. Abdullah, Jeremy Favaro, Mason Footh, Helen Fraser, Yuming Fu, Annie Giman, Nicolas Gomez, Massimo Griggio, Peter Gwartney, Aryana Haghjoo, Fabian Hervas-Peters, Jiamu Huang, Sandra Jaison, Jeyhan S. Kartaltepe, Sarah Kendrew, Ivan Kramarenko, Sahana Kumar, Zhaoran Liu, Arianna S. Long, Sangeeta Malhotra, Faezeh Manesh, Jasleen Matharu, Vihang Mehta, Edward M. Molter, Ivelina Momcheva, Zhiwei Pan, Yuxuan Pang, Pallavi Patil, Rachel Plesha, Marc Rafelski, Mitchell Revalski, Jyotika Roychowdhury, Gregory Rudnick, Swetha Sankar, Maya Seagraves, Lu Shen, Sabnam Shrestha, Manuchehr Taghizadeh-Popp, Jo Taylor, Wei Leong Tee, Scott Tompkins, Feige Wang, Xin Wang, Isak Wold, Jerry J. -Y. Zhang, Qianqiao Zhou, Zihao Zuo </p>
 <p>
@@ -1222,7 +1255,7 @@ We summarize strategies, lessons learned, and future directions from the Space T
 <p> <b> Comments: </b> 76pages, 59figures, Summary and individual contributions to the the Space Telescope Science Institute workshop Surveying the Universe in 4D: Beating Cosmic Variance with Wide-Field Slitless Spectroscopy from HST, JWST, Euclid, Roman, and Beyond, held August 24--28, 2026 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.23148v1"> https://arxiv.org/pdf/2609.23148v1 </a> </p>
 
-### 112) [2609.22431](https://arxiv.org/abs/2609.22431v2): Dual Signatures of Bursty Star Formation in High-Redshift UV Luminosity Functions
+### 115) [2609.22431](https://arxiv.org/abs/2609.22431v2): Dual Signatures of Bursty Star Formation in High-Redshift UV Luminosity Functions
 
 <p> Guochao Sun, Claude-André Faucher-Giguère, Steven R. Furlanetto, Adam Lidz </p>
 <p>
@@ -1233,7 +1266,7 @@ The UV luminosity function (UVLF) encodes key information about galaxy formation
 <p> <b> Comments: </b> 14 pages, 7 figures, accepted for publication in ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.22431v2"> https://arxiv.org/pdf/2609.22431v2 </a> </p>
 
-### 113) [2609.16982](https://arxiv.org/abs/2609.16982v1): Pushing HST to the limit: Detection completeness and morphology robustness of faint galaxies in the EGS field
+### 116) [2609.16982](https://arxiv.org/abs/2609.16982v1): Pushing HST to the limit: Detection completeness and morphology robustness of faint galaxies in the EGS field
 
 <p> Limin Lai, Zhao-Yu Li, Chao Ma, Yang Anpin Li, Luis C. Ho, Mingyang Zhuang </p>
 <p>
@@ -1244,7 +1277,7 @@ Reliable catalogs at the faint limit are essential for statistical studies of ga
 <p> <b> Comments: </b> Accepted for publication in A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.16982v1"> https://arxiv.org/pdf/2609.16982v1 </a> </p>
 
-### 114) [2609.15385](https://arxiv.org/abs/2609.15385v1): 2+1 is not 3: Angular bispectrum and Super-Sample Covariance on the light cone
+### 117) [2609.15385](https://arxiv.org/abs/2609.15385v1): 2+1 is not 3: Angular bispectrum and Super-Sample Covariance on the light cone
 
 <p> Fabien Lacasa, Julien Grain </p>
 <p>
@@ -1255,7 +1288,7 @@ Observations of the Large Scale Structure sit on the light cone. Cosmological st
 <p> <b> Comments: </b> 40+34 pages, 6 figures, 2 summary tables for the bispectrum, 1 summary equation for the SSC </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.15385v1"> https://arxiv.org/pdf/2609.15385v1 </a> </p>
 
-### 115) [2609.12158](https://arxiv.org/abs/2609.12158v1): Probabilistic characterization of blending with LSST and application to cluster lensing cosmology
+### 118) [2609.12158](https://arxiv.org/abs/2609.12158v1): Probabilistic characterization of blending with LSST and application to cluster lensing cosmology
 
 <p> Manon Ramel, Cyrille Doux, Marine Kuna, Michel Aguena, Céline Combet, Shuang Liang, Constantin Payerne, Camille Avestruz, Alex I. Malz, Marina Ricci, Nikolina Šarčević, the LSST Dark Energy Science Collaboration </p>
 <p>
@@ -1266,7 +1299,7 @@ Next-generation galaxy surveys, like the Vera C. Rubin Observatory's Legacy Surv
 <p> <b> Comments: </b> 31 pages, 23 figures, 4 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.12158v1"> https://arxiv.org/pdf/2609.12158v1 </a> </p>
 
-### 116) [2609.12040](https://arxiv.org/abs/2609.12040v1): Clustering-based halo mass assignment for high-redshift galaxies: method, validation, and application to JWST
+### 119) [2609.12040](https://arxiv.org/abs/2609.12040v1): Clustering-based halo mass assignment for high-redshift galaxies: method, validation, and application to JWST
 
 <p> Seunghwan Lim, Sandro Tacchella, Sara Saleh, Roberto Maiolino, Lily Whitler, Joop Schaye, Evgenii Chaikin, Carlos S. Frenk, Filip Huško, Alexander J. Richings </p>
 <p>
@@ -1277,7 +1310,7 @@ We present a clustering-based method for inferring halo masses of high-redshift 
 <p> <b> Comments: </b> submitted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.12040v1"> https://arxiv.org/pdf/2609.12040v1 </a> </p>
 
-### 117) [2609.11879](https://arxiv.org/abs/2609.11879v1): Learning JWST. I. A Foundation Model for New Population Discoveries and Morphology-Aware Photometric Redshift Measurements in the JADES Survey
+### 120) [2609.11879](https://arxiv.org/abs/2609.11879v1): Learning JWST. I. A Foundation Model for New Population Discoveries and Morphology-Aware Photometric Redshift Measurements in the JADES Survey
 
 <p> Jiani Ding, Minghao Yue, Yongda Zhu, Xiaohui Fan, Yufeng Luo </p>
 <p>
@@ -1288,7 +1321,7 @@ We present FM-JADES-v1, a self-supervised foundation model for James Webb Space 
 <p> <b> Comments: </b> Submitted </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.11879v1"> https://arxiv.org/pdf/2609.11879v1 </a> </p>
 
-### 118) [2609.10680](https://arxiv.org/abs/2609.10680v1): Emulator-Assisted Calibration of a Semi-Analytic Galaxy Formation Model for the Roman Galaxy Redshift Survey
+### 121) [2609.10680](https://arxiv.org/abs/2609.10680v1): Emulator-Assisted Calibration of a Semi-Analytic Galaxy Formation Model for the Roman Galaxy Redshift Survey
 
 <p> Andrew Robertson, Andrew Benson </p>
 <p>
@@ -1299,7 +1332,7 @@ Mock catalogues for the Roman Galaxy Redshift Survey benefit from galaxy populat
 <p> <b> Comments: </b> 21 pages, 6 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.10680v1"> https://arxiv.org/pdf/2609.10680v1 </a> </p>
 
-### 119) [2609.09026](https://arxiv.org/abs/2609.09026v2): Open Clusters as Laboratories for Cool Star Evolution: Highlights from the Cool Stars 23 Splinter Session
+### 122) [2609.09026](https://arxiv.org/abs/2609.09026v2): Open Clusters as Laboratories for Cool Star Evolution: Highlights from the Cool Stars 23 Splinter Session
 
 <p> Deepak Chahal, Beatrice Caccherano, Edward Gillen, Dario J. Fritzewski, Robin D. Jeffries, Kevin R. Covey, Andrew Boyle, Lyra Cao, Federica Chiti, Alexander Hughes, Leslie Moranta, Natalie R. Myers, Emily K. Pass, Phil Van-Lane, Fábio C. Wanderley, Mackenna L. Wood, Stephanie T. Douglas, David Montes, Loredana Prisinzano </p>
 <p>
@@ -1310,7 +1343,7 @@ Open clusters remain among the most powerful laboratories for calibrating how fu
 <p> <b> Comments: </b> 13 pages, 3 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.09026v2"> https://arxiv.org/pdf/2609.09026v2 </a> </p>
 
-### 120) [2609.08145](https://arxiv.org/abs/2609.08145v1): The Roman eXtreme Deep Field (RXDF)
+### 123) [2609.08145](https://arxiv.org/abs/2609.08145v1): The Roman eXtreme Deep Field (RXDF)
 
 <p> Haojing Yan, Anton M. Koekemoer, Yue Shen, Bangzheng Sun, Norman A. Grogin, Zihao Wu, Christian Kragh Jespersen, Rachel Somerville, Kyoung-Soo Lee, Dale D. Kocevski, Adam J. Burgasser, Pedro H. Bernardinelli, Yicheng Guo, Charles Steinhardt, Xiaohui Fan, Duncan Farrah, Gisella De Rosa, Feige Wang, Jinyi Yang, Lifan Wang, Fengwu Sun, Christopher N. A. Willmer, John David Silverman, Steven L. Finkelstein, Seth H. Cohen, Rolf A. Jansen, Rogier A. Windhorst, Brent M. Smith, Stefano Casertano, Anthony H. Gonzalez, Michael A. Strauss, Ray A. Lucas, Katherine E. Whitaker, Mingyang Zhuang, Rodrigo Angulo, Chloe Aurin, Micaela Bagley, Franz E. Bauer, Jessica M. Berkheimer, Rachel Bezanson, Alejandro S. Borlaff, Rebecca A. A. Bowler, Larry D. Bradley, W. N. Brandt, Denis Burgarella, Timothy Carleton, Delondrae D. Carter, Caitlin M. Casey, Christopher J. Conselice, Kyle W. Cook, Jeff Cooke, David A. Coulter, Tyler Desjardins, Tim Dewachter, Nicole E. Drakos, Simon P. Driver, Qiao Duan, Eiichi Egami, Andreas Faisst, Travis C. Fischer, Adriano Fontana, Ori Fox, Brenda Frye, Yoshinobu Fudamoto, Eric Gawiser, Mauro Giavalisco, Yuichi Harikane, Thomas Harvey, Nimish P. Hathi, Benne W. Holwerda, Taylor Hutchison, Olivier Ilbert, Akio K. Inoue, Lucy R. Ivey, Kartheik Iyer, Mathilde Jauzac, Ignas Juodzbalis, Jeyhan S. Kartaltepe, Daichi Kashino, Susan Kassin, Patrick Kelly, Kotaro Kohno, Stephanie LaMassa, Erini Lambrides, Rebecca Larson, Junyao Li, Zhiyuan Ma, Sangeeta Malhotra, Elizabeth McGrath, Peter Melchior, Marcio Melendez, Hironao Miyatake, Bahram Mobasher, Mireia Montes, Thomas Moore, Takahiro Morishita, Takashi Moriya, Leonidas Moustakas, Rohan Naidu, Rosalia O'Brien, Pascal A. Oesch, Masafusa Onoue, Rafael Ortiz, Masami Ouchi, Robert G. Pascalau, Molly Peeples, Andreea O. Petric, Sara Petty, Justin Pierel, Marc Rafelski, Eniko Regos, Armin Rest, Mitchell Revalski, James Rhoads, Pierluigi Rinaldi, Aaron Robotham, Kate Rowlands, Pablo M. Sanchez-Alarcon, Paola Santini, Alice E. Shapley, Raymond C. Simons, Swara Ravindranath, Takahiro Sumi, Takumi S. Tanaka, Masayuki Tanaka, Scott Tompkins, Christina C. Williams, Edward J. Wollack, John F. Wu, L. Y. Aaron Yung </p>
 <p>
@@ -1321,7 +1354,7 @@ The Roman eXtreme Deep Field (RXDF) program is one of the five General Astrophys
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.08145v1"> https://arxiv.org/pdf/2609.08145v1 </a> </p>
 
-### 121) [2609.06112](https://arxiv.org/abs/2609.06112v1): Shaving the Outskirts of Planetary Systems Probed by Roman via Stellar Flybys
+### 124) [2609.06112](https://arxiv.org/abs/2609.06112v1): Shaving the Outskirts of Planetary Systems Probed by Roman via Stellar Flybys
 
 <p> Donald Liveoak, Tim Hallatt, Sarah Millholland </p>
 <p>
@@ -1332,7 +1365,7 @@ The recently launched Nancy Grace Roman Space Telescope (itRoman) will soon begi
 <p> <b> Comments: </b> 17 pages, 10 figures. submitted to ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.06112v1"> https://arxiv.org/pdf/2609.06112v1 </a> </p>
 
-### 122) [2609.05265](https://arxiv.org/abs/2609.05265v2): Enabling Metallicity Measurements of M-dwarf Microlensing Lenses out to the Galactic Bulge
+### 125) [2609.05265](https://arxiv.org/abs/2609.05265v2): Enabling Metallicity Measurements of M-dwarf Microlensing Lenses out to the Galactic Bulge
 
 <p> Jiyuan Zhang, Gregory Green, Weicheng Zang, Hongjing Yang, Shude Mao </p>
 <p>
@@ -1343,7 +1376,7 @@ We demonstrate that metallicity becomes identifiable for M-dwarf microlensing le
 <p> <b> Comments: </b> 22 pages, 5 figures; revised following referee comments; submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.05265v2"> https://arxiv.org/pdf/2609.05265v2 </a> </p>
 
-### 123) [2609.04385](https://arxiv.org/abs/2609.04385v3): Linking Orbital History to the Quenching of Isolated Dwarf Galaxies
+### 126) [2609.04385](https://arxiv.org/abs/2609.04385v3): Linking Orbital History to the Quenching of Isolated Dwarf Galaxies
 
 <p> Sophia Um, Devontae C. Baxter, Ethan O. Nadler </p>
 <p>
@@ -1354,7 +1387,7 @@ Recent discoveries of isolated dwarf galaxies (M<sub>&sext;</sub>~ 10^7-9~M<sub>
 <p> <b> Comments: </b> 14 pages, 9 figures, published in OJAp, comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.04385v3"> https://arxiv.org/pdf/2609.04385v3 </a> </p>
 
-### 124) [2612.24988](https://arxiv.org/abs/2612.24988v1): Searching for Semi-relativistic Hypervelocity Stars with the Euclid and Roman Space Telescopes
+### 127) [2612.24988](https://arxiv.org/abs/2612.24988v1): Searching for Semi-relativistic Hypervelocity Stars with the Euclid and Roman Space Telescopes
 
 <p> James Guillochon, Abraham Loeb </p>
 <p>
@@ -1365,7 +1398,7 @@ In 2015 we predicted that mergers of massive black hole (MBH) binaries launch st
 <p> <b> Comments: </b> 10 pages, 2 figures. Submitted to The Open Journal of Astrophysics </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2612.24988v1"> https://arxiv.org/pdf/2612.24988v1 </a> </p>
 
-### 125) [2609.00154](https://arxiv.org/abs/2609.00154v2): The promise of self-supervised and active learning for Strong Lens discovery: Astronomaly applied to KiDS
+### 128) [2609.00154](https://arxiv.org/abs/2609.00154v2): The promise of self-supervised and active learning for Strong Lens discovery: Astronomaly applied to KiDS
 
 <p> Margherita Grespan, Aprajita Verma, Michelle Lochner, Koketso Mohale, Verlon Etsebeth, Duncan Bowden </p>
 <p>
@@ -1376,7 +1409,7 @@ Strong gravitational lenses (SGLs) are rare systems whose discovery currently re
 <p> <b> Comments: </b> Accepted for publication in Monthly Notices of the Royal Astronomical Society (MNRAS) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.00154v2"> https://arxiv.org/pdf/2609.00154v2 </a> </p>
 
-### 126) [2609.00113](https://arxiv.org/abs/2609.00113v1): Weighing Little Red Dots with Transient Events
+### 129) [2609.00113](https://arxiv.org/abs/2609.00113v1): Weighing Little Red Dots with Transient Events
 
 <p> Vinh Tran, Xuejian Shen, Oliver Zier, Anna de Graaff, Rohan P. Naidu, Mark Vogelsberger </p>
 <p>
@@ -1387,7 +1420,7 @@ Recent JWST observations have revealed a large population of compact red sources
 <p> <b> Comments: </b> 11 pages, 6 figures, 1 table, submitted to the Astrophysical Journal (ApJ) </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.00113v1"> https://arxiv.org/pdf/2609.00113v1 </a> </p>
 
-### 127) [2609.00033](https://arxiv.org/abs/2609.00033v1): Lynx2030 Science Analysis Group: Final Report
+### 130) [2609.00033](https://arxiv.org/abs/2609.00033v1): Lynx2030 Science Analysis Group: Final Report
 
 <p> Lynx2030 Science Analysis Group, Simon R. Bandler, Laura W. Brenneman, Nico Cappelluti, Daniel Castro, Steven R. Ehlert, W. Peter Maksym, Fabio Pacucci, Scott W. Randall, Grant R. Tremblay, John ZuHone, Steven W. Allen, Antara R. Basu-Zych, Akos Bogdan, Joel N. Bregman, Tamta Burduli, Thomas Connor, Sanskriti Das, Casey DeRoo, Stephen DiKerby, Paul A. Draghis, Martin Elvis, Giuseppina Fabbiano, Ralf K. Heilmann, Jimmy A. Irwin, Amruta Jaodand, Margarita Karovska, Vinay L. Kashyap, Anthony A. Kerr, Caroline Kilbourne, Ralph Kraft, Jiangtao Li, Labani Mallick, Herman L. Marshall, Michael L. McCollough, Anna Ogorzałek, Frederik Paerels, Daniel Patnaude, Paul Plucinsky, David Pooley, Frederick S. Porter, Daniele Rogantini, Roger Romani, Helen R. Russell, Kazuhiro Sakai, Mark Schattenburg, Dan A. Schwartz, Malgorzata Sobolewska, Paolo Soffitta, Alexey Vikhlinin, Daniel R. Wilkins, Scott Wolk, Ka-Wah Wong, Irina Zhuravleva </p>
 <p>
@@ -1398,7 +1431,7 @@ The Lynx2030 Science Analysis Group (SAG) was convened to reassess the scientifi
 <p> <b> Comments: </b> White paper based on the Final Report by NASA's Lynx2030 Science Analysis Group </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2609.00033v1"> https://arxiv.org/pdf/2609.00033v1 </a> </p>
 
-### 128) [2608.28415](https://arxiv.org/abs/2608.28415v1): Follow-up of SN 2025wny II: Superluminous Supernova Physics at Cosmic Noon
+### 131) [2608.28415](https://arxiv.org/abs/2608.28415v1): Follow-up of SN 2025wny II: Superluminous Supernova Physics at Cosmic Noon
 
 <p> Maggie L. Li, Lin Yan, Anamaria Gkini, Alice Townsend, Yu-Jing Qin, Steve Schulze, Nikhil Sarin, Suhail Dhawan, Joel Johansson, Ariel Goobar, Jacob Osman Hjortlund, Edvard Mörtsell, Jesper Sollerman, Ragnhild Lunnan, Daniel A. Perley, Ehud Nakhar, Avinash Singh, Avishay Gal-Yam, Mansi M. Kasliwal, Conor M. B. Omand, Aleksandra Bochenek, Malte Busmann, Kaustav K. Das, Christoffer Fremling, Alexa C. Gordon, Daniel Gruen, Wynn Jacobson-Galán, K-Ryan Hinds, Chang Liu, Zoë McGrath, Ezequiel J. Marchesini, Christopher Martin, Peter Massey, Martijn S. S. L. Oei, Eliana Palazzi, Francisco Prada, Nikolaus Z. Prusinski, Nabeel Rehemtulla, Andrea Rossi, R. Michael Rich, Sam Rose, Killa Santer, Surya Shivaprasad, Hannah C. Turner, Chiara Ventura, Jacob L. Wise, Michael Coughlin, Argyro Sasli, Niharika Sravan </p>
 <p>
@@ -1409,7 +1442,7 @@ SN 2025wny is a gravitationally lensed, hydrogen-poor superluminous supernova (S
 <p> <b> Comments: </b> Submitted to the ApJ Focus Issue on SN 2025wny (Paper II). 40 pages, 37 figures, 9 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2608.28415v1"> https://arxiv.org/pdf/2608.28415v1 </a> </p>
 
-### 129) [2608.27792](https://arxiv.org/abs/2608.27792v1): Quiescent and Interacting Compact Remnant Binary Populations in the Space Telescope Era
+### 132) [2608.27792](https://arxiv.org/abs/2608.27792v1): Quiescent and Interacting Compact Remnant Binary Populations in the Space Telescope Era
 
 <p> Erin Eastep, Jan J. Eldridge, J. C. Bray </p>
 <p>
@@ -1420,7 +1453,7 @@ Since the discovery of Gaia BH1, interest in quiescent binary systems has grown.
 <p> <b> Comments: </b> Submitted to PASA on 28/08/2026. Posted to arXiv so that predictions for Roman's Galactic Bulge survey are available pre-launch. Synthetic populations will be made available on the BPASS website upon paper acceptance, until then request directly from the authors. The authors also welcome comments </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2608.27792v1"> https://arxiv.org/pdf/2608.27792v1 </a> </p>
 
-### 130) [2608.25229](https://arxiv.org/abs/2608.25229v1): The optimal redshift for dark energy I: formalism and interpretation
+### 133) [2608.25229](https://arxiv.org/abs/2608.25229v1): The optimal redshift for dark energy I: formalism and interpretation
 
 <p> Mustapha Ishak, Travis Seth Rippentrop, Kristian Gonzalez </p>
 <p>
@@ -1431,7 +1464,7 @@ We introduce the concept of the optimal redshift for dark energy, a statisticall
 <p> <b> Comments: </b> 13 pages, 2 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2608.25229v1"> https://arxiv.org/pdf/2608.25229v1 </a> </p>
 
-### 131) [2608.24998](https://arxiv.org/abs/2608.24998v2): Black hole astrometric binaries in the Roman Galactic Bulge Time Domain Survey
+### 134) [2608.24998](https://arxiv.org/abs/2608.24998v2): Black hole astrometric binaries in the Roman Galactic Bulge Time Domain Survey
 
 <p> Casey Y. Lam, Jessica R. Lu, Kareem El-Badry, Anil Seth, Joshua D. Simon, Natasha S. Abrams, Andrea Bellini, Matthew W. Hosek, Peter McGill </p>
 <p>
@@ -1442,7 +1475,7 @@ The Nancy Grace Roman Space Telescope (Roman), NASA's next flagship mission, is 
 <p> <b> Comments: </b> 21 pages, 10 figures, 3 appendices. Accepted to ApJS. Go Roman! [Main change from v1 is addition of a comparison to Eastep et al. 2026 preprint.] </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2608.24998v2"> https://arxiv.org/pdf/2608.24998v2 </a> </p>
 
-### 132) [2608.12708](https://arxiv.org/abs/2608.12708v1): ALMA observations of pre-JWST z ~ 10 galaxy candidates: A CO(J = 9-8) line from a ULIRG at z = 2.54 and revisit of the photometric redshifts with JWST photometry
+### 135) [2608.12708](https://arxiv.org/abs/2608.12708v1): ALMA observations of pre-JWST z ~ 10 galaxy candidates: A CO(J = 9-8) line from a ULIRG at z = 2.54 and revisit of the photometric redshifts with JWST photometry
 
 <p> Suzuka Arai, Yuma Sugahara, Akio K. Inoue, Takuya Hashimoto, Ken Mawatari, Yi W. Ren, Steven L. Finkelstein, John R. Weaver, Rebecca L. Larson, Seiji Fujimoto, Yuichi Harikane, Takahiro Morishita, Yoichi Tamura, Andreas Faisst, Charles Steinhardt, Nima Chartab, Larry D. Bradley, David B. Sanders </p>
 <p>
@@ -1453,7 +1486,7 @@ We present Atacama Large Millimetre/submillimetre Array (ALMA) observations targ
 <p> <b> Comments: </b> 15 pages, 12 figures (7 in Appendices), MNRAS in press </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2608.12708v1"> https://arxiv.org/pdf/2608.12708v1 </a> </p>
 
-### 133) [2608.10077](https://arxiv.org/abs/2608.10077v1): Filling the Gap: Calibrating Gyrochronology at 1.3 Gyr with the Benchmark Cluster NGC-752
+### 136) [2608.10077](https://arxiv.org/abs/2608.10077v1): Filling the Gap: Calibrating Gyrochronology at 1.3 Gyr with the Benchmark Cluster NGC-752
 
 <p> Andrew W. Boyle, Andrew W. Mann </p>
 <p>
@@ -1464,7 +1497,7 @@ Empirical gyrochronology relies on co-eval stellar associations to map stellar r
 <p> <b> Comments: </b> Accepted to ApJ Letters </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2608.10077v1"> https://arxiv.org/pdf/2608.10077v1 </a> </p>
 
-### 134) [2608.02945](https://arxiv.org/abs/2608.02945v1): Kick Velocities and Mass Function of Free-Floating Planets from Dynamical Ejection in Hierarchical Three-Body Systems
+### 137) [2608.02945](https://arxiv.org/abs/2608.02945v1): Kick Velocities and Mass Function of Free-Floating Planets from Dynamical Ejection in Hierarchical Three-Body Systems
 
 <p> Hugh Kramer, Stefano Profumo </p>
 <p>
@@ -1475,7 +1508,7 @@ Free-floating planets (FFPs), also known as rogue planets, are sub-stellar objec
 <p> <b> Comments: </b> 39 pages, 9 figures, comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2608.02945v1"> https://arxiv.org/pdf/2608.02945v1 </a> </p>
 
-### 135) [2607.29091](https://arxiv.org/abs/2607.29091v1): Direct shear × kSZ correlation: controlling baryons without modeling galaxies
+### 138) [2607.29091](https://arxiv.org/abs/2607.29091v1): Direct shear × kSZ correlation: controlling baryons without modeling galaxies
 
 <p> Anoma Ganguly, Emmanuel Schaan, Elisabeth Krause, Tim Eifler </p>
 <p>
@@ -1486,7 +1519,7 @@ Baryonic feedback redistributes gas within and around dark matter haloes, suppre
 <p> <b> Comments: </b> Comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.29091v1"> https://arxiv.org/pdf/2607.29091v1 </a> </p>
 
-### 136) [2607.28445](https://arxiv.org/abs/2607.28445v1): Inflation, Open Universes, and Dark Energy
+### 139) [2607.28445](https://arxiv.org/abs/2607.28445v1): Inflation, Open Universes, and Dark Energy
 
 <p> Anton Chudaykin, Mikhail M. Ivanov, Renata Kallosh, Andrei Linde, Oliver H. E. Philcox, Yusuke Yamada </p>
 <p>
@@ -1497,7 +1530,7 @@ We study the impact of spatial curvature (Ω_k) and dynamical dark energy (param
 <p> <b> Comments: </b> 29 pages, 5 figures, 2 tables; </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.28445v1"> https://arxiv.org/pdf/2607.28445v1 </a> </p>
 
-### 137) [2607.22814](https://arxiv.org/abs/2607.22814v1): Charting the Galactic Underworld I: Comprehensive simulations of the kinematics, rates, and demographics of Milky Way black holes
+### 140) [2607.22814](https://arxiv.org/abs/2607.22814v1): Charting the Galactic Underworld I: Comprehensive simulations of the kinematics, rates, and demographics of Milky Way black holes
 
 <p> Tom Wagg, Katelyn Breivik, Adrian M. Price-Whelan, Mathieu Renzo, Julianne J. Dalcanton, Natasha S. Abrams </p>
 <p>
@@ -1508,7 +1541,7 @@ With upcoming data from Roman, Gaia DR4, and spectroscopic surveys, we will soon
 <p> <b> Comments: </b> Submitted to AAS journals. Main text is 22 pages, 13 figures, and 3 tables. Interactive figures are available at https://www.tomwagg.com/html/interact/galactic-underworld.html </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.22814v1"> https://arxiv.org/pdf/2607.22814v1 </a> </p>
 
-### 138) [2607.20260](https://arxiv.org/abs/2607.20260v1): Microlensing Detection and Inference via Learned Bayes Factors
+### 141) [2607.20260](https://arxiv.org/abs/2607.20260v1): Microlensing Detection and Inference via Learned Bayes Factors
 
 <p> Nolan Smyth, Laurence Perreault-Levasseur, Yashar Hezaveh </p>
 <p>
@@ -1519,7 +1552,7 @@ We present a unified framework for gravitational microlensing event detection an
 <p> <b> Comments: </b> Accepted at ICML 2026 AI for Physics Workshop </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.20260v1"> https://arxiv.org/pdf/2607.20260v1 </a> </p>
 
-### 139) [2607.19472](https://arxiv.org/abs/2607.19472v1): Cosmic CORALS: Timing the Universe with high-z star clusters
+### 142) [2607.19472](https://arxiv.org/abs/2607.19472v1): Cosmic CORALS: Timing the Universe with high-z star clusters
 
 <p> Elena Tomasetti, Martin Millon, Licia Verde, Frédéric Courbin, Raul Jimenez, Michele Moresco, Carmela Lardo, Andrea Cimatti </p>
 <p>
@@ -1530,7 +1563,7 @@ In this work, we explore the potential of anchoring the age-redshift relation ac
 <p> <b> Comments: </b> 12 pages, 8 figures, 1 table. Submitted to A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.19472v1"> https://arxiv.org/pdf/2607.19472v1 </a> </p>
 
-### 140) [2607.18419](https://arxiv.org/abs/2607.18419v1): Nancy Grace Roman Space Telescope Wide Field Instrument: Bright Point Source Saturation Response and Persistence Properties from Thermal-Vacuum Testing
+### 143) [2607.18419](https://arxiv.org/abs/2607.18419v1): Nancy Grace Roman Space Telescope Wide Field Instrument: Bright Point Source Saturation Response and Persistence Properties from Thermal-Vacuum Testing
 
 <p> Dana R. Louie, Robert F. Wilson, Thomas Barclay, Joshua E. Schlieder, Nicholas Bond, Evan Bray, Mario Cabrera, Stephanie Cheung, Ami Choi, Analia Cillis, Nicholas Collins, Tyler D. Groff, Robert J. Hill, Jeffrey Kruk, Gregory Mosby, Jennie Paine, Bernard J. Rauscher, Timothy A. Reichard, Maxime Rizzo, Scott Rohrbach, Nicole Schanche, Eric R. Switzer </p>
 <p>
@@ -1541,7 +1574,7 @@ The Nancy Grace Roman Space Telescope's Wide Field Instrument (WFI) will observe
 <p> <b> Comments: </b> 36 pages, 36 figures, submitted to PASP, abstract abridged to meet arXiv requirements, Zenodo link to data products forthcoming, comments welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.18419v1"> https://arxiv.org/pdf/2607.18419v1 </a> </p>
 
-### 141) [2607.18408](https://arxiv.org/abs/2607.18408v2): Characterizing Microlensing Planetary System OGLE-2014-BLG-0676L with High-Resolution Image Constrained Light Curve Modeling
+### 144) [2607.18408](https://arxiv.org/abs/2607.18408v2): Characterizing Microlensing Planetary System OGLE-2014-BLG-0676L with High-Resolution Image Constrained Light Curve Modeling
 
 <p> Asahi Idei, Naoki Koshimoto, Daisuke Suzuki, Kansuke Nunota, David P. Bennett, Ian A. Bond, Jean-Philippe Beaulieu, Takahiro Sumi, Aparna Bhattacharya, Joshua W. Blackman, Ryusei Hamada, Tsutsumi Nagai, Takuto Tamaoki, Sean K. Terry, Aikaterini Vandorou </p>
 <p>
@@ -1552,7 +1585,7 @@ We present an analysis that incorporates high-resolution Keck adaptive optics (A
 <p> <b> Comments: </b> Accepted for publication in AJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.18408v2"> https://arxiv.org/pdf/2607.18408v2 </a> </p>
 
-### 142) [2607.16434](https://arxiv.org/abs/2607.16434v1): VAR-PZnn: A machine-learning framework for AGN photometric redshifts using color and variability-based features
+### 145) [2607.16434](https://arxiv.org/abs/2607.16434v1): VAR-PZnn: A machine-learning framework for AGN photometric redshifts using color and variability-based features
 
 <p> S. Satheesh-Sheeba, P. Sánchez-Sáez, R. J. Assef, T. Anguita, R. Shirley, M. Salvato, P. Arévalo, T T. Ananna, F. E. Bauer, C. G. Bornancini, W. N. Brandt, D. De Cicco, M. Espinoza-Ortiz, J. Fagin, M. Fatović, A. W. Graham, H. Guo, L. Hernandez-García, D. Ilić, A. B. Kovačević, P. Lira, A. I. Malz, M. Marculewicz, D. Marsango, C. Mazzucchelli, T. Mkrtchyan, S. Panda, A. Peca, V. Petrecca, B. Rani, C. Ricci, G. T. Richards, R. A. Riffel, A. Rojas-Lilayú, E. Saremi, D. P. Schneider, B. Sotomayor, M. J. Temple, A. Viitanen, I. Yoon, Z. Yu, F. Zou </p>
 <p>
@@ -1563,7 +1596,7 @@ Photometric redshift estimation for active galactic nuclei (AGNs) remains a fund
 <p> <b> Comments: </b> 18 pages, 12 figures, 4 tables, Submitted to Astronomy & Astrophysics Journal </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.16434v1"> https://arxiv.org/pdf/2607.16434v1 </a> </p>
 
-### 143) [2607.15638](https://arxiv.org/abs/2607.15638v1): Identifying and Distinguishing Quenching Galaxies with Spatially Resolved Star Formation in Mock CASTOR and NGRST Observations
+### 146) [2607.15638](https://arxiv.org/abs/2607.15638v1): Identifying and Distinguishing Quenching Galaxies with Spatially Resolved Star Formation in Mock CASTOR and NGRST Observations
 
 <p> Cameron Lawlor-Forsyth, Michael L. Balogh, Sean L. McGee, Gregory H. Rudnick </p>
 <p>
@@ -1574,7 +1607,7 @@ We present synthetic images of galaxies that are in the stages of star formation
 <p> <b> Comments: </b> 23 pages, 12 figures, 3 tables. Submitted to OJAp </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.15638v1"> https://arxiv.org/pdf/2607.15638v1 </a> </p>
 
-### 144) [2607.12018](https://arxiv.org/abs/2607.12018v2): The JADES Transient Survey II: Volumetric Supernova Rates out to z~5
+### 147) [2607.12018](https://arxiv.org/abs/2607.12018v2): The JADES Transient Survey II: Volumetric Supernova Rates out to z~5
 
 <p> Christa DeCoursey, Christian Vassallo, Louis-Gregory Strolger, Justin D. R. Pierel, Eiichi Egami, Seppo Mattila, Armin Rest, David A. Coulter, Andrew J. Bunker, Alex J. Cameron, James M. DerKacy, Daniel J. Eisenstein, Michael Engesser, Ori D. Fox, Sebastian Gomez, Massimo Griggio, Kevin Hainline, Ryan Hausen, Zhiyuan Ji, Benjamin D. Johnson, Roberto Maiolino, Takashi J. Moriya, Brant Robertson, Koji Shukawa, Matthew R. Siebert, Fengwu Sun, Sandro Tacchella, Christina C. Williams, Christopher N. A. Willmer, Yossef Zenati </p>
 <p>
@@ -1585,7 +1618,7 @@ The JADES Transient Survey (JTS) identified 83 supernova (SN) candidates in the 
 <p> <b> Comments: </b> 43 pages, 14 figures, 5 tables. Accepted by ApJ. Companion paper C. Vassallo et al. also accepted by ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.12018v2"> https://arxiv.org/pdf/2607.12018v2 </a> </p>
 
-### 145) [2607.11791](https://arxiv.org/abs/2607.11791v1): Cosmology: 100 years after A. A. Friedmann
+### 148) [2607.11791](https://arxiv.org/abs/2607.11791v1): Cosmology: 100 years after A. A. Friedmann
 
 <p> A. F. Zakharov </p>
 <p>
@@ -1596,7 +1629,7 @@ A. A. Friedmann (04.06.1888 &ndash; 16.09.1925) proposed the first physical cosm
 <p> <b> Comments: </b> 21 pages, presented as an invited talk at the International Conference "Nonlinearity, Nonlocality and Ultrametricity" (2025) on the Occasion of Branko Dragovich 80th Birthday </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.11791v1"> https://arxiv.org/pdf/2607.11791v1 </a> </p>
 
-### 146) [2607.09862](https://arxiv.org/abs/2607.09862v2): Efficient Optimal Image Reconstruction for the Nancy Grace Roman Space Telescope and Beyond: II. Implementation of \sc Effortless
+### 149) [2607.09862](https://arxiv.org/abs/2607.09862v2): Efficient Optimal Image Reconstruction for the Nancy Grace Roman Space Telescope and Beyond: II. Implementation of \sc Effortless
 
 <p> Kaili Cao </p>
 <p>
@@ -1607,7 +1640,7 @@ Weak gravitational lensing is a promising but technically demanding cosmological
 <p> <b> Comments: </b> 28 pages, 15 figures, matches version accepted by ApJS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.09862v2"> https://arxiv.org/pdf/2607.09862v2 </a> </p>
 
-### 147) [2607.09849](https://arxiv.org/abs/2607.09849v1): Robust Photometry for Roman High-Latitude Imaging Survey Cosmology Using Roman and Rubin Imaging
+### 150) [2607.09849](https://arxiv.org/abs/2607.09849v1): Robust Photometry for Roman High-Latitude Imaging Survey Cosmology Using Roman and Rubin Imaging
 
 <p> Chun-Hao To, Tae-Hyeon Shin, Chihway Chang, Christopher Hirata, Brett H. Andrews, Ami Choi, Boyan Yin, Rachel Mandelbaum, Federico Berlfein, Kaili Cao, James Chiang, Nihar Dalal, Yuedong Fang, Axel Guinot, Michael Gabe, Andrew Hearin, Katherine Laliotis, Emily Macbeth, Sidney Mau, Edward F. Schlafly, M. A. Troxel </p>
 <p>
@@ -1618,7 +1651,7 @@ Accurate and precise photometry is essential for Roman cosmology because it affe
 <p> <b> Comments: </b> 30 pages (18 pages of main text), 18 figures, 9 appendices; comments welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.09849v1"> https://arxiv.org/pdf/2607.09849v1 </a> </p>
 
-### 148) [2607.08886](https://arxiv.org/abs/2607.08886v2): Chromatic Effects Across the Roman Focal Plane: Implications for Supernova Photometry and Measurements of Cosmological Parameters
+### 151) [2607.08886](https://arxiv.org/abs/2607.08886v2): Chromatic Effects Across the Roman Focal Plane: Implications for Supernova Photometry and Measurements of Cosmological Parameters
 
 <p> Rujuta Purohit, Dillon Brout, Daniel Scolnic, Richard Kessler, Jillian Paulin, Stefano Casertano, Nora F. Sherman, Rebekah Hounsell, Eric R. Switzer, Benjamin M. Rose, Masao Sako, Lauren Aldoroty, Kene Anumba, Maria Acevedo, David Rubin, Russell E. Ryan, The Roman Supernova Cosmology Project Infrastructure Team </p>
 <p>
@@ -1629,7 +1662,7 @@ Calibration uncertainties are the leading systematics in cosmological analyses u
 <p> <b> Comments: </b> Published in ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.08886v2"> https://arxiv.org/pdf/2607.08886v2 </a> </p>
 
-### 149) [2607.06674](https://arxiv.org/abs/2607.06674v2): Efficient Optimal Image Reconstruction for the Nancy Grace Roman Space Telescope and Beyond: I. First Results with \sc Effortless
+### 152) [2607.06674](https://arxiv.org/abs/2607.06674v2): Efficient Optimal Image Reconstruction for the Nancy Grace Roman Space Telescope and Beyond: I. First Results with \sc Effortless
 
 <p> Kaili Cao </p>
 <p>
@@ -1640,7 +1673,7 @@ The forthcoming Nancy Grace Roman Space Telescope will revolutionize astrophysic
 <p> <b> Comments: </b> 11 pages, 3 figures, matches version accepted by ApJS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.06674v2"> https://arxiv.org/pdf/2607.06674v2 </a> </p>
 
-### 150) [2607.04955](https://arxiv.org/abs/2607.04955v2): CausticFlow: An Efficient Machine Learning Framework Combining Neural Differential Equations and Normalizing Flows for Binary Microlensing Parameter Inference
+### 153) [2607.04955](https://arxiv.org/abs/2607.04955v2): CausticFlow: An Efficient Machine Learning Framework Combining Neural Differential Equations and Normalizing Flows for Binary Microlensing Parameter Inference
 
 <p> Haibin Ren, Wei Zhu </p>
 <p>
@@ -1651,7 +1684,7 @@ We introduce CausticFlow, a machine learning framework that combines neural cont
 <p> <b> Comments: </b> 18 pages, 9 figures, accepted by AJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.04955v2"> https://arxiv.org/pdf/2607.04955v2 </a> </p>
 
-### 151) [2607.01005](https://arxiv.org/abs/2607.01005v3): Strong Lensing Tomography: Double and pseudo multi-source plane strong gravitational lensing to constrain dark energy
+### 154) [2607.01005](https://arxiv.org/abs/2607.01005v3): Strong Lensing Tomography: Double and pseudo multi-source plane strong gravitational lensing to constrain dark energy
 
 <p> Paras Sharma, Simon Birrer, Narayan Khadka, Timo Anguita, Adam Bolton, Sydney Erickson, Phil Holloway, Tian Li, Phil Marshall, Dieu D. Nguyen, Graham P. Smith, Crescenzo Tortora, Bryce Wedig, the Strong Lensing Science Collaboration, the LSST Dark Energy Science Collaboration </p>
 <p>
@@ -1662,7 +1695,7 @@ Tomographic measurements of gravitational lensing with different lens and source
 <p> <b> Comments: </b> 48 pages, 14 figures. Accepted for publication in JCAP </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2607.01005v3"> https://arxiv.org/pdf/2607.01005v3 </a> </p>
 
-### 152) [2606.31917](https://arxiv.org/abs/2606.31917v1): Unveiling the Cosmic Dawn with SHARP: Probing extended Lyman-α nebulae in a Universe less than 600 Myr old
+### 155) [2606.31917](https://arxiv.org/abs/2606.31917v1): Unveiling the Cosmic Dawn with SHARP: Probing extended Lyman-α nebulae in a Universe less than 600 Myr old
 
 <p> Susanna Bisogni, Giustina Vietri, Enrico Piconcelli, Federica Ricci, Andrea Travascio, Paolo Franzetti, Adriana Gargiulo, Chiara Mancini </p>
 <p>
@@ -1673,7 +1706,7 @@ The existence of luminous quasars just a few hundred million years after the Big
 <p> <b> Comments: </b> 9 pages, 1 figure, accepted for publication in New Astronomy as part of the SHARP Science Book </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.31917v1"> https://arxiv.org/pdf/2606.31917v1 </a> </p>
 
-### 153) [2606.30713](https://arxiv.org/abs/2606.30713v2): Galaxy Power Spectrum at Two-Loop Order: Implications for Weak Lensing Surveys and New Physics
+### 156) [2606.30713](https://arxiv.org/abs/2606.30713v2): Galaxy Power Spectrum at Two-Loop Order: Implications for Weak Lensing Surveys and New Physics
 
 <p> Mikhail M. Ivanov </p>
 <p>
@@ -1684,7 +1717,7 @@ We compute the galaxy power spectrum at two-loop order in cosmological perturbat
 <p> <b> Comments: </b> 45 pages, 11 figures, full trispectrum renormalization for matter and galaxies added, Fisher forecast for DESI cross CMB lensing added </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.30713v2"> https://arxiv.org/pdf/2606.30713v2 </a> </p>
 
-### 154) [2606.26219](https://arxiv.org/abs/2606.26219v1): Connecting Stellar Population Surveys to Stellar Evolution with Delay-time Distributions: Application to LMC Classical Cepheids
+### 157) [2606.26219](https://arxiv.org/abs/2606.26219v1): Connecting Stellar Population Surveys to Stellar Evolution with Delay-time Distributions: Application to LMC Classical Cepheids
 
 <p> Sumit K. Sarbadhicary </p>
 <p>
@@ -1695,7 +1728,7 @@ The progenitors of many stellar-origin phenomena such as supernovae, evolved gia
 <p> <b> Comments: </b> 9 pages, 5 figures, 1 table. Submitted to Open Journal of Astrophysics </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.26219v1"> https://arxiv.org/pdf/2606.26219v1 </a> </p>
 
-### 155) [2606.25596](https://arxiv.org/abs/2606.25596v1): Slay the Shear: A Unified Statistical Framework for Weak Gravitational Lensing Shear Estimation
+### 158) [2606.25596](https://arxiv.org/abs/2606.25596v1): Slay the Shear: A Unified Statistical Framework for Weak Gravitational Lensing Shear Estimation
 
 <p> Shurui Lin, Xiangchong Li, Xin Liu </p>
 <p>
@@ -1706,7 +1739,7 @@ Weak gravitational lensing shear measurements are fundamentally limited by shape
 <p> <b> Comments: </b> 24 pages, 4 figures, and 3 tables. Submitting to APJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.25596v1"> https://arxiv.org/pdf/2606.25596v1 </a> </p>
 
-### 156) [2606.23781](https://arxiv.org/abs/2606.23781v1): Accurate modeling for 3×2pt analyses in Roman and Rubin: a study of model approximations
+### 159) [2606.23781](https://arxiv.org/abs/2606.23781v1): Accurate modeling for 3×2pt analyses in Roman and Rubin: a study of model approximations
 
 <p> Junzhou Zhang, Chihway Chang, Jiachuan Xu, Vivian Miranda, Chun-Hao To, Haley Bowden, Kaili Cao, Tim Eifler, Roman HLIS Cosmology PIT </p>
 <p>
@@ -1717,7 +1750,7 @@ One of the pillars of modern cosmology is the use of galaxy imaging surveys to e
 <p> <b> Comments: </b> 18 pages, 9 figures, 5 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.23781v1"> https://arxiv.org/pdf/2606.23781v1 </a> </p>
 
-### 157) [2606.20787](https://arxiv.org/abs/2606.20787v4): Gas-induced gravitational-wave dephasing and accretion periodicities of live post-Newtonian massive black hole binaries: warm disk
+### 160) [2606.20787](https://arxiv.org/abs/2606.20787v4): Gas-induced gravitational-wave dephasing and accretion periodicities of live post-Newtonian massive black hole binaries: warm disk
 
 <p> Mudit Garg, Alessia Franchini, Alessandro Lupi </p>
 <p>
@@ -1728,7 +1761,7 @@ We perform 3D hydrodynamical simulations of an equal-mass quasi-circular live 10
 <p> <b> Comments: </b> 16 pages, 10 figures. Accepted by ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.20787v4"> https://arxiv.org/pdf/2606.20787v4 </a> </p>
 
-### 158) [2606.19518](https://arxiv.org/abs/2606.19518v1): Increasing the sensitivity of full-shape galaxy clustering measurements in configuration-space with three-point statistics
+### 161) [2606.19518](https://arxiv.org/abs/2606.19518v1): Increasing the sensitivity of full-shape galaxy clustering measurements in configuration-space with three-point statistics
 
 <p> Zachery Brown, Lado Samushia </p>
 <p>
@@ -1739,7 +1772,7 @@ We investigate the cosmological constraining power of a compressed line of sight
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.19518v1"> https://arxiv.org/pdf/2606.19518v1 </a> </p>
 
-### 159) [2606.14392](https://arxiv.org/abs/2606.14392v1): Lensed hot stars with HST in the 2030s
+### 162) [2606.14392](https://arxiv.org/abs/2606.14392v1): Lensed hot stars with HST in the 2030s
 
 <p> J. M. Diego </p>
 <p>
@@ -1750,7 +1783,7 @@ In the late 20th century, the Hubble Space Telescope (HST) revolutionized astron
 <p> <b> Comments: </b> 6 pages, 3 figures; white paper submitted in response to the Space Telescope Science Institute call: Building a Roadmap for Hubble science into the 2030s </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.14392v1"> https://arxiv.org/pdf/2606.14392v1 </a> </p>
 
-### 160) [2606.12249](https://arxiv.org/abs/2606.12249v2): Spatially Resolved Nebular-Stellar Reddening with JWST/NIRISS
+### 163) [2606.12249](https://arxiv.org/abs/2606.12249v2): Spatially Resolved Nebular-Stellar Reddening with JWST/NIRISS
 
 <p> Peter J. Watson, Benedetta Vulcani, Tommaso Treu, Ayan Acharyya, Marc Rafelski, Anahita Alavi, Matthew Hayes, Keunho Kim, Faezeh Manesh, Claudia Scarlata </p>
 <p>
@@ -1761,7 +1794,7 @@ An accurate determination of the dust attenuation within galaxies is essential t
 <p> <b> Comments: </b> 20 pages, 22 figures (including appendices). Accepted for publication by A&A </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.12249v2"> https://arxiv.org/pdf/2606.12249v2 </a> </p>
 
-### 161) [2606.11305](https://arxiv.org/abs/2606.11305v1): Modeling the impact of filter-substrate refraction in the Roman point spread function
+### 164) [2606.11305](https://arxiv.org/abs/2606.11305v1): Modeling the impact of filter-substrate refraction in the Roman point spread function
 
 <p> Federico Berlfein, Rachel Mandelbaum, Tianqing Zhang, Nihar Dalal, Christopher M. Hirata, Charuhas Shiveshwarkar, Anthony Harbo Torres </p>
 <p>
@@ -1772,7 +1805,7 @@ For broadband imaging surveys, filter-substrate refraction causes light at diffe
 <p> <b> Comments: </b> 19 pages, 11 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.11305v1"> https://arxiv.org/pdf/2606.11305v1 </a> </p>
 
-### 162) [2606.10710](https://arxiv.org/abs/2606.10710v1): Hubble as a Unique Discovery Engine of the Fate of Massive Stars and Black Hole Formation
+### 165) [2606.10710](https://arxiv.org/abs/2606.10710v1): Hubble as a Unique Discovery Engine of the Fate of Massive Stars and Black Hole Formation
 
 <p> Avishai Gilkis, Eva Laplace, Charles D. Kilpatrick, Maria R. Drout, Anna J. G. O'Grady, Christopher A. Tout </p>
 <p>
@@ -1783,7 +1816,7 @@ How stellar-mass black holes are formed is an open question in astrophysics, wit
 <p> <b> Comments: </b> 5 pages, 2 figures; white paper submitted in response to the Space Telescope Science Institute call: Building a Roadmap for Hubble science into the 2030s </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.10710v1"> https://arxiv.org/pdf/2606.10710v1 </a> </p>
 
-### 163) [2606.05047](https://arxiv.org/abs/2606.05047v1): Full Nonlinear Velocity Reconstruction With Transformer and Ensemble Tree Machine Learning
+### 166) [2606.05047](https://arxiv.org/abs/2606.05047v1): Full Nonlinear Velocity Reconstruction With Transformer and Ensemble Tree Machine Learning
 
 <p> Yulin Gong, Rachel Bean </p>
 <p>
@@ -1794,7 +1827,7 @@ Accurate reconstruction of peculiar velocities from galaxy positions is importan
 <p> <b> Comments: </b> 19 pages, 7 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.05047v1"> https://arxiv.org/pdf/2606.05047v1 </a> </p>
 
-### 164) [2606.04082](https://arxiv.org/abs/2606.04082v2): Dynamics and detectability of long-lived non-accretion phases for massive black hole binaries in cold, thermally regulating disks
+### 167) [2606.04082](https://arxiv.org/abs/2606.04082v2): Dynamics and detectability of long-lived non-accretion phases for massive black hole binaries in cold, thermally regulating disks
 
 <p> Christopher Tiede, David O'Neill, Daniel J. D'Orazio </p>
 <p>
@@ -1805,7 +1838,7 @@ We investigate whether the non-accreting phases found in thin, locally isotherma
 <p> <b> Comments: </b> Main text(+ Appendix): 15(19) pages, 7(9) figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.04082v2"> https://arxiv.org/pdf/2606.04082v2 </a> </p>
 
-### 165) [2606.02746](https://arxiv.org/abs/2606.02746v1): Bridging the UV Gap: The HST Ultraviolet Foundation for Star Formation Science in the Era of Roman, Euclid, and HWO
+### 168) [2606.02746](https://arxiv.org/abs/2606.02746v1): Bridging the UV Gap: The HST Ultraviolet Foundation for Star Formation Science in the Era of Roman, Euclid, and HWO
 
 <p> F. Z. Majidi, A. Bayo, K. Biazzo, J. M. Alcalá, K. France, E. Gaidos, M. G. Guarcello </p>
 <p>
@@ -1816,7 +1849,7 @@ As we enter the 2030s, the astronomical landscape will be dominated by large-sca
 <p> <b> Comments: </b> 5 Pages (STScI page limit for White Papers), 1 Figure, Submission to HST STScI Call for White Papers 2026 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.02746v1"> https://arxiv.org/pdf/2606.02746v1 </a> </p>
 
-### 166) [2606.00217](https://arxiv.org/abs/2606.00217v1): Hubble Science in the 2030s White Paper: High-Contrast Optical and UV Spectroscopy with HST/STIS
+### 169) [2606.00217](https://arxiv.org/abs/2606.00217v1): Hubble Science in the 2030s White Paper: High-Contrast Optical and UV Spectroscopy with HST/STIS
 
 <p> K. Ward-Duong, J. Debes, J. Aguilar, T. Currie, J. Lomax, C. Xie, J. Hashimoto, J. Zhang, R. Michelson, E. Vrijmoet, C. Chen, E. Rickman, K. Hoch, K. Follette </p>
 <p>
@@ -1827,7 +1860,7 @@ The Space Telescope Imaging Spectrograph (STIS) on the Hubble Space Telescope cu
 <p> <b> Comments: </b> This article is a response to the STScI white paper call requesting community input: "Building a Roadmap for Hubble science into the 2030s". 5 pages, 4 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2606.00217v1"> https://arxiv.org/pdf/2606.00217v1 </a> </p>
 
-### 167) [2605.29895](https://arxiv.org/abs/2605.29895v1): Transient Signatures of Star-Envelope Collisions in Little Red Dots
+### 170) [2605.29895](https://arxiv.org/abs/2605.29895v1): Transient Signatures of Star-Envelope Collisions in Little Red Dots
 
 <p> Tomoya Suzuguchi, Kohei Inayoshi </p>
 <p>
@@ -1838,7 +1871,7 @@ Little red dots (LRDs) are compact high-redshift objects, newly discovered by th
 <p> <b> Comments: </b> 11 pages, 8 figures, 2 tables. Comments welcome!! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2605.29895v1"> https://arxiv.org/pdf/2605.29895v1 </a> </p>
 
-### 168) [2605.28948](https://arxiv.org/abs/2605.28948v1): Closing the UV Gap: Rest-frame EUV science from high-redshift QSOs as a legacy-defining capability
+### 171) [2605.28948](https://arxiv.org/abs/2605.28948v1): Closing the UV Gap: Rest-frame EUV science from high-redshift QSOs as a legacy-defining capability
 
 <p> Rongmon Bordoloi, J. Michael Shull </p>
 <p>
@@ -1849,29 +1882,7 @@ The Hubble Space Telescope is the only high-resolution ultraviolet spectroscopic
 <p> <b> Comments: </b> 2 Figures, this white paper is in response to the STScI call: Building a Roadmap for Hubble science into the 2030s </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2605.28948v1"> https://arxiv.org/pdf/2605.28948v1 </a> </p>
 
-### 169) [2605.24191](https://arxiv.org/abs/2605.24191v1): Hubble Astrometry for the Local Group and Beyond in the 2030s
-
-<p> S. Tony Sohn, Paul Bennet, Kevin Andrew McKinnon, Roeland P. van der Marel, Mattia Libralato, Eduardo Vitral, Ekta Patel, Laura L. Watkins, Andres del Pino, Andrea Bellini, Massimo Griggio, Mark A. Fardal, Nitya Kallivayalil, Jack T. Warfield, Karoline M. Gilbert, Puragra Guhathakurta, Daniel Weisz, Andrew Wetzel, Andrew B. Pace, Marcel S. Pawlowski, Joshua D. Simon, Gurtina Besla, Erik Tollerud, Xiaowei Ou, Niusha Ahvazi, Anna Bonaca </p>
-<p>
-Hubble's long, stable astrometric baseline creates a rare opportunity for discovery in the Local Group and beyond. Many nearby galaxies, streams, and star clusters already have archival first-epoch imaging in hand, so future HST observations over the next decade can turn those data into precise proper motions. For many Milky Way satellites, existing measurements already constrain orbital motion at a useful level, but HST still offers a path to full 3D kinematics, internal motions, and more distant systems where current data remain insufficient. That opens the window to dynamical studies inaccessible through line-of-sight velocities alone, revealing orbital histories, internal kinematics, environmental processing, and the dark-matter structure of nearby galaxies. This white paper identifies HST astrometry as an opportunity to capitalize on archival baselines by completing long-baseline measurements where first epochs already exist, establishing new first epochs where critical gaps remain, and assembling a legacy sample for future JWST, Roman, and HWO-era follow-up. The result will be a transformative dataset for the Local Group and Local Volume, driving discovery now while laying the groundwork for the next generation of dynamical studies for resolved stellar populations.
-</p>
-<p> <b> Published: </b> 2026-05-22T20:28:07Z </p>
-<p> <b> Updated: </b> 2026-05-22T20:28:07Z </p>
-<p> <b> Comments: </b> White Paper submitted to STScI and NASA GSFC in response to "Building a Roadmap for Hubble Science into the 2030s" </p>
-<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2605.24191v1"> https://arxiv.org/pdf/2605.24191v1 </a> </p>
-
-### 170) [2605.22630](https://arxiv.org/abs/2605.22630v1): Towards precision cosmology with Void x CMB correlations (II): Impact of mock catalogs on the Void x CMB lensing signal
-
-<p> Mar Pérez Sar, Carlos Hernández Monteagudo, András Kovács, Alice Pisani, Yun Wang </p>
-<p>
-Gravitational lensing by large-scale structure imprints secondary anisotropies on the Cosmic Microwave Background (CMB) that can be exploited to probe cosmology. In particular, cosmic voids produce a characteristic lensing signature detectable through Void x CMB cross-correlations. This signal has been robustly measured in the past but its cosmological constraining power remains limited by the incomplete knowledge of how methodological choices affect its measurement and by its uncertain dependence on cosmological parameters. Using a set of validated Roman mock catalogs, we first quantify how mock construction impacts the measured signal and then forecast the capabilities of Roman, in combination with current and upcoming CMB surveys such as Planck, SO and CMB-S4-like experiments. We analyze the signal-to-noise ratio (S/N) for different void definitions (2D and 3D), stacking approaches (rescaled versus non-rescaled profiles), CMB map filtering schemes and noise levels. In contrast to galaxy and void statistics, we find that the Void x CMB lensing signal is less sensitive to the choice of mock catalog, indicating that future tensions with data are unlikely to stem from mock inaccuracies alone. The highest S/N is achieved for 2D voids with rescaled profiles. We forecast S/N ~13σ (8σ) for 2D (3D) Roman voids combined with Planck, increasing to 22σ (13σ) for SO and 31σ (18σ) for CMB-S4-like surveys. While the cosmological dependence of this observable remains to be quantified, Roman together with next-generation of LSS and CMB surveys opens a path toward the first direct cosmological constraints from Void x CMB lensing.
-</p>
-<p> <b> Published: </b> 2026-05-21T15:38:42Z </p>
-<p> <b> Updated: </b> 2026-05-21T15:38:42Z </p>
-<p> <b> Comments: </b> 23 pages, 17 figures, submitted to A&A </p>
-<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2605.22630v1"> https://arxiv.org/pdf/2605.22630v1 </a> </p>
-
-### 171) [2605.18959](https://arxiv.org/abs/2605.18959v2): Hyrax: An Extensible Framework for Rapid ML Experimentation and Unsupervised Discovery in the Era of Rubin, Roman, and Euclid
+### 172) [2605.18959](https://arxiv.org/abs/2605.18959v2): Hyrax: An Extensible Framework for Rapid ML Experimentation and Unsupervised Discovery in the Era of Rubin, Roman, and Euclid
 
 <p> Aritra Ghosh, Drew Oldag, Michael Tauraso, Andrew J. Connolly, Peter Ferguson, Derek Jones, Gourav Khullar, Argyro Sasli, Samarth Venkatesh, Gracia Wang, Maxine West, Dylan Berry, Neven Caplar, Colin Orion Chandler, Tanawan Chatchadanoraset, Michael W. Coughlin, Melissa DeLucchi, Alexandra Junell, Diego Miura, Naomi Morato, Felipe Fontinele Nunes, Hurum Maksora Tohfa, Wilson Beebe, Doug Branton, Sandro Campos, Liam Cunningham, Mi Dai, Jeremy Kubica, Konstantin Malanchev, Rachel Mandelbaum, Sean McGuire, Imad Pasha, Dan S. Taranu, Tianqing Zhang </p>
 <p>
@@ -1882,7 +1893,7 @@ The NSF-DOE Vera C. Rubin Observatory, Roman Space Telescope, Euclid, and other 
 <p> <b> Comments: </b> 28 pages, 20 figures, submitted to AJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2605.18959v2"> https://arxiv.org/pdf/2605.18959v2 </a> </p>
 
-### 172) [2605.08340](https://arxiv.org/abs/2605.08340v2): You Shall Not Pass (Without Modeling): High-Resolution Analysis of KMT-2019-BLG-0253 using MORIA
+### 173) [2605.08340](https://arxiv.org/abs/2605.08340v2): You Shall Not Pass (Without Modeling): High-Resolution Analysis of KMT-2019-BLG-0253 using MORIA
 
 <p> T. Dex Bhadra, Sean K. Terry, David P. Bennett, Aparna Bhattacharya, Ian A. Bond, Jon Hulberg, Stela Ishitani Silva, Przemek Mróz, Aikaterini Vandorou </p>
 <p>
@@ -1893,7 +1904,7 @@ We present the Microlensing Object high-Resolution Imaging Analysis pipeline, or
 <p> <b> Comments: </b> 18 pages, 8 figures, accepted to AJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2605.08340v2"> https://arxiv.org/pdf/2605.08340v2 </a> </p>
 
-### 173) [2605.06587](https://arxiv.org/abs/2605.06587v2): Constraining Galaxy Cluster Triaxiality via Weak Lensing &mdash I. Preparation for the Rubin Data Beyond Leading Order
+### 174) [2605.06587](https://arxiv.org/abs/2605.06587v2): Constraining Galaxy Cluster Triaxiality via Weak Lensing &mdash I. Preparation for the Rubin Data Beyond Leading Order
 
 <p> Shenming Fu, Radhakrishnan Srinivasan, Tae-hyeon Shin, Rance Solomon, Deric Jones, Camille Avestruz, Yuanyuan Zhang, Michel Aguena, Céline Combet, Anthony Englert, Benjamin Levine, Alex I. Malz, Constantin Payerne, Marina Ricci, Anja von der Linden, the LSST Dark Energy Science Collaboration </p>
 <p>
@@ -1904,7 +1915,7 @@ The 3D mass distributions of galaxy clusters are generally triaxial, a geometry 
 <p> <b> Comments: </b> 37 pages, 18 figures, 4 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2605.06587v2"> https://arxiv.org/pdf/2605.06587v2 </a> </p>
 
-### 174) [2604.24908](https://arxiv.org/abs/2604.24908v4): TDCOSMO XXVI: Uniform lens modeling of eight doubly imaged quasars
+### 175) [2604.24908](https://arxiv.org/abs/2604.24908v4): TDCOSMO XXVI: Uniform lens modeling of eight doubly imaged quasars
 
 <p> Ryan Brady, Xiang-Yu Huang, Simon Birrer, Anowar J. Shajib, Nafis Sadik Nihal, Cameron Lemon, Martin Millon, Veronica Motta, Dominique Sluse, Frederic Courbin </p>
 <p>
@@ -1915,7 +1926,7 @@ We present the first uniform gravitational lens modeling analysis of eight doubl
 <p> <b> Comments: </b> Published in the Open Journal of Astrophysics. v4: Corrects the signs of the Fermat potentials for J0407, J0602, J1620, and J2325 in Table 3, which were correct in v2 but inadvertently reverted in v3 </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2604.24908v4"> https://arxiv.org/pdf/2604.24908v4 </a> </p>
 
-### 175) [2604.19746](https://arxiv.org/abs/2604.19746v3): Calibration-Induced Systematics in SALT3 Training and Their Impact on Dark Energy Constraints from Stage IV Supernova Surveys
+### 176) [2604.19746](https://arxiv.org/abs/2604.19746v3): Calibration-Induced Systematics in SALT3 Training and Their Impact on Dark Energy Constraints from Stage IV Supernova Surveys
 
 <p> Kene Anumba, David O. Jones, Richard Kessler, Daniel Scolnic, W. D'Arcy Kenworthy, Rebecca C. Chen, Bastien Carreres, Maria Vincenzi, Erik R. Peterson, Maria Acevedo, Ben Rose, Dillon Brout, Jillian Paulin, Rujuta A. Purohit, Rebekah Hounsell, The Roman Supernova Cosmology Project Infrastructure Team </p>
 <p>
@@ -1926,7 +1937,7 @@ In the coming years, the Vera Rubin Observatory's Legacy Survey of Space and Tim
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2604.19746v3"> https://arxiv.org/pdf/2604.19746v3 </a> </p>
 
-### 176) [2604.17981](https://arxiv.org/abs/2604.17981v2): Efficiently emulating distribution functions in gigaparsec volumes for varying cosmological parameters
+### 177) [2604.17981](https://arxiv.org/abs/2604.17981v2): Efficiently emulating distribution functions in gigaparsec volumes for varying cosmological parameters
 
 <p> Christopher C. Lovell, Max E. Lee, William J. Roper, Daniel Anglés-Alcázar, Shy Genel, Shivam Pandey, Francisco Villaescusa-Navarro </p>
 <p>
@@ -1937,7 +1948,7 @@ We present a new method for emulating the halo mass function (HMF) and other dis
 <p> <b> Comments: </b> 13 pages, 9 figures. Accepted to MNRAS </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2604.17981v2"> https://arxiv.org/pdf/2604.17981v2 </a> </p>
 
-### 177) [2604.11883](https://arxiv.org/abs/2604.11883v2): Model-independent Constraints on Dark Energy Density from CMB-SPA, DESI DR2 BAO, and Updated Type Ia Supernova Compilations
+### 178) [2604.11883](https://arxiv.org/abs/2604.11883v2): Model-independent Constraints on Dark Energy Density from CMB-SPA, DESI DR2 BAO, and Updated Type Ia Supernova Compilations
 
 <p> Zhenyuan Wang, Yun Wang </p>
 <p>
@@ -1948,7 +1959,7 @@ Recent combinations of DESI BAO, CMB, and Type~Ia supernova data report a prefer
 <p> <b> Comments: </b> We change the title, use the latest CMB, BAO, and SNe~Ia datasets compared to v1, and update the analysis pipeline. Submitted to PRD. Comments are welcome. Code to be publicly released; currently available by request </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2604.11883v2"> https://arxiv.org/pdf/2604.11883v2 </a> </p>
 
-### 178) [2604.05237](https://arxiv.org/abs/2604.05237v2): Measurement of the minimum cold dark matter halo mass with strong gravitational lensing
+### 179) [2604.05237](https://arxiv.org/abs/2604.05237v2): Measurement of the minimum cold dark matter halo mass with strong gravitational lensing
 
 <p> A. M. Nierenberg, D. Gilman, T. Treu, X. Du, C. Gannon, H. Paugnat, S. Birrer, A. J. Benson, K. N. Abazajian, T. Anguita, S. G. Djorgovski, S. F. Hoenig, R. E. Keeley, A. Kusenko, H. R. Larsson, L. A. Moustakas, P. Mozumdar, W. Sheu, D. Sluse, D. Stern, D. Williams, K. C. Wong </p>
 <p>
@@ -1959,7 +1970,7 @@ We explore the lowest mass limit that can be placed on the halo mass function in
 <p> <b> Comments: </b> Published in PRL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2604.05237v2"> https://arxiv.org/pdf/2604.05237v2 </a> </p>
 
-### 179) [2604.03182](https://arxiv.org/abs/2604.03182v3): DeepDISC-Euclid: Source Classification and Photometric Redshifts in Euclid Deep Field North With a Pixel-Level Deep Learning Approach
+### 180) [2604.03182](https://arxiv.org/abs/2604.03182v3): DeepDISC-Euclid: Source Classification and Photometric Redshifts in Euclid Deep Field North With a Pixel-Level Deep Learning Approach
 
 <p> Yuanzhe Jiang, Yue Shen, Grant Merz, Shurui Lin, Xin Liu, Zhiwei Pan, Mingyang Zhuang, William Roster, Mara Salvato, Malgorzata Siudek, Grant Stevens </p>
 <p>
@@ -1970,7 +1981,7 @@ The first Euclid Quick Data Release (Q1) provides extensive imaging and spectros
 <p> <b> Comments: </b> 26 pages, 21 figures, 6 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2604.03182v3"> https://arxiv.org/pdf/2604.03182v3 </a> </p>
 
-### 180) [2604.00420](https://arxiv.org/abs/2604.00420v2): Calibrating optical galaxy cluster projection effects with sparse spectroscopic samples: A clustering redshift approach
+### 181) [2604.00420](https://arxiv.org/abs/2604.00420v2): Calibrating optical galaxy cluster projection effects with sparse spectroscopic samples: A clustering redshift approach
 
 <p> Lei Yang, Hao-Yi Wu, Tesla Jeltema, Chun-Hao To, Ross Cawthon, Shulei Cao </p>
 <p>
@@ -1981,7 +1992,7 @@ Wide-field optical imaging surveys are efficient at identifying galaxy clusters,
 <p> <b> Comments: </b> 8 pages, 4 figures. Published in PRD </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2604.00420v2"> https://arxiv.org/pdf/2604.00420v2 </a> </p>
 
-### 181) [2603.28335](https://arxiv.org/abs/2603.28335v3): A Black Hole Star at Cosmic Noon: Extreme Balmer break, photospheric continuum, and broad absorption by thick winds in a Little Red Dot at z=1.7
+### 182) [2603.28335](https://arxiv.org/abs/2603.28335v3): A Black Hole Star at Cosmic Noon: Extreme Balmer break, photospheric continuum, and broad absorption by thick winds in a Little Red Dot at z=1.7
 
 <p> Alberto Torralba, Jorryt Matthee, Andrea Weibel, Rohan P. Naidu, Yilun Ma, Aidan P. Cloonan, Aayush Desai, Anna de Graaff, Jenny E. Greene, Christian Kragh Jespersen, Ivan G. Kramarenko, Sara Mascia, Pascal A. Oesch, Wendy Q. Sun, Christina C. Williams </p>
 <p>
@@ -1992,7 +2003,7 @@ Recent studies at high redshift have revealed an enigmatic class of Little Red D
 <p> <b> Comments: </b> 9 pages, 6 figures, and 2 appendices. Accepted in ApJL </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2603.28335v3"> https://arxiv.org/pdf/2603.28335v3 </a> </p>
 
-### 182) [2603.24715](https://arxiv.org/abs/2603.24715v2): Bayesian emission-line detection and galaxy redshift estimation for large-scale surveys
+### 183) [2603.24715](https://arxiv.org/abs/2603.24715v2): Bayesian emission-line detection and galaxy redshift estimation for large-scale surveys
 
 <p> Alexander Kuhn, Bonnabelle Zabelle, Sara Algeri, Galin L. Jones, Claudia Scarlata </p>
 <p>
@@ -2003,7 +2014,7 @@ Estimating galaxy redshifts is crucial for constraining key physical quantities 
 <p> <b> Comments: </b>  </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2603.24715v2"> https://arxiv.org/pdf/2603.24715v2 </a> </p>
 
-### 183) [2603.23986](https://arxiv.org/abs/2603.23986v2): GalSyn I: A Forward-Modeling Code for Synthetic Galaxy Observations from Hydrodynamical Simulations and First Data Release from IllustrisTNG
+### 184) [2603.23986](https://arxiv.org/abs/2603.23986v2): GalSyn I: A Forward-Modeling Code for Synthetic Galaxy Observations from Hydrodynamical Simulations and First Data Release from IllustrisTNG
 
 <p> Abdurro'uf, Henry C. Ferguson, Samir Salim, Kartheik G. Iyer, Larry D. Bradley, Dan Coe, Novan Saputra Haryana, Sultan Hassan, Intae Jung, Gourav Khullar, Takahiro Morishita, Lamiya Mowla </p>
 <p>
@@ -2014,7 +2025,7 @@ We present GalSyn (Galaxy Synthesizer), a modular and flexible Python package fo
 <p> <b> Comments: </b> 31 pages, 20 figures, Accepted for publication in ApJS. GalSyn is publicly available at https://github.com/aabdurrouf/GalSyn, and its documentation is available at https://galsyn.readthedocs.io/en/latest/. The first public data release is available at https://github.com/aabdurrouf/GalSyn_dr1. Comments are welcome! </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2603.23986v2"> https://arxiv.org/pdf/2603.23986v2 </a> </p>
 
-### 184) [2603.18357](https://arxiv.org/abs/2603.18357v4): Learning to See Sharper: A Physics-Informed Artificial Intelligence Framework for Super-Resolving Galaxy Spectra
+### 185) [2603.18357](https://arxiv.org/abs/2603.18357v4): Learning to See Sharper: A Physics-Informed Artificial Intelligence Framework for Super-Resolving Galaxy Spectra
 
 <p> Aryana Haghjoo, Shoubaneh Hemmati, Bahram Mobasher, Nima Chartab, Tim Eifler, Emily Ramey, Hooshang Nayyeri, Zahra Sattari </p>
 <p>
@@ -2025,7 +2036,7 @@ The information recoverable from galaxy spectra depends fundamentally on spectra
 <p> <b> Comments: </b> 18 Pages, 11 Figures, Submitted to ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2603.18357v4"> https://arxiv.org/pdf/2603.18357v4 </a> </p>
 
-### 185) [2603.15779](https://arxiv.org/abs/2603.15779v2): Confidently Wrong: Why Ignoring Binaries Biases IMF Inference at Large Sample Sizes
+### 186) [2603.15779](https://arxiv.org/abs/2603.15779v2): Confidently Wrong: Why Ignoring Binaries Biases IMF Inference at Large Sample Sizes
 
 <p> Anna L. Rosen </p>
 <p>
@@ -2036,7 +2047,7 @@ The stellar initial mass function (IMF) high-mass slope α is routinely measured
 <p> <b> Comments: </b> Accepted for publication in The Astrophysical Journal. 16 pages, 8 figures, 3 tables </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2603.15779v2"> https://arxiv.org/pdf/2603.15779v2 </a> </p>
 
-### 186) [2603.12219](https://arxiv.org/abs/2603.12219v3): An Updated SynthPop Model for Microlensing Simulations I: Model Description & Evaluation
+### 187) [2603.12219](https://arxiv.org/abs/2603.12219v3): An Updated SynthPop Model for Microlensing Simulations I: Model Description & Evaluation
 
 <p> Macy J. Huston, Alison L. Crisp, Marz Newman, Riley Patlak, Matthew T. Penny, Jonas Kluter, Samson A. Johnson, Peter McGill, Leigh C. Smith, Victor Karkour, Natasha S. Abrams, Tabetha S. Boyajian, Rachel B. Fernandes, B. Scott Gaudi, Eamonn Kerins, Casey Y. Lam, Jessica R. Lu, Carissma McGee, Sebastiano Calchi Novati, Keivan G. Stassun, Sean K. Terry, Emelly D. Tiburcio, Himanshu Verma, Farzaneh Zohrabi </p>
 <p>
@@ -2047,7 +2058,7 @@ The optimization and interpretation of microlensing surveys depends on having an
 <p> <b> Comments: </b> revised version, accepted to AJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2603.12219v3"> https://arxiv.org/pdf/2603.12219v3 </a> </p>
 
-### 187) [2602.09230](https://arxiv.org/abs/2602.09230v2): Modeling Redshift Uncertainties in Roman Weak Lensing Cosmology
+### 188) [2602.09230](https://arxiv.org/abs/2602.09230v2): Modeling Redshift Uncertainties in Roman Weak Lensing Cosmology
 
 <p> Diogo H. F. de Souza, Boyan Yin, Tim Eifler, Vivian Miranda, Chun-Hao To, Brett H. Andrews, Katarina Markovič, Eric Huff, Michael A. Troxel, Olivier Doré </p>
 <p>
@@ -2058,7 +2069,7 @@ Cosmological constraints using weak gravitational lensing measurements from the 
 <p> <b> Comments: </b> Accepted for publication in JCAP. 32 pages, 13 figures </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2602.09230v2"> https://arxiv.org/pdf/2602.09230v2 </a> </p>
 
-### 188) [2602.04947](https://arxiv.org/abs/2602.04947v2): Tidal disruption event rates across cosmic time: forecasts for LSST, Roman, and JWST and their constraints on the supermassive black hole mass function
+### 189) [2602.04947](https://arxiv.org/abs/2602.04947v2): Tidal disruption event rates across cosmic time: forecasts for LSST, Roman, and JWST and their constraints on the supermassive black hole mass function
 
 <p> Mitchell Karmen, Suvi Gezari, Colin Norman, Muryel Guolo </p>
 <p>
@@ -2069,7 +2080,7 @@ Measuring the mass distribution of supermassive black holes (SMBHs) over cosmic 
 <p> <b> Comments: </b> Published in ApJ </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2602.04947v2"> https://arxiv.org/pdf/2602.04947v2 </a> </p>
 
-### 189) [2601.16263](https://arxiv.org/abs/2601.16263v2): TORRCH: Tomographic reconstruction of the reionization of cosmic hydrogen with Lyα emitters and non-Lyα-selected galaxies
+### 190) [2601.16263](https://arxiv.org/abs/2601.16263v2): TORRCH: Tomographic reconstruction of the reionization of cosmic hydrogen with Lyα emitters and non-Lyα-selected galaxies
 
 <p> Soumak Maitra, Girish Kulkarni, Vipul Arora, Matteo Viel, Shikhar Asthana, James S. Bolton, Martin G. Haehnelt, Laura Keating </p>
 <p>
@@ -2080,7 +2091,7 @@ We present TORRCH(TOmographic Reconstruction of the Reionization of Cosmic Hydro
 <p> <b> Comments: </b> 27 pages, 13 figures, 1 table. Submitted to MNRAS. Comments are welcome </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2601.16263v2"> https://arxiv.org/pdf/2601.16263v2 </a> </p>
 
-### 190) [2601.00438](https://arxiv.org/abs/2601.00438v2): Fisher Forecasts for Cosmological Yields from 3\!×\!2pt Analysis of the Roman Space Telescope High Latitude Imaging Survey
+### 191) [2601.00438](https://arxiv.org/abs/2601.00438v2): Fisher Forecasts for Cosmological Yields from 3\!×\!2pt Analysis of the Roman Space Telescope High Latitude Imaging Survey
 
 <p> Kaili Cao, David H. Weinberg, Vivian Miranda, Nihar Dalal, Tim Eifler, Jiachuan Xu, Haley Bowden, Katarina Markovič </p>
 <p>
@@ -2090,17 +2101,6 @@ The High Latitude Imaging Survey (HLIS) of NASA's Nancy Grace Roman Space Telesc
 <p> <b> Updated: </b> 2026-08-26T18:00:08Z </p>
 <p> <b> Comments: </b> 37 pages, 20 figures, 6 tables, matches version accepted for publication </p>
 <p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2601.00438v2"> https://arxiv.org/pdf/2601.00438v2 </a> </p>
-
-### 191) [2512.25040](https://arxiv.org/abs/2512.25040v2): Towards precision cosmology with Voids x CMB correlations (I): Roman-Agora mock catalogs and pipeline validation
-
-<p> Mar Pérez Sar, Carlos Hernández Monteagudo, András Kovács, Alice Pisani </p>
-<p>
-We construct and validate a set of multi-purpose mock galaxy catalogs designed to capture, to different degrees of accuracy, the main characteristics of the Nancy Grace Roman Space Telescope survey. These catalogs provide a foundation for void statistics and various CMB cross-correlation analyses. Our approach differs from traditional halo occupation or abundance matching methods by directly translating a reference mock catalog &ndash; containing basic properties of the host halos &ndash; into a new simulation (in our case Agora). This technique, which we call analog matching, assigns a halo counterpart in the new simulation to each reference galaxy through a nearest-neighbor search in a multi-dimensional parameter space. This space can include halo mass, environmental measures and other galaxy-specific attributes. By varying the composition of this parameter vector, we can generate catalogs of differing complexity and test how galaxy-halo prescriptions influence LSS statistics and CMB-related observables. We find that analog matching based on halo mass alone, or halo mass and galaxy-type indicators, successfully reproduces the expected Roman emission-line galaxy statistics. We also show that reproducing two-dimensional galaxy clustering does not guarantee consistent void properties. Our results highlight the importance of matching void statistics for improved mock accuracy, and demonstrate that measuring voids provides independent and sensitive constraints on galaxy-halo connections beyond the matter power spectrum. An important by-product of our setup is that it is fully general and can be applied to any combination of simulation and reference catalog, provided that the desired parameter space for both is specified. The resulting Roman-Agora mock catalogs offer a versatile resource for LSS x CMB studies and a benchmark for assessing the impact of mock accuracy on cosmological observables.
-</p>
-<p> <b> Published: </b> 2025-12-31T18:37:53Z </p>
-<p> <b> Updated: </b> 2026-05-21T15:46:57Z </p>
-<p> <b> Comments: </b> 19 pages, 8 figures, submitted to A&A </p>
-<p> <b> PDF: </b> <a href="https://arxiv.org/pdf/2512.25040v2"> https://arxiv.org/pdf/2512.25040v2 </a> </p>
 
 ### 192) [2512.16992](https://arxiv.org/abs/2512.16992v3): The imprints of massive neutrinos on the three-point correlation function of large-scale structures
 
