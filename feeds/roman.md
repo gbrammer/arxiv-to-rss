@@ -1,5 +1,5 @@
 ## roman : "(abs:Roman) AND (cat:astro-ph.GA OR cat:astro-ph.CO)" N=200
-### Updated Fri Jan  1 13:26:07 2027
+### Updated Sat Jan  2 11:58:23 2027
 
 ### 1) [2612.51144](https://arxiv.org/abs/2612.51144v1): A Search for Little Red Dots at Cosmic Noon in the JWST-NEXUS Field with Roman Commissioning Data
 
